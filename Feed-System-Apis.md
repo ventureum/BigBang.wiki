@@ -673,8 +673,18 @@
 
 ```js
 {
-  "userAddress": [String],
-  "reputations": [Number],
+  "actor": [string],
+  "postHash": [string],
+  "startTime": [Unix Timestamp],
+  "endTime": [Unix Timestamp],
+  "content": {
+    "title": [string],
+    "text": [string],
+    "image": [string],
+    "subtitle":[string]
+  },
+  "getStreamApiKey": [string | Optional],
+  "getStreamApiSecret": [string | Optional]
 }
 ```
 
@@ -683,7 +693,7 @@
 ```js
 {
   "ok" [bool],
-  "message" [string]
+  "message" [ErrorInfo | Optional]
 }
 ```
 
@@ -691,11 +701,21 @@
 
 ```js
 {
-  "userAddress": "0x007",
-  "reputations": 1000
+  "actor": "0xdavid002",
+  "postHash": "0x002",
+  "startTime": 1534460640,
+  "endTime": 1534464240,
+  "content": {
+    "title": "titleSample111",
+    "text": "Introduction\",
+    "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
+  },
+  "getStreamApiKey": "c7hwtx39gue5",
+  "getStreamApiSecret": "3xv25ttctta7eut7avex7zskm5y4k999h9ynpfhk7wq32wqxz5ywc9b239n4mhzk"
 }
 ```
-* Request Example
+* Response Example
 
 ```js
 {
@@ -765,15 +785,18 @@ Admin is able to attach a fixed-length session to a post by setting up starting 
 
 ```js
 {
-  "actor": [String],
-  "postHash": [String],
-  "startTime": [Unix Timestamp],
-  "endTIme": [Unix Timestamp],
+  "actor": "0xdavid002",
+  "postHash": "0x002",
+  "startTime": 1534460640,
+  "endTime": 1534464240,
   "content": {
-    "title": [String],
-    "text": [String],
-    "subtitle": [String]
-  }
+    "title": "titleSample111",
+    "text": "Introduction\nAs part of I'm he's![image](https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260)“best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow users to upload photos, follow other users, like photos, and see notification and aggregated feeds.\n\nOf course, how you use Stream depends greatly on the kind of application you’re building and your intention for the data, so the best practices we define for this photo sharing application may not line up exactly with your project or business model. Feel free to reach out to our support team if you have questions.\n\nRegardless of your use case, our best practice when accessing user feeds is to utilize a UUID for identifying things in your app (users, photos, etc) to avoid collisions. For the sake of this blog post, the examples below will use usernames to make ![image](https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260) it easier to follow along.\n\nWe created several feeds for our photo sharing app: two flat feeds, one aggregated feed and one notification feed.",
+    "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
+  },
+  "getStreamApiKey": "c7hwtx39gue5",
+  "getStreamApiSecret": "3xv25ttctta7eut7avex7zskm5y4k999h9ynpfhk7wq32wqxz5ywc9b239n4mhzk"
 }
 ```
 
