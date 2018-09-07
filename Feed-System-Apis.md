@@ -507,7 +507,7 @@
   "ok": true
 }
 ```
-### Feed Upvote
+### Feed Upvote  <a name="FeedUpvote"></a>
 
 * Endpoint: /feed-upvote
 
@@ -516,9 +516,8 @@
 ```js
 {
   "actor": [String],
-  "boardId": [String],
   "postHash": [String],
-  "value": [Number]  (1 or -1)
+  "value": [Number]  (1: UPVOTE or -1: DOWNVOTE or 0: LOOKUP)
 }
 ```
 
@@ -526,8 +525,28 @@
 
 ```js
 {
-  "ok" [bool],
-  "message" [string]
+  "voteInfo": {
+    "actor": [string],
+    "postHash": [string],
+    "rewardsInfo": { 
+      "fuel": [Number],
+      "reputation": [Number],
+      "milestonePoints": [Number]
+    },
+    "fuelCost": [Number],
+    "postVoteCountInfo": {
+      "downvoteCount": [Number],
+      "upvoteCount": [Number],
+      "totalVoteCount": [Number]
+    },
+    "requestorVoteCountInfo": {
+      "downvoteCount": [Number],
+      "upvoteCount": [Number],
+      "totalVoteCount": [Number]
+    }
+  },
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
 }
 ```
 
@@ -535,26 +554,35 @@
 
 ```js
 {
-  "actor": "0xdavid007",
-  "boardId": "0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f",
-  "postHash": "0x7c941ac4025eec64b104ca0518fc690da23e2443352b45fcd2c292318aaf634c",
-  "value": 1
+  "actor": "0xdavid003",
+  "postHash": "0x001",
+  "value": 0
 }
 ```
 
-* Response Example without enough reputations
-
+* Response Example 
 ```js
 {
-  "ok": false,
-  "message": "Not enough reputations to consume for voting"
-}
-```
-
-* Response Example without error
-
-```js
-{
+  "voteInfo": {
+    "actor": "0xdavid003",
+    "postHash": "0x001",
+    "rewardsInfo": {
+      "fuel": 35,
+      "reputation": 100,
+      "milestonePoints": 0
+    },
+    "fuelCost": 10,
+    "postVoteCountInfo": {
+      "downvoteCount": 2,
+      "upvoteCount": 1,
+      "totalVoteCount": 3
+    },
+    "requestorVoteCountInfo": {
+      "downvoteCount": 1,
+      "upvoteCount": 0,
+      "totalVoteCount": 1
+    }
+  },
   "ok": true
 }
 ```
