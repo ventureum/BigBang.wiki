@@ -587,6 +587,84 @@
 }
 ```
 
+## Get Recent Votes <a name="GetRecentVotes"></a>
+
+* Endpoint: /get-recent-votes
+
+* Request 
+
+```js
+{
+  "actor": [String],
+  "limit": [Number | Optional] // the upper limit of the numbers of recent posts, default is 20 
+}
+```
+
+* Response
+
+```js
+{
+{
+  "recentVotes": [
+    {
+      "uuid": [string],
+      "actor": [string],
+      "postHash": [string],
+      "voteType": [string], // Vote type: ["DOWN", "UP"]
+      "deltaFuel": [Number],
+      "deltaReputation": [Number],
+      "deltaMilestonePoints": [Number],
+      "signedReputation": [Number],
+      "createdAt": [timeStamp],
+      "updatedAt": [timeStamp]
+    },
+    ...
+  ],
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid003"
+}
+```
+
+* Response Example 
+```js
+{
+  "recentVotes": [
+    {
+      "uuid": "178a0dee-3ac3-4983-afdc-d06154a47a4c",
+      "actor": "0xdavid001",
+      "postHash": "0x001",
+      "voteType": "DOWN",
+      "deltaFuel": -13,
+      "deltaReputation": 100,
+      "deltaMilestonePoints": 100,
+      "signedReputation": 0,
+      "createdAt": "2018-09-07T08:17:01.468902Z",
+      "updatedAt": "2018-09-07T16:29:12.043743Z"
+    },
+    {
+      "uuid": "7265660d-1c12-4bf4-8833-84aa06e03cbf",
+      "actor": "0xdavid001",
+      "postHash": "0x001",
+      "voteType": "UP",
+      "deltaFuel": -20,
+      "deltaReputation": 0,
+      "deltaMilestonePoints": 0,
+      "signedReputation": 0,
+      "createdAt": "2018-09-07T08:16:44.954092Z",
+      "updatedAt": "2018-09-07T08:16:44.954092Z"
+    }
+  ],
+  "ok": true
+}
+```
 ### Refuel Reputations
 
 * Endpoint: /refuel_reputations
@@ -625,34 +703,7 @@
 }
 ```
 
-### Get Reputations
 
-* Endpoint: /get-reputations
-
-* Request 
-
-```js
-{
-  "userAddress": [String]
-}
-```
-
-* Response
-
-```js
-{
-  "ok" [bool],
-  "message" [string],
-  "reputations": [Number]
-}
-```
-* Request Example 
-
-```js
-{
-  "UserAddress": "0xa9B0cF09F88B95cE9596524bD15147f8664B85bF"
-}
-```
 
 
 * Response Example 
