@@ -3,11 +3,15 @@
 - [Profile](#Profile)
 - [Get Profile](#GetProfile)
 - [Deactivate Actor](#DeactivateActor)
-- [Base](#Base) 
-- [Handlers](#Handlers)
-    - [Handler](#Handler)
-    - [ACLHandler](#ACLHandler)
-    - [ContractAddressHandler](#ContractAddressHandler)
+- [Feed Post](#FeedPost)
+- [Get Feed Post](#GetFeedPost)
+- [Get Recent Posts](#GetRecentPosts)
+- [Get Batch Posts](#GetBatchPosts)
+- [Feed Upvote](#FeedUpvote)
+- [Get Recent Votes](#GetRecentVotes)
+- [Attach Session](#AttachSession)
+- [Get Session](#GetSession)
+- [Refuel](#Refuel)
 
 ## Feed Authentication <a name="FeedAuthentication"></a>
 
@@ -161,68 +165,6 @@
   "ok": true
 }
 ```
-
-
-### Session
-
-Admin is able to attach a fixed-length session to a post by setting up starting time, ending time and session info.
-
-* Endpoint: /attach_session
-
-* Request
-
-```js
-{
-  "actor": [String],
-  "postHash": [String],
-  "startTime": [Unix Timestamp],
-  "endTIme": [Unix Timestamp],
-  "content": {
-    "title": [String],
-    "text": [String],
-    "subtitle": [String]
-  }
-}
-```
-
-* Response
-
-```js
-{
-  "ok" [bool],
-  "message" [string]
-}
-```
- 
-Get session info of a post
-
-* Endpoint: /get_session
-
-* Request
-
-```js
-{
-  "postHash" [String]
-}
-```
-
-* Response
-
-```js
-{
-  "actor": [String],  // actor who setup the session
-  "postHash": [String],
-  "startTime": [Unix Timestamp],
-  "endTIme": [Unix Timestamp],
-  "content": {
-    "title": [String],
-    "text": [String],
-    "subtitle": [String]
-  }
-}
-```
-
-
 ### Feed Post
 
 
@@ -493,3 +435,65 @@ Get session info of a post
   "reputations": 9997
 }
 ```
+
+
+### Session
+
+Admin is able to attach a fixed-length session to a post by setting up starting time, ending time and session info.
+
+* Endpoint: /attach_session
+
+* Request
+
+```js
+{
+  "actor": [String],
+  "postHash": [String],
+  "startTime": [Unix Timestamp],
+  "endTIme": [Unix Timestamp],
+  "content": {
+    "title": [String],
+    "text": [String],
+    "subtitle": [String]
+  }
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
+}
+```
+ 
+Get session info of a post
+
+* Endpoint: /get_session
+
+* Request
+
+```js
+{
+  "postHash" [String]
+}
+```
+
+* Response
+
+```js
+{
+  "actor": [String],  // actor who setup the session
+  "postHash": [String],
+  "startTime": [Unix Timestamp],
+  "endTIme": [Unix Timestamp],
+  "content": {
+    "title": [String],
+    "text": [String],
+    "subtitle": [String]
+  }
+}
+```
+
+
