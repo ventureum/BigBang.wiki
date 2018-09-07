@@ -260,6 +260,7 @@
      "deltaFuel": [Number],
      "deltaReputation": [Number],
      "deltaMilestonePoints": [Number],
+     "withdrawableMPs": [Number],
      "repliesLength": [Number]
   },
   "postVoteCountInfo": {
@@ -304,6 +305,7 @@
     "deltaFuel": -150,
     "deltaReputation": 0,
     "deltaMilestonePoints": 0,
+    "withdrawableMPs": 0,
     "repliesLength": 0
   },
   "postVoteCountInfo": {
@@ -341,21 +343,15 @@
 {
   "recentPosts": [
      {
-         "actor": [String],
-         "boardId": [String],
-         "parentHash": [String],
          "postHash": [String],
-         "postType": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
-         "content": {
-              "title": [String],
-              "text": [String],
-              "subtitle": [String],
-              "image": [String]
-         },
-        "deltaFuel": [Number],
-        "deltaReputation": [Number],
-        "deltaMilestonePoints": [Number],
-        "repliesLength": [Number]
+         "actor": [String],
+         "postType": [String], // post type: ["POST", "COMMENT", "AIRDROP", "AUDIT"]
+         "deltaFuel": [Number],
+         "deltaReputation": [Number],
+         "deltaMilestonePoints": [Number],
+         "withdrawableMPs": [Number],
+         "createdAt": [timeStamp],
+         "updatedAt": [timeStamp]
      },
     ...
   ],
@@ -427,22 +423,24 @@
         "deltaFuel": [Number],
         "deltaReputation": [Number],
         "deltaMilestonePoints": [Number],
+        "withdrawableMPs": [Number],
         "repliesLength": [Number]
      },
     ...
   ],
   "ok": [bool],
   "message": [ErrorInfo | Optional]
-....
 }
 ```
 * Request Example 
 
 ```js
 {
-  "actor": "0xdavid001",
-  "typeHash": "0x2fca5a5e",
-  "limit": 1
+  "postHashes": [
+    "0x002",
+    "0x003",
+    "0x001"
+  ]
 }
 ```
 
@@ -466,6 +464,7 @@
       "deltaFuel": -50,
       "deltaReputation": 0,
       "deltaMilestonePoints": 0,
+      "withdrawableMPs": 0,
       "repliesLength": 0
     },
     {
@@ -483,6 +482,7 @@
       "deltaFuel": -50,
       "deltaReputation": 0,
       "deltaMilestonePoints": 0,
+      "withdrawableMPs": 0,
       "repliesLength": 0
     },
     {
@@ -500,6 +500,7 @@
       "deltaFuel": -150,
       "deltaReputation": 0,
       "deltaMilestonePoints": 0,
+      "withdrawableMPs": 0,
       "repliesLength": 0
     }
   ],
