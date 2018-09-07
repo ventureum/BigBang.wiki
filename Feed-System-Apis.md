@@ -664,6 +664,46 @@
   "ok": true
 }
 ```
+
+## Attach Session  <a name="AttachSession"></a>
+
+* Endpoint: /attach-session
+
+* Request 
+
+```js
+{
+  "userAddress": [String],
+  "reputations": [Number],
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
+}
+```
+
+* Request Example
+
+```js
+{
+  "userAddress": "0x007",
+  "reputations": 1000
+}
+```
+* Request Example
+
+```js
+{
+  "ok": true
+}
+```
+
+
 ### Refuel Reputations
 
 * Endpoint: /refuel_reputations
