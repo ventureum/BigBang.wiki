@@ -322,7 +322,7 @@
 
 ## Get Recent Posts <a name="GetRecentPosts"></a>
 
-* Endpoint: /get-feed-post
+* Endpoint: /get-recent-posts
 
 * Request 
 
