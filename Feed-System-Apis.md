@@ -761,7 +761,7 @@
     "startTime": [Unix Timestamp],
     "endTime": [Unix Timestamp],
     "content": {
-      "title": [string]",
+      "title": [string],
       "text": [string],
       "subtitle": [string],
       "image": [string]
@@ -820,8 +820,8 @@
 
 ```js
 {
-  "ok" [bool],
-  "message" [string]
+  "ok": [bool],
+  "message": [string]
 }
 ```
 
