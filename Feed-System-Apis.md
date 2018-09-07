@@ -19,7 +19,6 @@
   userId: [string]
 }
 ```
-    * Example
 
 * Reponse
 
@@ -28,6 +27,10 @@
   token: [string] feed token
 }
 ```
+
+* Example
+   * Example
+   * Example
 
 ## Profile <a name="Profile"></a>
 
