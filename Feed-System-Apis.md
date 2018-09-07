@@ -60,8 +60,8 @@
 
 ```js
 {
-  "Actor": "0xdavid001",
-  "UserType": "KOL"
+  "actor": "0xdavid001",
+  "userType": "KOL"
 }
 ```
 
@@ -82,7 +82,7 @@
 
 ```js
 {
-  actor: [string] // address of an actor,
+  "actor": [string] // address of an actor,
 }
 ```
 
@@ -137,7 +137,7 @@
 
 ```js
 {
-  actor: [string] // address of an actor,
+  "actor": [string] // address of an actor,
 }
 ```
 
@@ -178,7 +178,7 @@
   "boardId": [String],
   "parentHash": [String],
   "postHash": [String],
-  "typeHash": [String], (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"])
+  "typeHash": [String], // the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
   "content": {
     "title": [String],
     "text": [String],
@@ -235,8 +235,8 @@
 
 ```js
 {
-  postHash: [string]
-  requestor: [string | Optional]
+  "postHash": [string]
+  "requestor": [string | Optional]
 }
 
 ```
@@ -250,7 +250,7 @@
       "boardId": [String],
       "parentHash": [String],
       "postHash": [String],
-      "type": [String], (post type ["POST", "COMMENT", "AIRDROP"])
+      "postType": [String], // post type: ["POST", "COMMENT", "AIRDROP", "AUDIT"]
       "content": {
            "title": [String],
            "text": [String],
@@ -268,12 +268,12 @@
     "totalVoteCount": [Number]
   },
   "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
-    "downvoteCount": 1,
-    "upvoteCount": 1,
-    "totalVoteCount": 2
+    "downvoteCount": [Number],
+    "upvoteCount": [Number],
+    "totalVoteCount": [Number]
   },
   "ok" [bool],
-  "message" [string]
+  "message" [ErrorInfo | Optional]
 }
 ```
 * Request Example 
@@ -328,8 +328,9 @@
 
 ```js
 {
-  postHash: [string]
-  requestor: [string | Optional]
+  "actor": [string],
+  "typeHash": [String], // the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP", "AUDIT"]
+  "limit": [Number | Optional] // the upper limit of the numbers of recent posts, default is 20 
 }
 
 ```
@@ -338,43 +339,38 @@
 
 ```js
 {
-  "post": {
-      "actor": [String],
-      "boardId": [String],
-      "parentHash": [String],
-      "postHash": [String],
-      "type": [String], (post type ["POST", "COMMENT", "AIRDROP"])
-      "content": {
-           "title": [String],
-           "text": [String],
-           "subtitle": [String],
-           "image": [String]
-      }
-     "deltaFuel": [Number],
-     "deltaReputation": [Number],
-     "deltaMilestonePoints": [Number],
-     "repliesLength": [Number]
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": [Number],
-    "upvoteCount": [Number],
-    "totalVoteCount": [Number]
-  },
-  "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
-    "downvoteCount": 1,
-    "upvoteCount": 1,
-    "totalVoteCount": 2
-  },
-  "ok" [bool],
-  "message" [string]
+  "recentPosts": [
+     {
+         "actor": [String],
+         "boardId": [String],
+         "parentHash": [String],
+         "postHash": [String],
+         "type": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
+         "content": {
+              "title": [String],
+              "text": [String],
+              "subtitle": [String],
+              "image": [String]
+         },
+        "deltaFuel": [Number],
+        "deltaReputation": [Number],
+        "deltaMilestonePoints": [Number],
+        "repliesLength": [Number]
+     },
+    ...
+  ],
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+....
 }
 ```
 * Request Example 
 
 ```js
 {
-  "postHash": "0x001",
-  "requestor": "0xdavid003"
+  "actor": "0xdavid001",
+  "typeHash": "0x2fca5a5e",
+  "limit": 1
 }
 ```
 
@@ -382,33 +378,19 @@
 
 ```js
 {
-  "post": {
-    "actor": "0xdavid001",
-    "boardId": "botTest2",
-    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-    "postHash": "0x001",
-    "postType": "POST",
-    "content": {
-      "title": "titleSample111",
-      "text": "one notification feed.",
-      "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
-    },
-    "deltaFuel": -150,
-    "deltaReputation": 0,
-    "deltaMilestonePoints": 0,
-    "repliesLength": 0
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": 1,
-    "upvoteCount": 1,
-    "totalVoteCount": 2
-  },
-  "requestorVoteCountInfo": {
-    "downvoteCount": 0,
-    "upvoteCount": 0,
-    "totalVoteCount": 0
-  },
+  "recentPosts": [
+    {
+      "postHash": "0x001",
+      "actor": "0xdavid001",
+      "postType": "POST",
+      "deltaFuel": -150,
+      "deltaReputation": 0,
+      "deltaMilestonePoints": 0,
+      "withdrawableMPs": 0,
+      "createdAt": "2018-09-07T08:11:11.777936Z",
+      "updatedAt": "2018-09-07T09:45:13.748197Z"
+    }
+  ],
   "ok": true
 }
 ```
