@@ -1,6 +1,6 @@
 # Feed System Apis
 - [Feed Authentication](#FeedAuthentication)
-- [Kernel](#Kernel)
+- [Profile](#Profile)
 - [Base](#Base) 
 - [Handlers](#Handlers)
     - [Handler](#Handler)
@@ -28,6 +28,29 @@
 }
 ```
 
+## Profile <a name="Profile"></a>
+
+* Endpoint: /profile
+
+* Request
+
+```js
+{
+  "actor": [string],
+  "userType": [string] [USER, KOL, ADMIN]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string],
+}
+```
+
+
 ### Get Profile
 
 * Endpoint: /get-profile
@@ -51,28 +74,6 @@
       "actorType ": [string] [USER, KOL, ADMIN],
       "rewardsInfo": [Number]，
   }
-}
-```
-
-### Profile
-
-* Endpoint: /profile
-
-* Request
-
-```js
-{
-  "actor": [string],
-  "userType": [string] [USER, KOL, ADMIN]
-}
-```
-
-* Response
-
-```js
-{
-  "ok" [bool],
-  "message" [string],
 }
 ```
 
