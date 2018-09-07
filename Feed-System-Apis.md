@@ -394,7 +394,118 @@
   "ok": true
 }
 ```
+## Get Batch Posts <a name="GetBatchPosts"></a>
 
+* Endpoint: /get-batch-posts
+
+* Request 
+
+```js
+{
+  "postHashes": [Array[string]]
+}
+
+```
+
+* Response 
+
+```js
+{
+  "posts": [
+     {
+         "actor": [String],
+         "boardId": [String],
+         "parentHash": [String],
+         "postHash": [String],
+         "postType": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
+         "content": {
+              "title": [String],
+              "text": [String],
+              "subtitle": [String],
+              "image": [String]
+         },
+        "deltaFuel": [Number],
+        "deltaReputation": [Number],
+        "deltaMilestonePoints": [Number],
+        "repliesLength": [Number]
+     },
+    ...
+  ],
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+....
+}
+```
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid001",
+  "typeHash": "0x2fca5a5e",
+  "limit": 1
+}
+```
+
+* Response Example 
+
+```js
+{
+  "posts": [
+    {
+      "actor": "0xdavid002",
+      "boardId": "botTest2",
+      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "postHash": "0x002",
+      "postType": "POST",
+      "content": {
+        "title": "titleSample111",
+        "text": "sda.",
+        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+      },
+      "deltaFuel": -50,
+      "deltaReputation": 0,
+      "deltaMilestonePoints": 0,
+      "repliesLength": 0
+    },
+    {
+      "actor": "0xdavid003",
+      "boardId": "botTest2",
+      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "postHash": "0x003",
+      "postType": "POST",
+      "content": {
+        "title": "titleSample111",
+        "text": "Introduction.",
+        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+      },
+      "deltaFuel": -50,
+      "deltaReputation": 0,
+      "deltaMilestonePoints": 0,
+      "repliesLength": 0
+    },
+    {
+      "actor": "0xdavid001",
+      "boardId": "botTest2",
+      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "postHash": "0x001",
+      "postType": "POST",
+      "content": {
+        "title": "titleSample111",
+        "text": "Introduction",
+        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+      },
+      "deltaFuel": -150,
+      "deltaReputation": 0,
+      "deltaMilestonePoints": 0,
+      "repliesLength": 0
+    }
+  ],
+  "ok": true
+}
+```
 ### Feed Upvote
 
 * Endpoint: /feed-upvote
