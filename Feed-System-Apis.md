@@ -345,7 +345,7 @@
          "boardId": [String],
          "parentHash": [String],
          "postHash": [String],
-         "type": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
+         "postType": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
          "content": {
               "title": [String],
               "text": [String],
