@@ -604,7 +604,6 @@
 
 ```js
 {
-{
   "recentVotes": [
     {
       "uuid": [string],
