@@ -13,12 +13,12 @@
 * Endpoint: /feed_token
 
 * Request
-```js
-{
-  feedSlug: [string] slug of the feed
-  userId: [string]
-}
-```
+   * ```js
+     {
+        feedSlug: [string] slug of the feed
+        userId: [string]
+     }
+     ```
 
 * Reponse
 
