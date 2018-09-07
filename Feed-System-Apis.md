@@ -320,9 +320,102 @@
 }
 ```
 
+## Get Recent Posts <a name="GetRecentPosts"></a>
+
+* Endpoint: /get-feed-post
+
+* Request 
+
+```js
+{
+  postHash: [string]
+  requestor: [string | Optional]
+}
+
+```
+
+* Response 
+
+```js
+{
+  "post": {
+      "actor": [String],
+      "boardId": [String],
+      "parentHash": [String],
+      "postHash": [String],
+      "type": [String], (post type ["POST", "COMMENT", "AIRDROP"])
+      "content": {
+           "title": [String],
+           "text": [String],
+           "subtitle": [String],
+           "image": [String]
+      }
+     "deltaFuel": [Number],
+     "deltaReputation": [Number],
+     "deltaMilestonePoints": [Number],
+     "repliesLength": [Number]
+  },
+  "postVoteCountInfo": {
+    "downvoteCount": [Number],
+    "upvoteCount": [Number],
+    "totalVoteCount": [Number]
+  },
+  "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
+    "downvoteCount": 1,
+    "upvoteCount": 1,
+    "totalVoteCount": 2
+  },
+  "ok" [bool],
+  "message" [string]
+}
+```
+* Request Example 
+
+```js
+{
+  "postHash": "0x001",
+  "requestor": "0xdavid003"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "post": {
+    "actor": "0xdavid001",
+    "boardId": "botTest2",
+    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "postHash": "0x001",
+    "postType": "POST",
+    "content": {
+      "title": "titleSample111",
+      "text": "one notification feed.",
+      "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+    },
+    "deltaFuel": -150,
+    "deltaReputation": 0,
+    "deltaMilestonePoints": 0,
+    "repliesLength": 0
+  },
+  "postVoteCountInfo": {
+    "downvoteCount": 1,
+    "upvoteCount": 1,
+    "totalVoteCount": 2
+  },
+  "requestorVoteCountInfo": {
+    "downvoteCount": 0,
+    "upvoteCount": 0,
+    "totalVoteCount": 0
+  },
+  "ok": true
+}
+```
+
 ### Feed Upvote
 
-* Endpoint: /feed_upvote
+* Endpoint: /feed-upvote
 
 * Request 
 
