@@ -2,6 +2,7 @@
 - [Feed Authentication](#FeedAuthentication)
 - [Profile](#Profile)
 - [Get Profile](#GetProfile)
+- [Deactivate Actor](#DeactivateActor)
 - [Base](#Base) 
 - [Handlers](#Handlers)
     - [Handler](#Handler)
@@ -123,6 +124,44 @@
   "ok": true
 }
 ```
+
+## Deactivate Actor <a name="DeactivateActor"></a>
+
+* Endpoint: /deactivate-actor
+
+* Request
+
+```js
+{
+  actor: [string] // address of an actor,
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid002"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
 
 ### Session
 
