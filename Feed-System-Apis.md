@@ -46,7 +46,7 @@
 ```js
 {
   "ok" [bool],
-  "message" [string],
+  "message" [ErrorInfo | Optional],
 }
 ```
 
@@ -68,11 +68,15 @@
 ```js
 {
   "ok" [bool],
-  "message" [ErrorInfo],
+  "message" [ErrorInfo | Optional],
   "profile": {
       "actor": [string],
       "actorType ": [string] [USER, KOL, ADMIN],
-      "rewardsInfo": [Number]，
+      "rewardsInfo": {
+          "fuel": [Number],
+          "reputation": [Number],
+          "milestonePoints": [Number]
+      }
   }
 }
 ```
