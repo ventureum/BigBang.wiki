@@ -1,6 +1,7 @@
 # Feed System Apis
 - [Feed Authentication](#FeedAuthentication)
 - [Profile](#Profile)
+- [Get Profile](#GetProfile)
 - [Base](#Base) 
 - [Handlers](#Handlers)
     - [Handler](#Handler)
@@ -51,7 +52,7 @@
 ```
 
 
-### Get Profile
+## Get Profile <a name="GetProfile"></a>
 
 * Endpoint: /get-profile
 
