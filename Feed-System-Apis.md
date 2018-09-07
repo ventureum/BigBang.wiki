@@ -13,12 +13,12 @@
 * Endpoint: /feed_token
 
 * Request
-   * ```js
-     {
-        feedSlug: [string] slug of the feed
-        userId: [string]
-     }
-     ```
+```js
+{
+    feedSlug: [string] slug of the feed
+    userId: [string]
+}
+```
 
 * Reponse
 
@@ -27,10 +27,6 @@
   token: [string] feed token
 }
 ```
-
-* Example
-   * Example
-   * Example
 
 ## Profile <a name="Profile"></a>
 
@@ -51,6 +47,24 @@
 {
   "ok" [bool],
   "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "Actor": "0xdavid001",
+  "UserType": "KOL"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
 }
 ```
 
@@ -82,6 +96,31 @@
           "milestonePoints": [Number]
       }
   }
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid002"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "profile": {
+    "actor": "0xdavid002",
+    "actorType": "KOL",
+    "rewardsInfo": {
+      "fuel": 50,
+      "reputation": 100,
+      "milestonePoints": 0
+    }
+  },
+  "ok": true
 }
 ```
 
