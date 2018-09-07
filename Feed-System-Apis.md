@@ -227,9 +227,9 @@
 }
 ```
 
-### Get Feed Post
+## Get Feed Post <a name="GetFeedPost"></a>
 
-* Endpoint: /get_feed_post
+* Endpoint: /get-feed-post
 
 * Request 
 
