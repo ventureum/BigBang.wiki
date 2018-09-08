@@ -277,40 +277,19 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/attach-se
 
 * Endpoint: /refuel
 
-* Request 
-
 ```js
-{
-  "actor": [string],
-  "fuel": [Number],
-  "reputation": [Number],
-  "milestonePoints": [Number]
-}
-```
-
-* Response
-
-```js
-{
-  "ok": [bool],
-  "message": [ErrorInfo | Optional]
-}
-```
-
-* Request Example
-
-```js
-{
-  "actor": "0xdavid001",
-  "fuel": 200,
-  "reputation": 200,
-  "milestonePoints": 200
-}
-```
-* Response Example
-
-```js
-{
-  "ok": true
-}
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/refuel', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+        "actor": "0xdavid001",
+        "fuel": 200,
+        "reputation": 200,
+        "milestonePoints": 200
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
