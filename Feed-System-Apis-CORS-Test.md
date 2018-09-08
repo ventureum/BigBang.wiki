@@ -56,8 +56,6 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-profi
 
 * Endpoint: /feed-post
 
-* Request 
-
 ```js
 fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/feed-post', {
     method: "POST",
@@ -83,180 +81,66 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/feed-post
 })
 .then(response => {console.log(response.json())}) 
 ```
+
 ## Get Feed Post <a name="GetFeedPost"></a>
 
 * Endpoint: /get-feed-post
 
-* Request 
-
 ```js
-{
-  "postHash": [string]
-  "requestor": [string | Optional]
-}
-
-```
-
-* Response 
-
-```js
-{
-  "post": {
-      "actor": [String],
-      "boardId": [String],
-      "parentHash": [String],
-      "postHash": [String],
-      "postType": [String], // post type: ["POST", "COMMENT", "AIRDROP", "AUDIT"]
-      "content": {
-           "title": [String],
-           "text": [String],
-           "subtitle": [String],
-           "image": [String]
-      }
-     "deltaFuel": [Number],
-     "deltaReputation": [Number],
-     "deltaMilestonePoints": [Number],
-     "withdrawableMPs": [Number],
-     "repliesLength": [Number]
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": [Number],
-    "upvoteCount": [Number],
-    "totalVoteCount": [Number]
-  },
-  "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
-    "downvoteCount": [Number],
-    "upvoteCount": [Number],
-    "totalVoteCount": [Number]
-  },
-  "ok" [bool],
-  "message" [ErrorInfo | Optional]
-}
-```
-* Request Example 
-
-```js
-{
-  "postHash": "0x001",
-  "requestor": "0xdavid003"
-}
-```
-
-* Response Example 
-
-```js
-{
-  "post": {
-    "actor": "0xdavid001",
-    "boardId": "botTest2",
-    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-    "postHash": "0x001",
-    "postType": "POST",
-    "content": {
-      "title": "titleSample111",
-      "text": "one notification feed.",
-      "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-feed-post', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
     },
-    "deltaFuel": -150,
-    "deltaReputation": 0,
-    "deltaMilestonePoints": 0,
-    "withdrawableMPs": 0,
-    "repliesLength": 0
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": 1,
-    "upvoteCount": 1,
-    "totalVoteCount": 2
-  },
-  "requestorVoteCountInfo": {
-    "downvoteCount": 0,
-    "upvoteCount": 0,
-    "totalVoteCount": 0
-  },
-  "ok": true
-}
+    body: JSON.stringify({
+        "postHash": "0x001",
+        "requestor": "0xdavid003"
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
 
 ## Get Recent Posts <a name="GetRecentPosts"></a>
 
 * Endpoint: /get-recent-posts
 
-* Request 
-
 ```js
-{
-  "actor": [string],
-  "typeHash": [String], // the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP", "AUDIT"]
-  "limit": [Number | Optional] // the upper limit of the numbers of recent posts, default is 20 
-}
-
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-recent-posts', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+       "actor": "0xdavid001",
+       "typeHash": "0x2fca5a5e",
+       "limit": 20
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
 
-* Response 
-
-```js
-{
-  "recentPosts": [
-     {
-         "postHash": [String],
-         "actor": [String],
-         "postType": [String], // post type: ["POST", "COMMENT", "AIRDROP", "AUDIT"]
-         "deltaFuel": [Number],
-         "deltaReputation": [Number],
-         "deltaMilestonePoints": [Number],
-         "withdrawableMPs": [Number],
-         "createdAt": [timeStamp],
-         "updatedAt": [timeStamp]
-     },
-    ...
-  ],
-  "ok": [bool],
-  "message": [ErrorInfo | Optional]
-....
-}
-```
-* Request Example 
-
-```js
-{
-  "actor": "0xdavid001",
-  "typeHash": "0x2fca5a5e",
-  "limit": 1
-}
-```
-
-* Response Example 
-
-```js
-{
-  "recentPosts": [
-    {
-      "postHash": "0x001",
-      "actor": "0xdavid001",
-      "postType": "POST",
-      "deltaFuel": -150,
-      "deltaReputation": 0,
-      "deltaMilestonePoints": 0,
-      "withdrawableMPs": 0,
-      "createdAt": "2018-09-07T08:11:11.777936Z",
-      "updatedAt": "2018-09-07T09:45:13.748197Z"
-    }
-  ],
-  "ok": true
-}
-```
 ## Get Batch Posts <a name="GetBatchPosts"></a>
 
 * Endpoint: /get-batch-posts
 
-* Request 
-
 ```js
-{
-  "postHashes": [Array[string]]
-}
-
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-batch-posts', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+       "postHashes": [
+           "0x002",
+           "0x003",
+           "0x001"
+       ]
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
 
 * Response 
@@ -292,11 +176,7 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/feed-post
 
 ```js
 {
-  "postHashes": [
-    "0x002",
-    "0x003",
-    "0x001"
-  ]
+
 }
 ```
 
