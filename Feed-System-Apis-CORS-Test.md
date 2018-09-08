@@ -143,320 +143,70 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-batch
 .then(response => {console.log(response.json())}) 
 ```
 
-* Response 
-
-```js
-{
-  "posts": [
-     {
-         "actor": [String],
-         "boardId": [String],
-         "parentHash": [String],
-         "postHash": [String],
-         "postType": [String], //(post type ["POST", "COMMENT", "AIRDROP", "AUDIT"])
-         "content": {
-              "title": [String],
-              "text": [String],
-              "subtitle": [String],
-              "image": [String]
-         },
-        "deltaFuel": [Number],
-        "deltaReputation": [Number],
-        "deltaMilestonePoints": [Number],
-        "withdrawableMPs": [Number],
-        "repliesLength": [Number]
-     },
-    ...
-  ],
-  "ok": [bool],
-  "message": [ErrorInfo | Optional]
-}
-```
-* Request Example 
-
-```js
-{
-
-}
-```
-
-* Response Example 
-
-```js
-{
-  "posts": [
-    {
-      "actor": "0xdavid002",
-      "boardId": "botTest2",
-      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-      "postHash": "0x002",
-      "postType": "POST",
-      "content": {
-        "title": "titleSample111",
-        "text": "sda.",
-        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
-      },
-      "deltaFuel": -50,
-      "deltaReputation": 0,
-      "deltaMilestonePoints": 0,
-      "withdrawableMPs": 0,
-      "repliesLength": 0
-    },
-    {
-      "actor": "0xdavid003",
-      "boardId": "botTest2",
-      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-      "postHash": "0x003",
-      "postType": "POST",
-      "content": {
-        "title": "titleSample111",
-        "text": "Introduction.",
-        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
-      },
-      "deltaFuel": -50,
-      "deltaReputation": 0,
-      "deltaMilestonePoints": 0,
-      "withdrawableMPs": 0,
-      "repliesLength": 0
-    },
-    {
-      "actor": "0xdavid001",
-      "boardId": "botTest2",
-      "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
-      "postHash": "0x001",
-      "postType": "POST",
-      "content": {
-        "title": "titleSample111",
-        "text": "Introduction",
-        "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-        "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
-      },
-      "deltaFuel": -150,
-      "deltaReputation": 0,
-      "deltaMilestonePoints": 0,
-      "withdrawableMPs": 0,
-      "repliesLength": 0
-    }
-  ],
-  "ok": true
-}
-```
 ### Feed Upvote  <a name="FeedUpvote"></a>
 
 * Endpoint: /feed-upvote
 
-* Request 
-
 ```js
-{
-  "actor": [String],
-  "postHash": [String],
-  "value": [Number]  (1: UPVOTE or -1: DOWNVOTE or 0: LOOKUP)
-}
-```
-
-* Response
-
-```js
-{
-  "voteInfo": {
-    "actor": [string],
-    "postHash": [string],
-    "rewardsInfo": { 
-      "fuel": [Number],
-      "reputation": [Number],
-      "milestonePoints": [Number]
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/feed-upvote', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
     },
-    "fuelCost": [Number],
-    "postVoteCountInfo": {
-      "downvoteCount": [Number],
-      "upvoteCount": [Number],
-      "totalVoteCount": [Number]
-    },
-    "requestorVoteCountInfo": {
-      "downvoteCount": [Number],
-      "upvoteCount": [Number],
-      "totalVoteCount": [Number]
-    }
-  },
-  "ok": [bool],
-  "message": [ErrorInfo | Optional]
-}
+    body: JSON.stringify({
+       "actor": "0xdavid003",
+       "postHash": "0x001",
+       "value": 0
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
-
-* Request Example 
-
-```js
-{
-  "actor": "0xdavid003",
-  "postHash": "0x001",
-  "value": 0
-}
-```
-
-* Response Example 
-```js
-{
-  "voteInfo": {
-    "actor": "0xdavid003",
-    "postHash": "0x001",
-    "rewardsInfo": {
-      "fuel": 35,
-      "reputation": 100,
-      "milestonePoints": 0
-    },
-    "fuelCost": 10,
-    "postVoteCountInfo": {
-      "downvoteCount": 2,
-      "upvoteCount": 1,
-      "totalVoteCount": 3
-    },
-    "requestorVoteCountInfo": {
-      "downvoteCount": 1,
-      "upvoteCount": 0,
-      "totalVoteCount": 1
-    }
-  },
-  "ok": true
-}
-```
-
 ## Get Recent Votes <a name="GetRecentVotes"></a>
 
 * Endpoint: /get-recent-votes
 
-* Request 
-
 ```js
-{
-  "actor": [String],
-  "limit": [Number | Optional] // the upper limit of the numbers of recent posts, default is 20 
-}
-```
-
-* Response
-
-```js
-{
-  "recentVotes": [
-    {
-      "uuid": [string],
-      "actor": [string],
-      "postHash": [string],
-      "voteType": [string], // Vote type: ["DOWN", "UP"]
-      "deltaFuel": [Number],
-      "deltaReputation": [Number],
-      "deltaMilestonePoints": [Number],
-      "signedReputation": [Number],
-      "createdAt": [timeStamp],
-      "updatedAt": [timeStamp]
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-recent-votes', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
     },
-    ...
-  ],
-  "ok": [bool],
-  "message": [ErrorInfo | Optional]
-}
-```
-
-* Request Example 
-
-```js
-{
-  "actor": "0xdavid003"
-}
-```
-
-* Response Example 
-```js
-{
-  "recentVotes": [
-    {
-      "uuid": "178a0dee-3ac3-4983-afdc-d06154a47a4c",
-      "actor": "0xdavid001",
-      "postHash": "0x001",
-      "voteType": "DOWN",
-      "deltaFuel": -13,
-      "deltaReputation": 100,
-      "deltaMilestonePoints": 100,
-      "signedReputation": 0,
-      "createdAt": "2018-09-07T08:17:01.468902Z",
-      "updatedAt": "2018-09-07T16:29:12.043743Z"
-    },
-    {
-      "uuid": "7265660d-1c12-4bf4-8833-84aa06e03cbf",
-      "actor": "0xdavid001",
-      "postHash": "0x001",
-      "voteType": "UP",
-      "deltaFuel": -20,
-      "deltaReputation": 0,
-      "deltaMilestonePoints": 0,
-      "signedReputation": 0,
-      "createdAt": "2018-09-07T08:16:44.954092Z",
-      "updatedAt": "2018-09-07T08:16:44.954092Z"
-    }
-  ],
-  "ok": true
-}
+    body: JSON.stringify({
+       "actor": "0xdavid003"
+    })
+})
+.then(response => {console.log(response.json())}) 
 ```
 
 ## Attach Session  <a name="AttachSession"></a>
 
 * Endpoint: /attach-session
 
-* Request 
-
 ```js
-{
-  "actor": [string],
-  "postHash": [string],
-  "startTime": [Unix Timestamp],
-  "endTime": [Unix Timestamp],
-  "content": {
-    "title": [string],
-    "text": [string],
-    "image": [string],
-    "subtitle":[string]
-  },
-  "getStreamApiKey": [string | Optional],
-  "getStreamApiSecret": [string | Optional]
-}
-```
-
-* Response
-
-```js
-{
-  "ok" [bool],
-  "message" [ErrorInfo | Optional]
-}
-```
-
-* Request Example
-
-```js
-{
-  "actor": "0xdavid002",
-  "postHash": "0x002",
-  "startTime": 1534460640,
-  "endTime": 1534464240,
-  "content": {
-    "title": "titleSample111",
-    "text": "Introduction\",
-    "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
-  },
-  "getStreamApiKey": "c7hwtx39gue5",
-  "getStreamApiSecret": "3xv25ttctta7eut7avex7zskm5y4k999h9ynpfhk7wq32wqxz5ywc9b239n4mhzk"
-}
-```
-* Response Example
-
-```js
-{
-  "ok": true
-}
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/attach-session', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+       "actor": "0xdavid002",
+       "postHash": "0x002",
+       "startTime": 1534460640,
+       "endTime": 1534464240,
+       "content": {
+          "title": "titleSample111",
+          "text": "Introduction",
+          "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+          "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
+      },
+      "getStreamApiKey": "c7hwtx39gue5",
+      "getStreamApiSecret": "3xv25ttctta7eut7avex7zskm5y4k999h9ynpfhk7wq32wqxz5ywc9b239n4mhzk"
+    })
+})
+.then(response => {console.log(response.json())})
 ```
 
 ## Get Session  <a name="GetSession"></a>
