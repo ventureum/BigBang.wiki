@@ -52,6 +52,24 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-profi
 .then(response => {console.log(response.json())}) 
 ```
 
+## Deactivate Actor <a name="DeactivateActor"></a>
+
+* Endpoint: /deactivate-actor
+
+```js
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/deactivate-actor', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+        "actor": "0xdavid001"
+    })
+})
+.then(response => {console.log(response.json())}) 
+```
+
 ## Feed Post <a name="FeedPost"></a>
 
 * Endpoint: /feed-post
