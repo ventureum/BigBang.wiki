@@ -213,64 +213,18 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/attach-se
 
 * Endpoint: /get-session
 
-* Request 
-
 ```js
-{
-  "postHash": [string]
-}
-```
-
-* Response
-
-```js
-{
-  "session": {
-    "actor": [string],
-    "postHash": [string],
-    "startTime": [Unix Timestamp],
-    "endTime": [Unix Timestamp],
-    "content": {
-      "title": [string],
-      "text": [string],
-      "subtitle": [string],
-      "image": [string]
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-session', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
     },
-    "createdAt": [timeStamp],
-    "updatedAt": [timeStamp]
-  },
-  "ok": [bool]
-  "message" [ErrorInfo | Optional]
-}
-```
-
-* Request Example
-
-```js
-{
-  "postHash": "0x002"
-}
-```
-* Response Example
-
-```js
-{
-  "session": {
-    "actor": "0xdavid002",
-    "postHash": "0x002",
-    "startTime": 1534460640,
-    "endTime": 1534464240,
-    "content": {
-      "title": "titleSample111",
-      "text": "one notification feed.",
-      "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
-    },
-    "createdAt": "2018-09-07T08:45:26.812376Z",
-    "updatedAt": "2018-09-07T08:45:26.812376Z"
-  },
-  "ok": true
-}
+    body: JSON.stringify({
+         "postHash": "0x002"
+    })
+})
+.then(response => {console.log(response.json())})
 ```
 
 ### Refuel <a name="Refuel"></a>
