@@ -6,7 +6,7 @@
 | beta  | staging    | used for integration tests for front end|
 | gamma | production | served for production | 
 
-- the lambda functions served for each stage will be names in the following convention:
+- the lambda functions served for each stage will be named in the following convention:
 ```
 functionality_version_env
 ```
