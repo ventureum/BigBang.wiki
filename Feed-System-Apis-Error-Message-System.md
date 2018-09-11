@@ -62,7 +62,8 @@ const General ErrorCode = "General"
 where actor is the objective and "0xdavid00" is its value
 
 
-## ErrorData 
+## ErrorLocation
 
-- specifies the objectives and their values (key-value pairs) involved in the error
+- specifies the location where the error happens
+- For the former example, the errorLocation is "ProfileAccount", since actor "0xdavid00" is not registered in ProfileAccount.
 
