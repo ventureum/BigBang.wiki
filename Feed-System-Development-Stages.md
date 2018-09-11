@@ -1,7 +1,15 @@
 # Feed System Development Stages
 
-alpha => development (used for develop test)
+| stage | env        | purpose               |
+|-------|------------|-----------------------|
+| alpha | test       | used for develop test |
+| beta  | staging    | used for integration tests for front end|
+| gamma | production | served for production | 
 
-beta => staging (used for integration tests for front end)
+- the lambda functions served for each stage will be names in the following convention:
 
-gamma => production (served for production)
+functionality_version_env
+
+where functionality is function purpose, version is the function release version, and env is env type.
+
+For exmaple, lambda function for profile api in version 3 for test env is named like profile_v3_test.
