@@ -35,17 +35,17 @@ const ExceedingUpvoteLimit ErrorCode = "ExceedingUpvoteLimit"
 const ExceedingDownvoteLimit ErrorCode = "ExceedingDownvoteLimit"
 ```
 
-For the former example, the errorCode is "NoActorExisting" since  actor  "0xdavid00" does not exist
+    - For the former example, the errorCode is "NoActorExisting" since  actor  "0xdavid00" does not exist
 
 
 
-- If no root cause is matched with the above known types, return a General one like below:
+- If no root cause is matched with the above known types, return a General one like below. Also, errorMessage will be added into ErrorInfo for further analysis.
 
 ```js
 const General ErrorCode = "General" 
 ```
 
-Also, errorMessage will be added into ErrorInfo for further analysis.
+
 
 
 
