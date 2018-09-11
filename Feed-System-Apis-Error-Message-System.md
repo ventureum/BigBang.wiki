@@ -2,7 +2,7 @@
 
 When Feed System Apis are processed with error, it will return an ErrorInfo object as message.
 
-In the normal cases, the ErrorInfo includes three parts:  errorCode, errorCode and errorLocation.
+In the normal cases, the ErrorInfo includes three parts:  errorCode, errorCode and errorLocation. An optional error message is only included when errorCode is "General".
 
 For example, calling feed-upvote api by an unknown actor, it will return like below:
 
@@ -45,6 +45,8 @@ For the former example, the errorCode is "NoActorExisting" since  actor  "0xdavi
 const General ErrorCode = "General" 
 ```
 
+Also, errorMessage will be added into ErrorInfo for further analysis.
+
 
 
 ## ErrorData 
@@ -66,4 +68,15 @@ where actor is the objective and "0xdavid00" is its value
 
 - specifies the location where the error happens
 - For the former example, the errorLocation is "ProfileAccount", since actor "0xdavid00" is not registered in ProfileAccount.
+
+
+## ErrorLocation
+
+- specifies the location where the error happens
+- For the former example, the errorLocation is "ProfileAccount", since actor "0xdavid00" is not registered in ProfileAccount.
+
+## ErrorMessage
+
+- specifies the raw error message as a string where the error happens.
+
 
