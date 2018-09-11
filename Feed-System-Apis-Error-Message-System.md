@@ -1,8 +1,8 @@
 # Feed System Apis Error Message System
 
-When Feed System Apis are processed with error, it will return a ErrorInfo object as message.
+When Feed System Apis are processed with error, it will return an ErrorInfo object as message.
 
-In the normal cases, the ErrorInfo includes three parts:  errorCode,  errorCode and errorLocation.
+In the normal cases, the ErrorInfo includes three parts:  errorCode, errorCode and errorLocation.
 
 For example, calling feed-upvote api by an unknown actor, it will return like below:
 
