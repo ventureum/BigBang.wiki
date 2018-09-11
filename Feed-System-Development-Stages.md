@@ -7,9 +7,9 @@
 | gamma | production | served for production | 
 
 - the lambda functions served for each stage will be names in the following convention:
-
+```
 functionality_version_env
-
-where functionality is function purpose, version is the function release version, and env is env type.
+```
+    where functionality is function purpose, version is the function release version, and env is env type.
 
 For exmaple, lambda function for profile api in version 3 for test env is named like profile_v3_test.
