@@ -12,4 +12,4 @@ functionality_version_env
 ```
 where functionality is function purpose, version is the function release version, and env is env type.
 
-For exmaple, lambda function for profile api in version 3 for test env is named like profile_v3_test.
+For exmaple, lambda function for profile api in version 3 for test env is named as profile_v3_test.
