@@ -11,6 +11,7 @@
 - [Get Recent Votes](#GetRecentVotes)
 - [Attach Session](#AttachSession)
 - [Get Session](#GetSession)
+- [Dev Refuel](#DevRefuel)
 - [Refuel](#Refuel)
 
 ## Feed Authentication <a name="FeedAuthentication"></a>
@@ -787,9 +788,9 @@
 }
 ```
 
-### Refuel <a name="Refuel"></a>
+### Dev Refuel <a name="DevRefuel"></a>
 
-* Endpoint: /refuel
+* Endpoint: /dev-refuel
 
 * Request 
 
@@ -826,5 +827,43 @@
 ```js
 {
   "ok": true
+}
+```
+
+### Refuel <a name="Refuel"></a>
+
+* Endpoint: /refuel
+
+* Request 
+
+```js
+{
+  "actor": [string],]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "refuelAmount": [Number] 
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+  "actor": "0xdavid001"
+}
+```
+* Response Example
+
+```js
+{
+  "ok": true,
+  "refuelAmount": 1000
 }
 ```
