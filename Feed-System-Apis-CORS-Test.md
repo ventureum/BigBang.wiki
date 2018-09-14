@@ -12,6 +12,7 @@
 - [Attach Session](#AttachSession)
 - [Get Session](#GetSession)
 - [Refuel](#Refuel)
+- [DevRefuel](#DevRefuel)
 
 ## Feed Authentication <a name="FeedAuthentication"></a>
 
@@ -251,6 +252,24 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/get-sessi
 
 ```js
 fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/refuel', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+        "actor": "0xdavid001"
+    })
+})
+.then(response => {console.log(response.json())}) 
+```
+
+### Dev Refuel <a name="DevRefuel"></a>
+
+* Endpoint: /refuel
+
+```js
+fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/dev-refuel', {
     method: "POST",
     mode: "cors",
     headers: {
