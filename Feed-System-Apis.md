@@ -96,6 +96,7 @@
   "profile": {
       "actor": [string],
       "actorType ": [string] [USER, KOL, ADMIN],
+      "level": [Number],
       "rewardsInfo": {
           "fuel": [Number],
           "reputation": [Number],
@@ -120,6 +121,7 @@
   "profile": {
     "actor": "0xdavid002",
     "actorType": "KOL",
+    "level": 1,
     "rewardsInfo": {
       "fuel": 50,
       "reputation": 100,
