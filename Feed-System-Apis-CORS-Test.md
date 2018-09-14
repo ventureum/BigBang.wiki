@@ -266,7 +266,7 @@ fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/refuel', 
 
 ### Dev Refuel <a name="DevRefuel"></a>
 
-* Endpoint: /refuel
+* Endpoint: /dev-refuel
 
 ```js
 fetch('https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha/dev-refuel', {
