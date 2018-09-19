@@ -6,7 +6,17 @@
 
 - current account level throttling rate is 10000 requests per second with a burst of 5000 requests
 
+## Enable API cache
+
+- Cache capacity (GB)
+
+- Encrypt cache data (YES/NO)
+
+- Cache time-to-live (TTL)
 
 
+# Lambda Configure  
 
-# API Gateway Configure  
+- concurrency 
+Unreserved account concurrency 1000
+
