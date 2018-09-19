@@ -1,6 +1,6 @@
 # API Gateway Configure
 
-## throttling rate 
+## Throttling Rate 
 
 - [doc](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html?icmpid=docs_apigateway_console)
 
