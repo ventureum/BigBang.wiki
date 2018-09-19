@@ -17,4 +17,8 @@
 - memory(MB): 512 
 - timeout: 10s
 
+# GetStream Rate Limit
+
+- more than 250 Update Activities calls within a 1 minute period 
+
 # Test Issues
