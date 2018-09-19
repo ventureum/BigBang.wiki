@@ -1,23 +1,19 @@
 # API Gateway Configure
 
-## Throttling Rate 
+- [Throttling Rate] (https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html?icmpid=docs_apigateway_console): 10000 requests per second with a burst of 5000 requests
 
-- [doc](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html?icmpid=docs_apigateway_console)
+- Enable API cache (Not set yet)
 
-- current account level throttling rate is 10000 requests per second with a burst of 5000 requests
+    - Cache capacity (GB)
 
-## Enable API cache
+    - Encrypt cache data (YES/NO)
 
-- Cache capacity (GB)
-
-- Encrypt cache data (YES/NO)
-
-- Cache time-to-live (TTL)
+    - Cache time-to-live (TTL)
 
 
 # Lambda Configure  
 
 - concurrency: Unreserved account concurrency 1000
-- memory(MB) 
-- timeout: 3s
+- memory(MB): 512 
+- timeout: 10s
 
