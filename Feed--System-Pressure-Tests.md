@@ -1,6 +1,6 @@
 # API Gateway Configure
 
-- [Throttling Rate] (https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html?icmpid=docs_apigateway_console): 10000 requests per second with a burst of 5000 requests
+- [Throttling Rate](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html?icmpid=docs_apigateway_console): 10000 requests per second with a burst of 5000 requests
 
 - Enable API cache (Not set yet)
 
