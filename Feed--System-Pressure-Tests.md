@@ -18,5 +18,6 @@
 # Lambda Configure  
 
 - concurrency: Unreserved account concurrency 1000
+- memory(MB) 
 - timeout: 3s
 
