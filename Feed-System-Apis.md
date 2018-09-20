@@ -42,8 +42,9 @@
 
 ```js
 {
-  "actor": [string],
+  "actor": [string], (as UUID) 
   "userType": [string] [USER, KOL, ADMIN]
+  "userType": [string]
 }
 ```
 
@@ -95,7 +96,8 @@
   "message" [ErrorInfo | Optional],
   "profile": {
       "actor": [string],
-      "actorType ": [string] [USER, KOL, ADMIN],
+      "actorType": [string] [USER, KOL, ADMIN],
+      "userName": [string],
       "level": [Number],
       "rewardsInfo": {
           "fuel": [Number],
