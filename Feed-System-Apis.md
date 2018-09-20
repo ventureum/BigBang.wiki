@@ -44,7 +44,10 @@
 {
   "actor": [string], (as UUID) 
   "userType": [string] [USER, KOL, ADMIN]
-  "userType": [string]
+  "userType": [string],
+  "photoUrl": [string|Optional],
+  "telegramId": [string|Optional],
+  "phoneNumber": [string|Optional]
 }
 ```
 
@@ -98,6 +101,9 @@
       "actor": [string],
       "actorType": [string] [USER, KOL, ADMIN],
       "userName": [string],
+      "photoUrl": [string|Optional],
+      "telegramId": [string|Optional],
+      "phoneNumber": [string|Optional],
       "level": [Number],
       "rewardsInfo": {
           "fuel": [Number],
@@ -121,11 +127,15 @@
 ```js
 {
   "profile": {
-    "actor": "0xdavid002",
-    "actorType": "KOL",
-    "level": 1,
+    "actor": "0x001",
+    "actorType": "USER",
+    "userName": "David",
+    "photoUrl": "DASASDASDSAD",
+    "telegramId": "",
+    "phoneNumber": "519sa314",
+    "level": 2,
     "rewardsInfo": {
-      "fuel": 50,
+      "fuel": 100,
       "reputation": 100,
       "milestonePoints": 0
     }
