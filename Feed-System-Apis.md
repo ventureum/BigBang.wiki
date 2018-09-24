@@ -44,7 +44,7 @@
 {
   "actor": [string], (as UUID) 
   "userType": [string] [USER, KOL, ADMIN]
-  "userType": [string],
+  "username": [string],
   "photoUrl": [string|Optional],
   "telegramId": [string|Optional],
   "phoneNumber": [string|Optional]
@@ -100,7 +100,7 @@
   "profile": {
       "actor": [string],
       "actorType": [string] [USER, KOL, ADMIN],
-      "userName": [string],
+      "username": [string],
       "photoUrl": [string|Optional],
       "telegramId": [string|Optional],
       "phoneNumber": [string|Optional],
@@ -129,7 +129,7 @@
   "profile": {
     "actor": "0x001",
     "actorType": "USER",
-    "userName": "David",
+    "username": "David",
     "photoUrl": "DASASDASDSAD",
     "telegramId": "",
     "phoneNumber": "519sa314",
@@ -262,6 +262,7 @@
 {
   "post": {
       "actor": [String],
+      "username": [string],
       "boardId": [String],
       "parentHash": [String],
       "postHash": [String],
@@ -307,6 +308,7 @@
 {
   "post": {
     "actor": "0xdavid001",
+    "username": "david",
     "boardId": "botTest2",
     "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
     "postHash": "0x001",
@@ -425,6 +427,7 @@
   "posts": [
      {
          "actor": [String],
+         "username": [string],
          "boardId": [String],
          "parentHash": [String],
          "postHash": [String],
@@ -466,6 +469,7 @@
   "posts": [
     {
       "actor": "0xdavid002",
+      "username": "david",
       "boardId": "botTest2",
       "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "postHash": "0x002",
