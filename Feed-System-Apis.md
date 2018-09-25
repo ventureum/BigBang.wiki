@@ -263,6 +263,7 @@
   "post": {
       "actor": [String],
       "username": [string],
+      "photoUrl": [string],
       "boardId": [String],
       "parentHash": [String],
       "postHash": [String],
@@ -309,6 +310,7 @@
   "post": {
     "actor": "0xdavid001",
     "username": "david",
+    "photoUrl": "DASASDASDSAD",
     "boardId": "botTest2",
     "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
     "postHash": "0x001",
@@ -428,6 +430,7 @@
      {
          "actor": [String],
          "username": [string],
+         "photoUrl": [string],
          "boardId": [String],
          "parentHash": [String],
          "postHash": [String],
@@ -470,6 +473,7 @@
     {
       "actor": "0xdavid002",
       "username": "david",
+      "photoUrl": "http://123.com",
       "boardId": "botTest2",
       "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "postHash": "0x002",
@@ -488,6 +492,8 @@
     },
     {
       "actor": "0xdavid003",
+      "username": "david1",
+      "photoUrl": "http://456.com",
       "boardId": "botTest2",
       "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "postHash": "0x003",
@@ -506,6 +512,8 @@
     },
     {
       "actor": "0xdavid001",
+      "username": "david2",
+      "photoUrl": "http://789.com",
       "boardId": "botTest2",
       "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
       "postHash": "0x001",
