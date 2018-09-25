@@ -250,8 +250,8 @@
 
 ```js
 {
-  "postHash": [string]
-  "requestor": [string | Optional]
+  "postHash": [String]
+  "requestor": [String | Optional]
 }
 
 ```
@@ -262,8 +262,8 @@
 {
   "post": {
       "actor": [String],
-      "username": [string],
-      "photoUrl": [string],
+      "username": [String],
+      "photoUrl": [String],
       "boardId": [String],
       "parentHash": [String],
       "postHash": [String],
@@ -429,8 +429,8 @@
   "posts": [
      {
          "actor": [String],
-         "username": [string],
-         "photoUrl": [string],
+         "username": [String],
+         "photoUrl": [String],
          "boardId": [String],
          "parentHash": [String],
          "postHash": [String],
