@@ -198,7 +198,8 @@
     "title": [String],
     "text": [String],
     "subtitle": [String],
-    "image": [String]
+    "image": [String],
+    "meta": [string],
   },
   "getStreamApiKey": [String | Optional],
   "getStreamApiSecret": [String | Optional]
@@ -227,7 +228,8 @@
     "title": "titleSample111",
     "text": "notification feed.",
     "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
+    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+    "meta": "[{offset: 0, length: 41, type: 'url'}]"
   },
   "getStreamApiKey": "ju3pey94bxm5",
   "getStreamApiSecret": "8qrnjxhaga9rs6hen5jch5w3tyv3t7khwuesgruy95mkutq8ptcvp7zq4fz8ft28"
@@ -272,7 +274,8 @@
            "title": [String],
            "text": [String],
            "subtitle": [String],
-           "image": [String]
+           "image": [String],
+           "meta": [String]
       }
      "deltaFuel": [Number],
      "deltaReputation": [Number],
@@ -319,7 +322,8 @@
       "title": "titleSample111",
       "text": "one notification feed.",
       "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
-      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "meta": "[{offset: 0, length: 41, type: 'url'}]"
     },
     "deltaFuel": -150,
     "deltaReputation": 0,
