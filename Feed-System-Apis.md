@@ -199,7 +199,7 @@
     "text": [String],
     "subtitle": [String],
     "image": [String],
-    "meta": [string],
+    "meta": [String],
   },
   "getStreamApiKey": [String | Optional],
   "getStreamApiSecret": [String | Optional]
