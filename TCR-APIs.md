@@ -35,7 +35,7 @@
 ```js
 {
     "projectId": "0x001", 
-    "content": "{"helloword": 123}",
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
     "avgRating": 40,
     "milestoneInfo": {
         "numMilestones": 123,
