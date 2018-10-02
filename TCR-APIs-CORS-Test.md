@@ -44,3 +44,23 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-projec
 })
 .then(response => {console.log(response.json())})
 ```
+
+
+## Get Project List <a name="GetProjectList"></a>
+
+* Endpoint: /get-project
+
+```js
+fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-project-list', {
+    method: "POST",
+    mode: "cors",
+    headers: {
+        "Content-Type": "application/json; charset=utf-8"
+    },
+    body: JSON.stringify({
+        "limit": "0x001", 
+        "cursor": "NA=="
+    })
+})
+.then(response => {console.log(response.json())})
+```
