@@ -1,6 +1,7 @@
 # TCR Apis CORS Test
 - [New Project](#NewProject)
 - [Get Project](#GetProject)
+- [Get Project List](#GetProjectList)
 
 
 ## New Project <a name="NewProject"></a>
