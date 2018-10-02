@@ -10,12 +10,13 @@
 
 ```js
 {
-  "actor": [string], (as UUID) 
-  "userType": [string] [USER, KOL, ADMIN]
-  "username": [string],
-  "photoUrl": [string|Optional],
-  "telegramId": [string|Optional],
-  "phoneNumber": [string|Optional]
+    projectId: [String] // hash id
+    content: [String] // json string
+    avgRating: [Int]  // 0 ~ 50 representing 0 ~ 5.0
+    milestoneInfo: {
+        numMilestones: [Int] // total number of milestones
+        numMilestonesCompleted: [Int] // number of milestones completed
+    }
 }
 ```
 
@@ -33,8 +34,13 @@
 
 ```js
 {
-  "actor": "0xdavid001",
-  "userType": "KOL"
+    "projectId": "0x001", 
+    "content": "{"helloword": 123}",
+    "avgRating": 40,
+    "milestoneInfo": {
+        "numMilestones": 123,
+        "numMilestonesCompleted": 20
+    }
 }
 ```
 
