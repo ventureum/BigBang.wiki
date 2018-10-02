@@ -59,7 +59,7 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-projec
         "Content-Type": "application/json; charset=utf-8"
     },
     body: JSON.stringify({
-        "limit": "0x001", 
+        "limit": 2, 
         "cursor": "NA=="
     })
 })
