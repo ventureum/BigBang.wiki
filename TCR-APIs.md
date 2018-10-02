@@ -97,19 +97,16 @@
 
 ```js
 {
-  "profile": {
-    "actor": "0x001",
-    "actorType": "USER",
-    "username": "David",
-    "photoUrl": "DASASDASDSAD",
-    "telegramId": "",
-    "phoneNumber": "519sa314",
-    "level": 2,
-    "rewardsInfo": {
-      "fuel": 100,
-      "reputation": 100,
-      "milestonePoints": 0
-    }
+  "project": {
+    "projectID": "0x001",
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "avgRating": 40,
+    "milestoneInfo": {
+      "numMilestones": 123,
+      "numMilestonesCompleted": 20
+    },
+    "createdAt": "2018-10-02T00:40:14.025701Z",
+    "updatedAt": "2018-10-02T00:52:26.218281Z"
   },
   "ok": true
 }
