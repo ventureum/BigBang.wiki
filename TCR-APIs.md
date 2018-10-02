@@ -10,12 +10,12 @@
 
 ```js
 {
-    projectId: [String] // hash id
-    content: [String] // json string
-    avgRating: [Int]  // 0 ~ 50 representing 0 ~ 5.0
-    milestoneInfo: {
-        numMilestones: [Int] // total number of milestones
-        numMilestonesCompleted: [Int] // number of milestones completed
+    "projectId": [String] // hash id
+    "content": [String] // json string
+    "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
+    "milestoneInfo": {
+        "numMilestones": [Int] // total number of milestones
+        "numMilestonesCompleted": [Int] // number of milestones completed
     }
 }
 ```
@@ -71,20 +71,16 @@
 {
   "ok" [bool],
   "message" [ErrorInfo | Optional],
-  "profile": {
-      "actor": [string],
-      "actorType": [string] [USER, KOL, ADMIN],
-      "username": [string],
-      "photoUrl": [string|Optional],
-      "telegramId": [string|Optional],
-      "phoneNumber": [string|Optional],
-      "level": [Number],
-      "rewardsInfo": {
-          "fuel": [Number],
-          "reputation": [Number],
-          "milestonePoints": [Number]
-      }
-  }
+  "project": {
+    "projectId": [String] // hash id
+    "content": [String] // json string
+    "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
+    "milestoneInfo": {
+        "numMilestones": [Int] // total number of milestones
+        "numMilestonesCompleted": [Int] // number of milestones completed
+    },
+    "createdAt": [timestamp],
+ }
 }
 ```
 
@@ -92,7 +88,7 @@
 
 ```js
 {
-  "actor": "0xdavid002"
+  "projectId": "0x001"
 }
 ```
 
