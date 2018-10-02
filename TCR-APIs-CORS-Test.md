@@ -49,7 +49,7 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-projec
 
 ## Get Project List <a name="GetProjectList"></a>
 
-* Endpoint: /get-project
+* Endpoint: /get-project-list
 
 ```js
 fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-project-list', {
