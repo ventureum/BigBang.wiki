@@ -1,4 +1,4 @@
-# TCR Apis
+# TCR APIs
 - [New Project](#NewProject)
 - [Get Project](#GetProject)
 
