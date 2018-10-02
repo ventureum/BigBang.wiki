@@ -39,8 +39,8 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/get-projec
         "Content-Type": "application/json; charset=utf-8"
     },
     body: JSON.stringify({
-        "projectId": "0x001"
+        "projectId": "0x001", 
     })
 })
-.then(response => {console.log(response.json())}) 
+.then(response => {console.log(response.json())})
 ```
