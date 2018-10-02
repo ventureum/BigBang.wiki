@@ -80,7 +80,7 @@
         "numMilestonesCompleted": [Int] // number of milestones completed
     },
     "createdAt": [timestamp],
-    "updatedAt": [timestamp],
+    "updatedAt": [timestamp]
  }
 }
 ```
