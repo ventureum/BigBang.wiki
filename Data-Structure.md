@@ -71,7 +71,8 @@ Each objective is identified by an incremental int id in each Milestone
 ## List of Proxies 
 
 * List of proxies to which users can delegate their voting weight
-This will be shown as a list of users to pick on frontend
+
+* This will be shown as a list of users to pick on frontend
 
 ```js
 {
