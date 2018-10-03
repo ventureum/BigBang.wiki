@@ -20,7 +20,7 @@ Each project is uniquely identified with a Bytes32 hash UUID.
 
 ## Milestone
 
-Each milestone is identified by an incremental int id in each project.
+Each milestone is identified by an incremental int id in each Project.
 
 ```js
 {
@@ -33,3 +33,7 @@ Each milestone is identified by an incremental int id in each project.
   objs: [ [Obj] ...]
 }
 ```
+
+## Objective
+
+Each objective is identified by an incremental int id in each Milestone
