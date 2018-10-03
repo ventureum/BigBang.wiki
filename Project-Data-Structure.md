@@ -17,3 +17,19 @@ Each project is uniquely identified with a Bytes32 hash UUID.
   content: [string] // json string of project info
 }
 ```
+
+# Milestone
+
+Each milestone is identified by an incremental int id in each project.
+
+```js
+{
+  id: [int] // milestone id, started incrementally from 0
+  content: [string] // json string of milestone info
+  startTime: [int] // unix timestamp of the starting time
+  endTime: [int] // unix timestamp of the ending time
+  numObjs: [int] // number of objectives
+  avgRating: [int] // 0 ~ 50 representing 0 ~ 5.0, avg rating of all objs
+  objs: [ [Obj] ...]
+}
+```
