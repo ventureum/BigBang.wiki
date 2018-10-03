@@ -102,12 +102,15 @@ Each objective is identified by an incremental int id in each Milestone
     },
     contactInfo: [string]
     team: {
-      [{
-        name: [string]
-        title: [string]
-        link: [string] // url, e.g. linkedin
-      } ... ] // list of team members
-    }
+      teamSize: [int]
+      members: {
+        [{
+          name: [string]
+          title: [string]
+          link: [string] // url, e.g. linkedin
+        } ... ] // list of team members
+      }
+   }
   },
   token: {
     symbol: [string] // token symbol
