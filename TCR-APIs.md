@@ -99,7 +99,7 @@
 ```js
 {
   "project": {
-    "projectID": "0x001",
+    "projectId": "0x001",
     "content": "[{offset: 0, length: 41, type: 'url'}]",
     "avgRating": 40,
     "milestoneInfo": {
@@ -166,7 +166,7 @@
 {
   "projects": [
     {
-      "projectID": "0xProject004",
+      "projectId": "0xProject004",
       "content": "{offset: 0, length: 41, type: 'url'}",
       "avgRating": 20,
       "milestoneInfo": {
@@ -177,7 +177,7 @@
       "updatedAt": "2018-10-02T23:05:37.621707Z"
     },
     {
-      "projectID": "0xProject003",
+      "projectId": "0xProject003",
       "content": "{offset: 0, length: 41, type: 'url'}",
       "avgRating": 20,
       "milestoneInfo": {
