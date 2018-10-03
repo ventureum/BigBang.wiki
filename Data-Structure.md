@@ -90,13 +90,17 @@ Each objective is identified by an incremental int id in each Milestone
   wideLogo: [string] // url of the wide logo (600 x 300)
   website: [string] // url of the project website
   whitepaper: [string] // url of the project whitepaper
-  socialLinks: [ {type: [string], link: [string] } ... ] // list of social links (telegram, twitter ... )
+  socialLinks: [ {type: [string], link: [string], followers: [int] } ... ] // list of social links (telegram, twitter ... )
   corporationInfo: {
     companyName: [string] // name of the company
     location: {
       country: [string]
+      state: [string]
+      city: [string]
       address: [string]
+      postcode: [string]
     },
+    contactInfo: [string]
     team: {
       [{
         name: [string]
