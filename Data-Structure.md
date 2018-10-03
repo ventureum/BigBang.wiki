@@ -67,3 +67,14 @@ Each objective is identified by an incremental int id in each Milestone
   weight: [int] // voting weight of the voter
 }
 ```
+
+## List of Proxies 
+
+* List of proxies to which users can delegate their voting weight
+This will be shown as a list of users to pick on frontend
+
+```js
+{
+  [ [uuid] ... ] // uuid of users
+}
+```
