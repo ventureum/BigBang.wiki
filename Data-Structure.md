@@ -89,6 +89,7 @@ Each objective is identified by an incremental int id in each Milestone
   description: [string] // long description
   logo: [string] // url of the logo (128 x 128)
   wideLogo: [string] // url of the wide logo (600 x 300)
+  video: [string] // url of the project video, must be youtube url
   website: [string] // url of the project website
   whitepaper: [string] // url of the project whitepaper
   socialLinks: [ {type: [string], link: [string], followers: [int] } ... ] // list of social links (telegram, twitter ... )
@@ -104,13 +105,11 @@ Each objective is identified by an incremental int id in each Milestone
     contactInfo: [string]
     team: {
       teamSize: [int]
-      members: {
-        [{
+      members: [{
           name: [string]
           title: [string]
           link: [string] // url, e.g. linkedin
         } ... ] // list of team members
-      }
    }
   },
   token: {
@@ -120,7 +119,10 @@ Each objective is identified by an incremental int id in each Milestone
       startTime: [int] // unix timestamp
       endTime: [int] // unix timestamp
       fundingGoal: [int] // in ETH
-      price: [int] // e..g 1000 =>  1 ETH = 1000 tokens
+      price: [int] // e.g. 1000 =>  1 ETH = 1000 tokens
+      KYC: [boolean]
+      accept: [[string]] // list of accept token, e.g. ['ETH', 'BTC']
+      cantParticipate: [[string]] // list of countries that can't participate, e.g. ['CHINA', 'USA']
     }
   }
 }
