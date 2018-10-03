@@ -83,6 +83,7 @@ Each objective is identified by an incremental int id in each Milestone
 ## Project Content
 ```js
 {
+  projectId: [string] // uuid of the project
   projectName: [string] // name of the project
   shortDescription: [string] // short description
   description: [string] // long description
