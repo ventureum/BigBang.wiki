@@ -3,7 +3,7 @@
 
 Each project is uniquely identified with a Bytes32 hash UUID.
 
-```
+```js
 {
   projectId: [string] // bytes32 uuid
   admin: [string] // address of the creator
