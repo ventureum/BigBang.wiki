@@ -126,6 +126,22 @@ Each objective is identified by an incremental int id in each Milestone
 }
 ```
 
+## Milestone Content
+```js
+{
+  title: [string]
+  description: [string]
+}
+```
+
+## Objective Content
+```js
+{
+  title: [string]
+  description: [string]
+}
+```
+
 ## Read/Write Operations
 
 * read/write Project
