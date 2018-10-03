@@ -79,3 +79,41 @@ Each objective is identified by an incremental int id in each Milestone
   [ [uuid] ... ] // uuid of users
 }
 ```
+
+## Project Content
+```js
+{
+  projectName: [string] // name of the project
+  shortDescription: [string] // short description
+  description: [string] // long description
+  logo: [string] // url of the logo (128 x 128)
+  wideLogo: [string] // url of the wide logo (600 x 300)
+  website: [string] // url of the project website
+  whitepaper: [string] // url of the project whitepaper
+  socialLinks: [ {type: [string], link: [string] } ... ] // list of social links (telegram, twitter ... )
+  corporationInfo: {
+    companyName: [string] // name of the company
+    location: {
+      country: [string]
+      address: [string]
+    },
+    team: {
+      [{
+        name: [string]
+        title: [string]
+        link: [string] // url, e.g. linkedin
+      } ... ] // list of team members
+    }
+  },
+  token: {
+    symbol: [string] // token symbol
+    address: [string] // token address
+    ico: {
+      startTime: [int] // unix timestamp
+      endTime: [int] // unix timestamp
+      fundingGoal: [int] // in ETH
+      price: [int] // e..g 1000 =>  1 ETH = 1000 tokens
+    }
+  }
+}
+```
