@@ -125,3 +125,9 @@ Each objective is identified by an incremental int id in each Milestone
   }
 }
 ```
+
+## Read/Write Operations
+
+* read/write Project
+* read/add/remove list of proxies
+* read/write ratings for an obj
