@@ -18,7 +18,7 @@ Each project is uniquely identified with a Bytes32 hash UUID.
 }
 ```
 
-# Milestone
+## Milestone
 
 Each milestone is identified by an incremental int id in each project.
 
