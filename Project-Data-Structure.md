@@ -37,3 +37,12 @@ Each milestone is identified by an incremental int id in each Project.
 ## Objective
 
 Each objective is identified by an incremental int id in each Milestone
+
+```js
+{
+  id: [int] // obj id, started incrementally from 0
+  content: [string] // json string of obj info
+  totalRating: [int] // total rating from all auditors
+  totalWeight: [int] // total voting weight from all auditors
+}
+```
