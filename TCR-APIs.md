@@ -282,7 +282,7 @@
 
 ```js
 {
-  "limit": [Int]  // number of projects per page
+  "limit": [Int]  // number of proxies per page
   "cursor": [String] // the base64 encoded starting index for the next page. If it is the first query, set it empty string
 }
 ```
@@ -293,19 +293,7 @@
 {
   "ok": [bool],
   "message": [ErrorInfo | Optional],
-  "projects": [
-    {
-      "projectId": [String] // hash id
-      "content": [String] // json string
-      "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
-      "milestoneInfo": {
-        "numMilestones": [Int] // total number of milestones
-        "numMilestonesCompleted": [Int] // number of milestones completed
-      },
-      "createdAt": [timestamp],
-      "updatedAt": [timestamp]
-    },
-    ...
+  "proxies": [ArrayOfString]
   ],
   "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
 }
@@ -316,7 +304,7 @@
 ```js
 {
   "limit":  2,
-  "cursor": "NA==", // the base64 encoded starting index for index 4
+  "cursor": "NA==" // the base64 encoded starting index for index 4
 }
 ```
 
@@ -324,32 +312,10 @@
 
 ```js
 {
-  "projects": [
-    {
-      "projectId": "0xProject004",
-      "content": "{offset: 0, length: 41, type: 'url'}",
-      "avgRating": 20,
-      "milestoneInfo": {
-        "numMilestones": 5,
-        "numMilestonesCompleted": 8
-      },
-      "createdAt": "2018-10-02T23:05:37.621707Z",
-      "updatedAt": "2018-10-02T23:05:37.621707Z"
-    },
-    {
-      "projectId": "0xProject003",
-      "content": "{offset: 0, length: 41, type: 'url'}",
-      "avgRating": 20,
-      "milestoneInfo": {
-        "numMilestones": 5,
-        "numMilestonesCompleted": 8
-      },
-      "createdAt": "2018-10-02T23:05:36.92692Z",
-      "updatedAt": "2018-10-02T23:05:36.92692Z"
-    }
+  "proxies": [
+    "0xproxy004"
+    "0xproxy003"
   ],
-  "nextCursor": "Mg==", // the base64 encoded starting index for index 2
-}
   "ok": true
 }
 ```
