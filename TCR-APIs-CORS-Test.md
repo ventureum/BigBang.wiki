@@ -92,7 +92,7 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/add-proxy'
 * Endpoint: /delete-proxy
 
 ```js
-fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/add-proxy', {
+fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/delete-proxy', {
     method: "POST",
     mode: "cors",
     headers: {
