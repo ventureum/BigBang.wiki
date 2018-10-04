@@ -2,6 +2,9 @@
 - [New Project](#NewProject)
 - [Get Project](#GetProject)
 - [Get Project List](#GetProjectList)
+- [Add Proxy](#AddProxy)
+- [Delete Proxy](#DeleteProxy)
+- [Get Proxy List](#GetProxyList)
 
 
 ## New Project <a name="NewProject"></a>
