@@ -6,6 +6,9 @@
 - [Delete Proxy](#DeleteProxy)
 - [Get Proxy List](#GetProxyList)
 
+## Invoke URL
+https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/alpha
+
 ## New Project <a name="NewProject"></a>
 
 * Endpoint: /new-project
