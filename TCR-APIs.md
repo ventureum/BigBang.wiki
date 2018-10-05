@@ -7,7 +7,7 @@
 - [Get Proxy List](#GetProxyList)
 
 ## Invoke URL
-https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/alpha
+https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ## New Project <a name="NewProject"></a>
 
