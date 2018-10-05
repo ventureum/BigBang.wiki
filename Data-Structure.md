@@ -92,6 +92,7 @@ Each objective is identified by an incremental int id in each Milestone
   video: [string] // url of the project video, must be youtube url
   website: [string] // url of the project website
   whitepaper: [string] // url of the project whitepaper
+  category: [string]
   socialLinks: [ {type: [string], link: [string], followers: [int] } ... ] // list of social links (telegram, twitter ... )
   corporationInfo: {
     companyName: [string] // name of the company
