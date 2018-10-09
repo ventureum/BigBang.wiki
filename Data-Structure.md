@@ -30,6 +30,7 @@ Each milestone is identified by an incremental int id in each Project.
   endTime: [int] // unix timestamp of the ending time
   numObjs: [int] // number of objectives
   avgRating: [int] // 0 ~ 50 representing 0 ~ 5.0, avg rating of all objs
+  state: [string] [COMPLETE | IN_PROGRESS | PENDING] // state of the milestone
   objs: [ [Obj] ...]
 }
 ```
@@ -110,6 +111,7 @@ Each objective is identified by an incremental int id in each Milestone
           name: [string]
           title: [string]
           link: [string] // url, e.g. linkedin
+          avatar: [string] // avatar url
         } ... ] // list of team members
    }
   },
