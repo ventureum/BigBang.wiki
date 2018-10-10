@@ -190,8 +190,25 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
   "ok": true
 }
 ```
+## Milestone <a name="Milestone"></a>
 
-## Add Proxy <a name="AddProxy"></a>
+* Endpoint: /milestone 
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestone": [Int],
+    "content": [String],
+    "blockTimestamp": [Int],
+    "startTime": [Int],
+    "endTime": [Int],
+    "State": [MilestoneState]
+}
+```
+
+# Add Proxy <a name="AddProxy"></a>
 
 * Endpoint: /add-proxy
 
