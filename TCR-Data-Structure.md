@@ -44,6 +44,12 @@ Each milestone is identified by an incremental int id in each Project.
 }
 ```
 
+## MilestoneState
+
+```js
+type MilestoneState string
+Three States: ["COMPLETE"| "IN_PROGRESS" | "PENDING"]
+```
 ## Objective
 
 Each objective is identified by an incremental int id in each Milestone
