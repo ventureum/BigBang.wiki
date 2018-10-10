@@ -20,12 +20,9 @@ fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/new-projec
     },
     body: JSON.stringify({
         "projectId": "0x001", 
+        "admin": "0xAdmin001",
         "content": "[{offset: 0, length: 41, type: 'url'}]",
-        "avgRating": 40,
-        "milestoneInfo": {
-          "numMilestones": 123,
-          "numMilestonesCompleted": 20
-        }
+        "blockTimestamp": 123456
     })
 })
 .then(response => {console.log(response.json())})        
