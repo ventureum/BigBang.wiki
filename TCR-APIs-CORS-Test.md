@@ -1,5 +1,5 @@
 # TCR Apis CORS Test
-- [New Project](#NewProject)
+- [Project](#Project)
 - [Get Project](#GetProject)
 - [Get Project List](#GetProjectList)
 - [Add Proxy](#AddProxy)
@@ -7,12 +7,12 @@
 - [Get Proxy List](#GetProxyList)
 
 
-## New Project <a name="NewProject"></a>
+## Project <a name="Project"></a>
 
-* Endpoint: /new-project
+* Endpoint: /project
 
 ```js
-fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/new-project', {
+fetch('https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com/beta/project', {
     method: "POST",
     mode: "cors",
     headers: {
