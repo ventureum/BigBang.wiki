@@ -21,7 +21,7 @@ type MilestonesInfo struct {
   CurrentMilestone int64 `json:"currentMilestone,required"`  // milestone ID for the current milestone in IN_PROGRESS milestone state
   NumMilestones int64 `json:"numMilestones,required"` //  number of milestones for the project 
   NumMilestonesCompleted int64 `json:"numMilestonesCompleted,required"`  //  number of milestones in COMPLETE milestone state for the project
-  Milestones *[]Milestone `json:"milestones,required"` // list of Milestone for the project
+  Milestones *[]Milestone `json:"milestones,omitempty"` // list of Milestone for the project
 }
 ```
 
@@ -55,11 +55,13 @@ Three States: ["COMPLETE"| "IN_PROGRESS" | "PENDING"]
 Each objective is identified by an incremental int id in each Milestone
 
 ```js
-{
-  id: [int] // obj id, started incrementally from 0
-  content: [string] // json string of obj info
-  totalRating: [int] // total rating from all auditors
-  totalWeight: [int] // total voting weight from all auditors
+type Objective struct {
+  ProjectId      string        `json:"projectId,required"`
+  MilestoneId   int64          `json:"milestoneId,required"`
+  ObjectiveId   int64          `json:"objectiveId,required"`  // objective id, started incrementally from 1
+  Content       string         `json:"content,required"`      // json string of objective info
+  BlockTimestamp  int64        `json:"blockTimestamp,required"` // block timestamp when objective is created on chain
+  AvgRating      int64         `json:"avgRating,required"` // 0 ~ 50 representing 0 ~ 5.0, avg rating of the objective
 }
 ```
 
