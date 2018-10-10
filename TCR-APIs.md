@@ -1,5 +1,5 @@
 # TCR APIs
-- [New Project](#NewProject)
+- [Project](# Project)
 - [Get Project](#GetProject)
 - [Get Project List](#GetProjectList)
 - [Add Proxy](#AddProxy)
@@ -9,9 +9,9 @@
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
-## New Project <a name="NewProject"></a>
+## Project <a name="Project"></a>
 
-* Endpoint: /new-project
+* Endpoint: /project
 
 * Request
 
