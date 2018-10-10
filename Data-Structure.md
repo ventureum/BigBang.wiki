@@ -4,17 +4,24 @@
 Each project is uniquely identified with a Bytes32 hash UUID.
 
 ```js
-{
-  projectId: [string] // bytes32 uuid
-  admin: [string] // address of the creator
-  avgRating: [int] // 0 ~ 50 representing 0 ~ 5.0
-  milestoneInfo: {
-    currMilestone: [int] // current milestone id
-    numMilestones: [int] // total number of milestones
-    numMilestonesCompleted: [int] // number of milestones completed
-    milestones: [ [Milestone] ... ]
-  }
-  content: [string] // json string of project info
+type Project struct {
+  ProjectId      string          `json:"projectId,required"`        // bytes32 uuid
+  Admin          string          `json:"admin,required"`            // address of the creator
+  Content        string          `json:"content,required"`          // json string of project info
+  BlockTimestamp  int64          `json:"blockTimestamp,required"`   // block timestamp when project is created on chain
+  AvgRating      int64           `json:"avgRating,required"`        //  0 ~ 50 representing 0 ~ 5.0
+  MilestonesInfo *MilestonesInfo `json:"milestonesInfo,required"`   // null if no MilestonesInfo available 
+}
+```
+
+## MilestonesInfo
+
+```js 
+type MilestonesInfo struct {
+  CurrentMilestone int64 `json:"currentMilestone,required"`
+  NumMilestones int64 `json:"numMilestones,required"`
+  NumMilestonesCompleted int64 `json:"numMilestonesCompleted,required"`
+  Milestones *[]Milestone `json:"milestones,required"` 
 }
 ```
 
@@ -23,15 +30,17 @@ Each project is uniquely identified with a Bytes32 hash UUID.
 Each milestone is identified by an incremental int id in each Project.
 
 ```js
-{
-  id: [int] // milestone id, started incrementally from 0
-  content: [string] // json string of milestone info
-  startTime: [int] // unix timestamp of the starting time
-  endTime: [int] // unix timestamp of the ending time
-  numObjs: [int] // number of objectives
-  avgRating: [int] // 0 ~ 50 representing 0 ~ 5.0, avg rating of all objs
-  state: [string] [COMPLETE | IN_PROGRESS | PENDING] // state of the milestone
-  objs: [ [Obj] ...]
+ type Milestone struct {
+  ProjectId      string         `json:"projectId,required"`
+  MilestoneId    int64          `json:"milestoneId,required"`     // milestone id, started incrementally from 1
+  Content        string         `json:"content,required"`         // json string of milestone info
+  StartTime      int64          `json:"startTime,required"`       // unix timestamp of the starting time
+  EndTime        int64          `json:"endTime,required"`         // unix timestamp of the ending time
+  BlockTimestamp int64          `json:"blockTimestamp,required"`  // block timestamp when milestone is created on chain
+  State          MilestoneState `json:"state,required"`           // state of the milestone
+  NumObjectives  int64          `json:"numObjectives,required"`   // number of objectives
+  AvgRating      int64          `json:"avgRating,required"`       // 0 ~ 50 representing 0 ~ 5.0, avg rating of all objectives
+  Objectives     *[]Objective   `json:"objectives,required"`      // List of Objectives for milestone
 }
 ```
 
