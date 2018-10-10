@@ -18,9 +18,9 @@ type Project struct {
 
 ```js 
 type MilestonesInfo struct {
-  CurrentMilestone int64 `json:"currentMilestone,required"`
-  NumMilestones int64 `json:"numMilestones,required"`
-  NumMilestonesCompleted int64 `json:"numMilestonesCompleted,required"`
+  CurrentMilestone int64 `json:"currentMilestone,required"`  // milestone ID for the current milestone in IN_PROGRESS milestone state
+  NumMilestones int64 `json:"numMilestones,required"` //  number of milestones for the project 
+  NumMilestonesCompleted int64 `json:"numMilestonesCompleted,required"`  //  number of milestones in COMPLETE milestone state for the project
   Milestones *[]Milestone `json:"milestones,required"` 
 }
 ```
