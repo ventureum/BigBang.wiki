@@ -94,20 +94,22 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-* Response Example 
+* Response Example Without Milestones
 
 ```js
 {
   "project": {
     "projectId": "0x001",
+    "admin": "0xAdmin001",
     "content": "[{offset: 0, length: 41, type: 'url'}]",
-    "avgRating": 40,
-    "milestoneInfo": {
-      "numMilestones": 123,
-      "numMilestonesCompleted": 20
-    },
-    "createdAt": "2018-10-02T00:40:14.025701Z",
-    "updatedAt": "2018-10-02T00:52:26.218281Z"
+    "blockTimestamp": 123456,
+    "avgRating": 0,
+    "milestonesInfo": {
+      "currentMilestone": 0,
+      "numMilestones": 0,
+      "numMilestonesCompleted": 0,
+      "milestones": null
+    }
   },
   "ok": true
 }
