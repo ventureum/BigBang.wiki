@@ -17,13 +17,10 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
-    "projectId": [String] // hash id
-    "content": [String] // json string
-    "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
-    "milestoneInfo": {
-        "numMilestones": [Int] // total number of milestones
-        "numMilestonesCompleted": [Int] // number of milestones completed
-    }
+    "projectId": [String],
+    "admin": [String],
+    "content": [String],
+    "blockTimestamp": [Int]
 }
 ```
 
@@ -41,13 +38,10 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
-    "projectId": "0x001", 
-    "content": "[{offset: 0, length: 41, type: 'url'}]",
-    "avgRating": 40,
-    "milestoneInfo": {
-        "numMilestones": 123,
-        "numMilestonesCompleted": 20
-    }
+  "projectId": "0x001", 
+  "admin": "0xAdmin001",
+  "content": "[{offset: 0, length: 41, type: 'url'}]",
+  "blockTimestamp": 123456
 }
 ```
 
