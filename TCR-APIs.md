@@ -76,16 +76,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
   "ok" [bool],
   "message" [ErrorInfo | Optional],
-  "project": {
-    "projectId": [String] // hash id
-    "content": [String] // json string
-    "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
-    "milestoneInfo": {
-        "numMilestones": [Int] // total number of milestones
-        "numMilestonesCompleted": [Int] // number of milestones completed
-    },
-    "createdAt": [timestamp],
-    "updatedAt": [timestamp]
+  "project": [Project]
  }
 }
 ```
