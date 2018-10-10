@@ -199,12 +199,42 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
     "projectId": [String],
-    "milestone": [Int],
+    "milestoneId": [Int],
     "content": [String],
     "blockTimestamp": [Int],
     "startTime": [Int],
     "endTime": [Int],
-    "State": [MilestoneState]
+    "state": [MilestoneState]
+}
+```
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+* Request Example 
+
+```js
+
+{
+    "projectId": "0x001", 
+    "milestoneId": 1,
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "blockTimestamp": 123456,
+    "startTime": 12345,
+    "endTime": 123456,
+    "state": "IN_PROGRESS"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
 }
 ```
 
