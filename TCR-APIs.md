@@ -123,7 +123,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-* Response Example With Milestones
+* Response Example With Milestones and Null Objectives for Milestones
 
 ```js
 {
@@ -156,6 +156,78 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
   "ok": true
 }
 ```
+
+* Response Example With Milestones and NonNull Objectives for Milestones
+
+```js
+{
+  "project": {
+    "projectId": "0x001",
+    "admin": "0xAdmin001",
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "blockTimestamp": 123456,
+    "avgRating": 0,
+    "milestonesInfo": {
+      "currentMilestone": 1,
+      "numMilestones": 2,
+      "numMilestonesCompleted": 0,
+      "milestones": [
+        {
+          "projectId": "0x001",
+          "milestoneId": 1,
+          "content": "[{offset: 0, length: 41, type: 'url'}]",
+          "startTime": 12345,
+          "endTime": 123456,
+          "blockTimestamp": 123456,
+          "state": "IN_PROGRESS",
+          "numObjectives": 3,
+          "avgRating": 0,
+          "objectives": [
+            {
+              "projectId": "0x001",
+              "milestoneId": 1,
+              "objectiveId": 1,
+              "content": "[{offset: 0, length: 41, type: 'url'}]",
+              "blockTimestamp": 123456,
+              "avgRating": 0
+            },
+            {
+              "projectId": "0x001",
+              "milestoneId": 1,
+              "objectiveId": 2,
+              "content": "[{offset: 0, length: 41, type: 'url'}]",
+              "blockTimestamp": 123456,
+              "avgRating": 0
+            },
+            {
+              "projectId": "0x001",
+              "milestoneId": 1,
+              "objectiveId": 3,
+              "content": "[{offset: 0, length: 41, type: 'url'}]",
+              "blockTimestamp": 123456,
+              "avgRating": 0
+            }
+          ]
+        },
+        {
+          "projectId": "0x001",
+          "milestoneId": 2,
+          "content": "[{offset: 0, length: 41, type: 'url'}]",
+          "startTime": 12345,
+          "endTime": 123456,
+          "blockTimestamp": 123456,
+          "state": "PENDING",
+          "numObjectives": 0,
+          "avgRating": 0,
+          "objectives": null
+        }
+      ]
+    }
+  },
+  "ok": true
+}
+```
+
 
 ## Get Project List <a name="GetProjectList"></a>
 
