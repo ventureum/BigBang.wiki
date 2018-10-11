@@ -163,20 +163,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
   "ok": [bool],
   "message": [ErrorInfo | Optional],
-  "projects": [
-    {
-      "projectId": [String] // hash id
-      "content": [String] // json string
-      "avgRating": [Int]  // 0 ~ 50 representing 0 ~ 5.0
-      "milestoneInfo": {
-        "numMilestones": [Int] // total number of milestones
-        "numMilestonesCompleted": [Int] // number of milestones completed
-      },
-      "createdAt": [timestamp],
-      "updatedAt": [timestamp]
-    },
-    ...
-  ],
+  "projects": [ArrayOfProject],
   "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
 }
 ```
@@ -185,8 +172,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
-  "limit":  2,
-  "cursor": "NA==", // the base64 encoded starting index for index 4
+  "limit":  1,
+  "cursor": "MTIzNDU2OjB4MDAx"
 }
 ```
 
@@ -196,30 +183,20 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
   "projects": [
     {
-      "projectId": "0xProject004",
-      "content": "{offset: 0, length: 41, type: 'url'}",
-      "avgRating": 20,
-      "milestoneInfo": {
-        "numMilestones": 5,
-        "numMilestonesCompleted": 8
-      },
-      "createdAt": "2018-10-02T23:05:37.621707Z",
-      "updatedAt": "2018-10-02T23:05:37.621707Z"
-    },
-    {
-      "projectId": "0xProject003",
-      "content": "{offset: 0, length: 41, type: 'url'}",
-      "avgRating": 20,
-      "milestoneInfo": {
-        "numMilestones": 5,
-        "numMilestonesCompleted": 8
-      },
-      "createdAt": "2018-10-02T23:05:36.92692Z",
-      "updatedAt": "2018-10-02T23:05:36.92692Z"
+      "projectId": "0x002",
+      "admin": "0xAdmin001",
+      "content": "[{offset: 0, length: 41, type: 'url'}]",
+      "blockTimestamp": 123456,
+      "avgRating": 0,
+      "milestonesInfo": {
+        "currentMilestone": 1,
+        "numMilestones": 2,
+        "numMilestonesCompleted": 0,
+        "milestones": null
+      }
     }
   ],
-  "nextCursor": "Mg==", // the base64 encoded starting index for index 2
-}
+  "nextCursor": "MTIzNDU2OjB4MDAx",
   "ok": true
 }
 ```
