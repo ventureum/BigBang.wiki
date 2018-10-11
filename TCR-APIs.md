@@ -16,6 +16,16 @@
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
+## TCR Data Structure
+
+- Project
+- Milestone
+- MilestoneInfo
+- MilestoneState
+- Objective
+
+(See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
+
 ## Project <a name="Project"></a>
 
 * Endpoint: /project
