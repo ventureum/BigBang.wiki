@@ -285,6 +285,47 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
   "ok": true
 }
 ```
+
+
+## DeleteProject <a name="DeleteProject"></a>
+
+* Endpoint: /delete-project
+
+* Request
+
+```js
+{
+    "projectId": [String]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+
 ## Milestone <a name="Milestone"></a>
 
 * Endpoint: /milestone 
@@ -431,6 +472,44 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
+## DeleteMilestone <a name="DeleteMilestone"></a>
+
+* Endpoint: /delete-milestone 
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int]
+}
+```
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+* Request Example 
+
+```js
+
+{
+    "projectId": "0x001", 
+    "milestoneId": 1
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
 ## Objective <a name="Objective"></a>
 
 * Endpoint: /objective
@@ -525,6 +604,48 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
     "blockTimestamp": 123456,
     "avgRating": 0
   },
+  "ok": true
+}
+```
+
+## DeleteObjective <a name="DeleteObjective"></a>
+
+* Endpoint: /delete-objective
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001", 
+  "milestoneId": 1,
+  "objectiveId": 1
+}
+```
+
+* Response Example 
+
+```js
+{
   "ok": true
 }
 ```
