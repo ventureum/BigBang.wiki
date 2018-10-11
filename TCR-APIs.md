@@ -6,6 +6,9 @@
 - [Milestone](#Milestone)
 - [Get Milestone](#GetMilestone)
 - [Delete Milestone](#DeleteMilestone)
+- [Objective](#Objective)
+- [Get Objective](#GetObjective)
+- [Delete Objective](#DeleteObjective)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
 - [Get Proxy List](#GetProxyList)
@@ -329,6 +332,103 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
           "objectives": null
         }
       ]
+    }
+  },
+  "ok": true
+}
+```
+
+## Objective <a name="Objective"></a>
+
+* Endpoint: /objective
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "admin": [String],
+    "content": [String],
+    "blockTimestamp": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001", 
+  "admin": "0xAdmin001",
+  "content": "[{offset: 0, length: 41, type: 'url'}]",
+  "blockTimestamp": 123456
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+
+## Get Objective <a name="GetObjective"></a>
+
+* Endpoint: /get-project
+
+* Request
+
+```js
+{
+  "projectId": [string]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+  "project": [Project]
+ }
+}
+```
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001"
+}
+```
+
+* Response Example Without Milestones
+
+```js
+{
+  "project": {
+    "projectId": "0x001",
+    "admin": "0xAdmin001",
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "blockTimestamp": 123456,
+    "avgRating": 0,
+    "milestonesInfo": {
+      "currentMilestone": 0,
+      "numMilestones": 0,
+      "numMilestonesCompleted": 0,
+      "milestones": null
     }
   },
   "ok": true
