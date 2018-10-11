@@ -163,9 +163,3 @@ type Objective struct {
   description: [string]
 }
 ```
-
-## Read/Write Operations
-
-* read/write Project
-* read/add/remove list of proxies
-* read/write ratings for an obj
