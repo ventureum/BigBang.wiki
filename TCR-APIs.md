@@ -308,31 +308,42 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
-  "project": {
+  "milestone": {
     "projectId": "0x001",
-    "admin": "0xAdmin001",
+    "milestoneId": 1,
     "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "startTime": 12345,
+    "endTime": 123456,
     "blockTimestamp": 123456,
+    "state": "IN_PROGRESS",
+    "numObjectives": 3,
     "avgRating": 0,
-    "milestonesInfo": {
-      "currentMilestone": 1,
-      "numMilestones": 1,
-      "numMilestonesCompleted": 0,
-      "milestones": [
-        {
-          "projectId": "0x001",
-          "milestoneId": 1,
-          "content": "[{offset: 0, length: 41, type: 'url'}]",
-          "startTime": 12345,
-          "endTime": 123456,
-          "blockTimestamp": 123456,
-          "state": "IN_PROGRESS",
-          "numObjectives": 0,
-          "avgRating": 0,
-          "objectives": null
-        }
-      ]
-    }
+    "objectives": [
+      {
+        "projectId": "0x001",
+        "milestoneId": 1,
+        "objectiveId": 1,
+        "content": "[{offset: 0, length: 41, type: 'url'}]",
+        "blockTimestamp": 123456,
+        "avgRating": 0
+      },
+      {
+        "projectId": "0x001",
+        "milestoneId": 1,
+        "objectiveId": 2,
+        "content": "[{offset: 0, length: 41, type: 'url'}]",
+        "blockTimestamp": 123456,
+        "avgRating": 0
+      },
+      {
+        "projectId": "0x001",
+        "milestoneId": 1,
+        "objectiveId": 3,
+        "content": "[{offset: 0, length: 41, type: 'url'}]",
+        "blockTimestamp": 123456,
+        "avgRating": 0
+      }
+    ]
   },
   "ok": true
 }
@@ -347,7 +358,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
     "projectId": [String],
-    "admin": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int],
     "content": [String],
     "blockTimestamp": [Int]
 }
@@ -368,7 +380,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
   "projectId": "0x001", 
-  "admin": "0xAdmin001",
+  "milestoneId": 1,
+  "objectiveId": 1,
   "content": "[{offset: 0, length: 41, type: 'url'}]",
   "blockTimestamp": 123456
 }
@@ -385,13 +398,15 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ## Get Objective <a name="GetObjective"></a>
 
-* Endpoint: /get-project
+* Endpoint: /get-objective
 
 * Request
 
 ```js
 {
-  "projectId": [string]
+    "projectId": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int]
 }
 ```
 
@@ -410,26 +425,23 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
-  "projectId": "0x001"
+  "projectId": "0x001", 
+  "milestoneId": 1,
+  "objectiveId": 1
 }
 ```
 
-* Response Example Without Milestones
+* Response Example
 
 ```js
 {
-  "project": {
+  "objective": {
     "projectId": "0x001",
-    "admin": "0xAdmin001",
+    "milestoneId": 1,
+    "objectiveId": 1,
     "content": "[{offset: 0, length: 41, type: 'url'}]",
     "blockTimestamp": 123456,
-    "avgRating": 0,
-    "milestonesInfo": {
-      "currentMilestone": 0,
-      "numMilestones": 0,
-      "numMilestonesCompleted": 0,
-      "milestones": null
-    }
+    "avgRating": 0
   },
   "ok": true
 }
