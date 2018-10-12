@@ -65,6 +65,32 @@ type Objective struct {
 }
 ```
 
+## Rating Vote
+
+```js
+type RatingVote struct {
+  ProjectId     string   `json:"projectId,required"`
+  MilestoneId   int64    `json:"milestoneId,required"`
+  ObjectiveId   int64    `json:"objectiveId,required"`
+  Voter string `json:"voter,required"`
+  Rating int64 `json:"rating,required"`
+  Weight int64 `json:"weight,required"`
+  BlockTimestamp  int64  `json:"blockTimestamp,required"`
+}
+```
+
+## ObjectiveVotesInfo
+
+```js
+type ObjectiveVotesInfo struct {
+  ProjectId     string         `json:"projectId,required"`
+  MilestoneId   int64          `json:"milestoneId,required"`
+  ObjectiveId   int64          `json:"objectiveId,required"`
+  RatingVotes   *[]RatingVote  `json:"ratingVotes,required"`
+}
+
+```
+
 ## List of ratings for an obj
 
 ```js
