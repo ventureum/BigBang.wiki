@@ -10,6 +10,7 @@
 - [Get Objective](#GetObjective)
 - [Delete Objective](#DeleteObjective)
 - [Rating Vote](#RatingVote)
+- [Update Actor Rating Votes](#UpdateActorRatingVotes)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
 - [Get Proxy List](#GetProxyList)
