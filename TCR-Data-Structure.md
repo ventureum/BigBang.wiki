@@ -88,26 +88,6 @@ type ObjectiveVotesInfo struct {
 
 ```
 
-## List of ratings for an obj
-
-```js
-{
-  projectId: [int],
-  milestoneId: [int],
-  objId: [int],
-  [ [RatingVote] ...] // list of RatingVote
-}
-```
-
-## Vote data for a rating (RatingVote)
-
-```js
-{
-  voter: [string] // address of the voter
-  rating: [int] // 0 ~ 50 representing 0 ~ 5.0
-  weight: [int] // voting weight of the voter
-}
-```
 
 ## List of Proxies 
 
