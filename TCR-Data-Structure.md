@@ -69,9 +69,6 @@ type Objective struct {
 
 ```js
 type RatingVote struct {
-  ProjectId     string   `json:"projectId,required"`
-  MilestoneId   int64    `json:"milestoneId,required"`
-  ObjectiveId   int64    `json:"objectiveId,required"`
   Voter string `json:"voter,required"`
   Rating int64 `json:"rating,required"`
   Weight int64 `json:"weight,required"`
