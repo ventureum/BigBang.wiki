@@ -9,6 +9,7 @@
 - [Objective](#Objective)
 - [Get Objective](#GetObjective)
 - [Delete Objective](#DeleteObjective)
+- [Rating Vote](#RatingVote)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
 - [Get Proxy List](#GetProxyList)
@@ -639,6 +640,56 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
   "projectId": "0x001", 
   "milestoneId": 1,
   "objectiveId": 1
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Rating Vote <a name="RatingVote"></a>
+
+* Endpoint: /rating-vote
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int],
+    "voter": [String],
+    "blockTimestamp": [Int],
+    "rating": [Int],
+    "weight": [Int],
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+    "projectId": "0xProjectId001",
+    "milestoneId": 2,
+    "objectiveId": 1,
+    "voter": "0xActor001",
+    "blockTimestamp": 1122,
+    "rating": 120,
+    "weight": 30 
 }
 ```
 
