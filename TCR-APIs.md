@@ -736,12 +736,10 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
     "projectId": "0xProjectId001",
-    "milestoneId": 2,
+    "milestoneId": 1,
     "objectiveId": 1,
-    "voter": "0xActor001",
-    "blockTimestamp": 1122,
-    "rating": 120,
-    "weight": 30 
+    "limit": 2,
+    "cursor": "MTUzOTEwODAwNDoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDQ="
 }
 ```
 
@@ -749,6 +747,26 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
+  "objectiveVotesInfo": {
+    "projectId": "0xProjectId001",
+    "milestoneId": 1,
+    "objectiveId": 1,
+    "ratingVotes": [
+      {
+        "voter": "0xActor004",
+        "rating": 20,
+        "weight": 30,
+        "blockTimestamp": 1539108004
+      },
+      {
+        "voter": "0xActor003",
+        "rating": 20,
+        "weight": 30,
+        "blockTimestamp": 1539108003
+      }
+    ]
+  },
+  "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI=",
   "ok": true
 }
 ```
