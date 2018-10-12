@@ -701,6 +701,50 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
+## Update Actor Rating Votes <a name="UpdateActorRatingVotes"></a>
+
+* Endpoint: /update-actor-rating-votes
+
+* Request
+
+```js
+{
+ "actor": [String],
+ "availableVotes": [Int],
+ "receivedVotes": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+ "actor": "0xActor001",
+ "availableVotes": 200,
+ "receivedVotes": 50
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+
+
 # Add Proxy <a name="AddProxy"></a>
 
 * Endpoint: /add-proxy
