@@ -10,6 +10,7 @@
 - [Get Objective](#GetObjective)
 - [Delete Objective](#DeleteObjective)
 - [Rating Vote](#RatingVote)
+- [Get Rating Vote List](#GetRatingVoteList)
 - [Update Actor Rating Votes](#UpdateActorRatingVotes)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
@@ -674,6 +675,56 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ```js
 {
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+    "projectId": "0xProjectId001",
+    "milestoneId": 2,
+    "objectiveId": 1,
+    "voter": "0xActor001",
+    "blockTimestamp": 1122,
+    "rating": 120,
+    "weight": 30 
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Get Rating Vote List <a name="GetRatingVoteList"></a>
+
+* Endpoint: /get-rating-vote-list
+
+* Request
+
+```js
+{
+  "projectId": [String],
+  "milestoneId": [Int],
+  "objectiveId": [Int],
+  "limit": [Int]  // number of RatingVote per page
+  "cursor": [String] // the base64 encoded starting index for the next page. If it is the first query, set it empty string
+}
+```
+
+* Response
+
+```js
+{
+  "objectiveVotesInfo": [ObjectiveVotesInfo],
+   "nextCursor": [String],
   "ok" [bool],
   "message" [ErrorInfo | Optional],
 }
