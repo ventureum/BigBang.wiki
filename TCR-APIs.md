@@ -26,6 +26,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - MilestoneInfo
 - MilestoneState
 - Objective
+- Rating Vote
+- ObjectiveVotesInfo
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
 
