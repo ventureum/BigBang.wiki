@@ -817,6 +817,52 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
+## Adjust Proxy Votes <a name="AdjustProxyVotes"></a>
+
+* Endpoint: /adjust_proxy_votes
+
+* Request
+
+```js
+{
+ "actor": [String],
+ "projectId": [String],
+ "proxy": [String],
+ "blockTimestamp": [Int],
+ "votes": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+ "actor": "0xActor002",
+ "projectId": "0xProjectId001",
+ "proxy": "0xActor002",
+ "blockTimestamp": 1123124,
+ "votes": 500
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
 
 
 # Add Proxy <a name="AddProxy"></a>
