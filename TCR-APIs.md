@@ -30,6 +30,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - Objective
 - Rating Vote
 - ObjectiveVotesInfo
+- ProxyVotes
+- ProxyVotesInfo
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
 
