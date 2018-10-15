@@ -88,6 +88,27 @@ type ObjectiveVotesInfo struct {
 
 ```
 
+## ProxyVotes
+
+```
+type ProxyVotes struct {
+  Proxy string `json:"proxy,required"`
+  BlockTimestamp  int64  `json:"blockTimestamp,required"`
+  Votes int64 `json:"votes,required"`
+}
+
+```
+
+## ProxyVotesInfo
+
+```
+type ProxyVotesInfo struct {
+  Actor string `json:"actor,required"`
+  ProjectId  string   `json:"projectId,required"`
+  ProxyVotesList *[]ProxyVotes `json:"proxyVotesList,required"`
+}
+```
+
 
 ## List of Proxies 
 
