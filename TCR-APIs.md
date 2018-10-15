@@ -13,7 +13,7 @@
 - [Get Rating Vote List](#GetRatingVoteList)
 - [Update Actor Rating Votes](#UpdateActorRatingVotes)
 - [Adjust Proxy Votes](#AdjustProxyVotes)
-- [Get Proxy Votes List By Principal](GetProxyVotesListByPrincipal)
+- [Get Proxy Votes List By Principal](#GetProxyVotesListByPrincipal)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
 - [Get Proxy List](#GetProxyList)
