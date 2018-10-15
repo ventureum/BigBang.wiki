@@ -820,6 +820,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 ## Adjust Proxy Votes <a name="AdjustProxyVotes"></a>
 
+This api is called when a principal (un)delegates votes to a proxy. If votes = 0, then remove the proxy from that principal's proxy list. If votes > 0, add proxy to the principal's proxy list if it has not been added.
+
 * Endpoint: /adjust_proxy_votes
 
 * Request
