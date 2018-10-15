@@ -782,6 +782,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
  "actor": [String],
+ “projectId": [String],
  "availableVotes": [Int],
  "receivedVotes": [Int]
 }
@@ -802,8 +803,9 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
  "actor": "0xActor001",
- "availableVotes": 200,
- "receivedVotes": 50
+ "projectId": "0xProjectId001",
+ "availableVotes": 2000,
+ "receivedVotes": 500
 }
 ```
 
