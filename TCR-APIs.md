@@ -782,7 +782,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```js
 {
  "actor": [String],
- “projectId": [String],
+ "projectId": [String],
  "availableVotes": [Int],
  "receivedVotes": [Int]
 }
