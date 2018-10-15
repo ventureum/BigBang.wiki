@@ -900,10 +900,10 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-    "actor": "0xActor001",
-    "projectId": "0xProjectId001",
-    "limit": 2,
-    "cursor": "MTUzOTEwODAwNDoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDQ="
+ "actor": "0xActor001",
+ "projectId": "0xProjectId001",
+ "limit": 2,
+ "cursor": "MTUzOTEwODAwNToweEFjdG9yMDAxOjB4UHJvamVjdElkMDAxOjB4QWN0b3IwMDc="
 }
 ```
 
@@ -911,26 +911,23 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-  "objectiveVotesInfo": {
+  "proxyVotesInfo": {
+    "actor": "0xActor001",
     "projectId": "0xProjectId001",
-    "milestoneId": 1,
-    "objectiveId": 1,
-    "ratingVotes": [
+    "proxyVotesList": [
       {
-        "voter": "0xActor004",
-        "rating": 20,
-        "weight": 30,
-        "blockTimestamp": 1539108004
+        "proxy": "0xActor007",
+        "blockTimestamp": 1539108005,
+        "votes": 20
       },
       {
-        "voter": "0xActor003",
-        "rating": 20,
-        "weight": 30,
-        "blockTimestamp": 1539108003
+        "proxy": "0xActor006",
+        "blockTimestamp": 1539108005,
+        "votes": 20
       }
     ]
   },
-  "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI=",
+  "nextCursor": "MTUzOTEwODAwNDoweEFjdG9yMDAxOjB4UHJvamVjdElkMDAxOjB4QWN0b3IwMDU=",
   "ok": true
 }
 ```
