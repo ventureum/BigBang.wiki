@@ -866,6 +866,71 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 }
 ```
 
+## Get Proxy Votes List By Principal <a name="GetProxyVotesListByPrincipal"></a>
+
+* Endpoint: /get-proxy-votes-list-by-principal
+
+* Request
+
+```js
+{ 
+  "actor": [String], 
+  "projectId": [String],
+  "limit": [Int]  // number of Proxy Votes per page
+  "cursor": [String] // the base64 encoded starting index for the next page. If it is the first query, set it empty string
+}
+```
+
+* Response
+
+```js
+{
+  "ProxyVotesInfo": [ProxyVotesInfo],
+   "nextCursor": [String],
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+    "actor": "0xActor001",
+    "projectId": "0xProjectId001",
+    "limit": 2,
+    "cursor": "MTUzOTEwODAwNDoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDQ="
+}
+```
+
+* Response Example 
+
+```js
+{
+  "objectiveVotesInfo": {
+    "projectId": "0xProjectId001",
+    "milestoneId": 1,
+    "objectiveId": 1,
+    "ratingVotes": [
+      {
+        "voter": "0xActor004",
+        "rating": 20,
+        "weight": 30,
+        "blockTimestamp": 1539108004
+      },
+      {
+        "voter": "0xActor003",
+        "rating": 20,
+        "weight": 30,
+        "blockTimestamp": 1539108003
+      }
+    ]
+  },
+  "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI=",
+  "ok": true
+}
+```
 
 
 # Add Proxy <a name="AddProxy"></a>
