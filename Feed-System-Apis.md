@@ -13,6 +13,8 @@
 - [Get Session](#GetSession)
 - [Dev Refuel](#DevRefuel)
 - [Refuel](#Refuel)
+- [Subscribe Board](#SubscribeBoard)
+- [Unsubscribe Board](#UnsubscribeBoard)
 
 ## Feed Authentication <a name="FeedAuthentication"></a>
 
@@ -895,5 +897,81 @@
 {
   "ok": true,
   "refuelAmount": 1000
+}
+```
+
+### Subscribe Board <a name="SubscribeBoard"></a>
+
+* Endpoint: /subscribe-board
+
+* Request 
+
+```js
+{
+  "actor": [string],
+  "boardId": [Array[string]]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c"
+  "boardId": ["0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f"]
+}
+```
+* Response Example
+
+```js
+{
+  "ok": true,
+}
+```
+
+### Unsubscribe Board <a name="UnsubscribeBoard"></a>
+
+* Endpoint: /unsubscribe-board
+
+* Request 
+
+```js
+{
+  "actor": [string],
+  "boardId": [Array[string]]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c"
+  "boardId": ["0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f"]
+}
+```
+* Response Example
+
+```js
+{
+  "ok": true,
 }
 ```
