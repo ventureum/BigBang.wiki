@@ -49,7 +49,8 @@
   "username": [string],
   "photoUrl": [string|Optional],
   "telegramId": [string|Optional],
-  "phoneNumber": [string|Optional]
+  "phoneNumber": [string|Optional],
+  "privateKey": [string|Optional]
 }
 ```
 
@@ -69,6 +70,10 @@
 {
   "actor": "0xdavid001",
   "userType": "KOL"
+  "photoUrl": "DASASDASDSAD",
+  "telegramId": "wewe",
+  "phoneNumber": "519sa314",
+  "privateKey": "1232423"
 }
 ```
 
@@ -106,6 +111,7 @@
       "photoUrl": [string|Optional],
       "telegramId": [string|Optional],
       "phoneNumber": [string|Optional],
+      "privateKey": [string|Optional]
       "level": [Number],
       "rewardsInfo": {
           "fuel": [Number],
@@ -135,6 +141,7 @@
     "photoUrl": "DASASDASDSAD",
     "telegramId": "",
     "phoneNumber": "519sa314",
+    "privateKey": "1232423"
     "level": 2,
     "rewardsInfo": {
       "fuel": 100,
