@@ -69,7 +69,7 @@
 ```js
 {
   "actor": "0xdavid001",
-  "userType": "KOL"
+  "userType": "KOL",
   "photoUrl": "DASASDASDSAD",
   "telegramId": "wewe",
   "phoneNumber": "519sa314",
