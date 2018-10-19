@@ -3,6 +3,7 @@ For each user (principal or proxy), we have a table **ProxyVoting** storing the 
 ```js
 {
   actor: [string] // uuid
+  projectId: [string]
   votes: [int] // number of available votes (for principals)
   receivedVotes: [int] // number of votes received from principals (for proxes)
   proxyList: [
