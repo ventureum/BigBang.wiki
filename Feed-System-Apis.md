@@ -933,7 +933,7 @@
 
 ```js
 {
-  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c"
+  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c",
   "boardId": ["0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f"]
 }
 ```
@@ -971,7 +971,7 @@
 
 ```js
 {
-  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c"
+  "actor": "47fe37b4-18ae-60eb-87f2-0b0c21b5354c",
   "boardId": ["0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f"]
 }
 ```
