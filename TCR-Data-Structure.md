@@ -88,7 +88,7 @@ type ObjectiveVotesInfo struct {
 
 ```
 
-## ProxyVotes
+## ProxyVoting
 
 ```
 type ProxyVoting struct {
