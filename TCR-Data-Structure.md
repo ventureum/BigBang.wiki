@@ -91,23 +91,23 @@ type ObjectiveVotesInfo struct {
 ## ProxyVotes
 
 ```
-type ProxyVotes struct {
+type ProxyVoting struct {
   Proxy          string `json:"proxy,required"` // proxy uuid
   BlockTimestamp int64  `json:"blockTimestamp,required"`
   VotesInPercent int64  `json:"votesInPercent,required"` // 0 - 100 representing 0% ~ 100% of votes to be delegated
 }
 ```
 
-## ProxyVotesInfo
+## ProxyVotingInfo
 
 ```
-type ProxyVotesInfo struct {
+type ProxyVotingInfo struct {
   Actor string `json:"actor,required"`
   ProjectId  string   `json:"projectId,required"`
   AvailableDelegateVotes int64     `json:"availableDelegateVotes,required"` // number of available votes (for principals)
  
   ReceivedDelegateVotes  int64     `json:"receivedDelegateVotes,required"` // number of votes received from principals (for proxes)
-  ProxyVotesList *[]ProxyVotes `json:"proxyVotesList,required"`
+  ProxyVotingList *[]ProxyVoting `json:"proxyVotingList,required"`
 }
 ```
 
