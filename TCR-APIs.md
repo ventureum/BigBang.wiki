@@ -895,8 +895,8 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-  "ProxyVotesInfo": [ProxyVotesInfo],
-   "nextCursor": [String],
+  "proxyVotingInfo": [ProxyVotingInfo],
+  "nextCursor": [String],
   "ok" [bool],
   "message" [ErrorInfo | Optional],
 }
@@ -918,19 +918,21 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-  "proxyVotesInfo": {
+  "proxyVotingInfo": {
     "actor": "0xActor001",
     "projectId": "0xProjectId001",
-    "proxyVotesList": [
+    "availableDelegateVotes": 50,
+    "receivedDelegateVotes": 60,
+    "proxyVotingList": [
       {
         "proxy": "0xActor007",
         "blockTimestamp": 1539108005,
-        "votes": 20
+        "votesInPercent": 10
       },
       {
         "proxy": "0xActor006",
         "blockTimestamp": 1539108005,
-        "votes": 20
+        "votesInPercent": 10
       }
     ]
   },
