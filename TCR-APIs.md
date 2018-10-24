@@ -12,7 +12,7 @@
 - [Rating Vote](#RatingVote)
 - [Get Rating Vote List](#GetRatingVoteList)
 - [Update Actor Rating Votes](#UpdateActorRatingVotes)
-- [Adjust Proxy Votes](#AdjustProxyVotes)
+- [Add Proxy Voting For Principal](#AddProxyVotingForPrincipal)
 - [Get Proxy Votes List By Principal](#GetProxyVotesListByPrincipal)
 - [Add Proxy](#AddProxy)
 - [Delete Proxy](#DeleteProxy)
@@ -30,8 +30,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - Objective
 - Rating Vote
 - ObjectiveVotesInfo
-- ProxyVotes
-- ProxyVotesInfo
+- ProxyVoting
+- ProxyVotingInfo
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
 
@@ -821,7 +821,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Adjust Proxy Votes <a name="AdjustProxyVotes"></a>
+## AddProxyVotingForPrincipal <a name="AddProxyVotingForPrincipal"></a>
 
 This api is called when a principal (un)delegates votes to a proxy. If votes = 0, then remove the proxy from that principal's proxy list. If votes > 0, add proxy to the principal's proxy list if it has not been added.
 
@@ -833,9 +833,7 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 {
  "actor": [String],
  "projectId": [String],
- "proxy": [String],
- "blockTimestamp": [Int],
- "votes": [Int]
+ "proxyVotingList": [ArrayOfProxyVoting]
 }
 ```
 
