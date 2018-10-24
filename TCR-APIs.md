@@ -821,7 +821,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## AddProxyVotingForPrincipal <a name="AddProxyVotingForPrincipal"></a>
+## Add Proxy Voting For Principal <a name="AddProxyVotingForPrincipal"></a>
 
 This api is called when a principal (un)delegates votes to a proxy. If votes = 0, then remove the proxy from that principal's proxy list. If votes > 0, add proxy to the principal's proxy list if it has not been added.
 
