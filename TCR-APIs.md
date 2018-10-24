@@ -777,7 +777,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Update Delegate Votes <a name="UpdateDelegateVotes"></a>
+## Update Delegate Votes <a name="update-delegate-votes"></a>
 
 * Endpoint: /update-delegate-votes
 
@@ -876,9 +876,9 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 }
 ```
 
-## Get Proxy Votes List By Principal <a name="GetProxyVotesListByPrincipal"></a>
+## Get Proxy Voting Info <a name="get-proxy-voting-info"></a>
 
-* Endpoint: /get-proxy-votes-list-by-principal
+* Endpoint: /get-proxy-voting-info
 
 * Request
 
@@ -940,7 +940,7 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 ```
 
 
-# Add Proxy <a name="AddProxy"></a>
+# Add Proxy <a name="add-proxy"></a>
 
 * Endpoint: /add-proxy
 
@@ -979,7 +979,7 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 ```
 
 
-## Delete Proxy <a name="DeleteProxy"></a>
+## Delete Proxy <a name="delete-proxy"></a>
 
 * Endpoint: /delete-proxy
 
@@ -1017,7 +1017,7 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 ```
 
 
-## Get Proxy List <a name="GetProxyList"></a>
+## Get Proxy List <a name="get-proxy-list"></a>
 
 * Endpoint: /get-proxy-list
 
