@@ -777,9 +777,9 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Update Actor Rating Votes <a name="UpdateActorRatingVotes"></a>
+## Update Delegate Votes <a name="UpdateDelegateVotes"></a>
 
-* Endpoint: /update-actor-rating-votes
+* Endpoint: /update-delegate-votes
 
 * Request
 
@@ -787,8 +787,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
  "actor": [String],
  "projectId": [String],
- "availableVotes": [Int],
- "receivedVotes": [Int]
+ "availableDelegateVotes": [Int],
+ "receivedDelegateVotes": [Int]
 }
 ```
 
@@ -808,8 +808,8 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
  "actor": "0xActor001",
  "projectId": "0xProjectId001",
- "availableVotes": 2000,
- "receivedVotes": 500
+ "availableDelegateVotes": 2000,
+ "receivedDelegateVotes": 500
 }
 ```
 
@@ -821,7 +821,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Add Proxy Voting For Principal <a name="AddProxyVotingForPrincipal"></a>
+## Add Proxy Voting For Principal <a name="add-proxy-voting-for-principal"></a>
 
 This api is called when a principal (un)delegates votes to a proxy. If votes = 0, then remove the proxy from that principal's proxy list. If votes > 0, add proxy to the principal's proxy list if it has not been added.
 
@@ -853,9 +853,18 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 {
  "actor": "0xActor002",
  "projectId": "0xProjectId001",
- "proxy": "0xActor002",
- "blockTimestamp": 1123124,
- "votes": 500
+ "proxyVotingList": [
+    { 
+      "proxy": "0xActor002",
+      "blockTimestamp": 1123124,
+      "votesInPercent": 10
+    },
+    { 
+      "proxy": "0xActor003",
+      "blockTimestamp": 1123122314,
+      "votesInPercent": 20
+    }
+ ] 
 }
 ```
 
