@@ -1,6 +1,6 @@
 # TCR APIs
 - [Project](#Project)
-- [Get Project](#GetProject)
+- [Get Project](#get-project)
 - [Get Project List](#GetProjectList)
 - [Delete Project](#DeleteProject)
 - [Milestone](#Milestone)
@@ -80,7 +80,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```
 
 
-## Get Project <a name="GetProject"></a>
+## Get Project <a name="get-project"></a>
 
 * Endpoint: /get-project
 
