@@ -335,7 +335,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```
 
 
-## Milestone <a name="Milestone"></a>
+## Milestone <a name="milestone"></a>
 
 * Endpoint: /milestone 
 
@@ -383,7 +383,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Get Milestone <a name="GetMilestone"></a>
+## Get Milestone <a name="get-milestone"></a>
 
 * Endpoint: /get-milestone
 
@@ -481,7 +481,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## DeleteMilestone <a name="DeleteMilestone"></a>
+## DeleteMilestone <a name="delete-milestone"></a>
 
 * Endpoint: /delete-milestone 
 
@@ -519,7 +519,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Objective <a name="Objective"></a>
+## Objective <a name="objective"></a>
 
 * Endpoint: /objective
 
@@ -566,7 +566,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```
 
 
-## Get Objective <a name="GetObjective"></a>
+## Get Objective <a name="get-objective"></a>
 
 * Endpoint: /get-objective
 
@@ -617,7 +617,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## DeleteObjective <a name="DeleteObjective"></a>
+## DeleteObjective <a name="delete-objective"></a>
 
 * Endpoint: /delete-objective
 
@@ -659,7 +659,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Rating Vote <a name="RatingVote"></a>
+## Rating Vote <a name="rating-vote"></a>
 
 * Endpoint: /rating-vote
 
@@ -709,7 +709,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Get Rating Vote List <a name="GetRatingVoteList"></a>
+## Get Rating Vote List <a name="get-rating-vote-list"></a>
 
 * Endpoint: /get-rating-vote-list
 
