@@ -35,7 +35,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
 
-## Project <a name="Project"></a>
+## Project <a name="project"></a>
 
 * Endpoint: /project
 
