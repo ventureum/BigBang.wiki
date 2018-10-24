@@ -1,8 +1,8 @@
 # TCR APIs
 - [Project](#project)
 - [Get Project](#get-project)
-- [Get Project List](#GetProjectList)
-- [Delete Project](#DeleteProject)
+- [Get Project List](#get-project-List)
+- [Delete Project](#delete-project)
 - [Milestone](#Milestone)
 - [Get Milestone](#GetMilestone)
 - [Delete Milestone](#DeleteMilestone)
@@ -238,7 +238,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```
 
 
-## Get Project List <a name="GetProjectList"></a>
+## Get Project List <a name="get-project-list"></a>
 
 * Endpoint: /get-project-list
 
@@ -296,7 +296,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ```
 
 
-## DeleteProject <a name="DeleteProject"></a>
+## DeleteProject <a name="delete-project"></a>
 
 * Endpoint: /delete-project
 
