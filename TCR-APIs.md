@@ -1,5 +1,5 @@
 # TCR APIs
-- [Project](#Project)
+- [Project](#project)
 - [Get Project](#get-project)
 - [Get Project List](#GetProjectList)
 - [Delete Project](#DeleteProject)
