@@ -11,12 +11,12 @@
 - [Delete Objective](#delete-objective)
 - [Rating Vote](#rating-vote)
 - [Get Rating Vote List](#get-rating-vote-list)
-- [Update Actor Rating Votes](#UpdateActorRatingVotes)
-- [Add Proxy Voting For Principal](#AddProxyVotingForPrincipal)
-- [Get Proxy Votes List By Principal](#GetProxyVotesListByPrincipal)
-- [Add Proxy](#AddProxy)
-- [Delete Proxy](#DeleteProxy)
-- [Get Proxy List](#GetProxyList)
+- [Update Delegate Votes](#update-delegate-votes)
+- [Add Proxy Voting For Principal](#add-proxy-voting-for-principal)
+- [Get Proxy Voting Info](#get-proxy-voting-info)
+- [Add Proxy](#add-proxy)
+- [Delete Proxy](#delete-proxy)
+- [Get Proxy List](#get-proxy-list)
 
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
