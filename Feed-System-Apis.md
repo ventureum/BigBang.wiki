@@ -50,7 +50,7 @@
   "photoUrl": [string|Optional],
   "telegramId": [string|Optional],
   "phoneNumber": [string|Optional],
-  "privateKey": [string|Optional]
+  "publicKey": [string|Optional]
 }
 ```
 
@@ -73,7 +73,7 @@
   "photoUrl": "DASASDASDSAD",
   "telegramId": "wewe",
   "phoneNumber": "519sa314",
-  "privateKey": "1232423"
+  "publicKey": "1232423"
 }
 ```
 
