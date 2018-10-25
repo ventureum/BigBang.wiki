@@ -1,8 +1,9 @@
 # Feed System Apis
-- [Feed Authentication](#FeedAuthentication)
+- [Feed Authentication](#Feed-Authentication)
 - [Profile](#Profile)
-- [Get Profile](#GetProfile)
-- [Deactivate Actor](#DeactivateActor)
+- [Get Profile](#Get-Profile)
+- [Get Actor UUID From Public Key](#get-actor-uuid-from-public-key)
+- [Deactivate Actor](#Deactivate-Actor)
 - [Feed Post](#FeedPost)
 - [Get Feed Post](#GetFeedPost)
 - [Get Recent Posts](#GetRecentPosts)
@@ -152,6 +153,47 @@
   "ok": true
 }
 ```
+
+
+## Get Actor UUID From Public Key <a name="get-actor-uuid-from-public-key"></a>
+
+* Endpoint: /get-actor-uuid-from-public-key
+
+* Request
+
+```js
+{
+  "publicKey": [string]
+}
+```
+
+* Response
+
+```js
+{
+  "actor": [string],
+  "ok": [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "publicKey": "1232423"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "actor": "0xdavid002"
+  "ok": true
+}
+```
+
 
 ## Deactivate Actor <a name="DeactivateActor"></a>
 
