@@ -17,7 +17,7 @@
 - [Subscribe Board](#SubscribeBoard)
 - [Unsubscribe Board](#UnsubscribeBoard)
 
-## Feed Authentication <a name="FeedAuthentication"></a>
+## Feed Authentication <a name="Feed-Authentication"></a>
 
 * Endpoint: /feed_token
 
@@ -46,7 +46,7 @@
 ```js
 {
   "actor": [string], (as UUID) 
-  "userType": [string] [USER, KOL, ADMIN]
+  "userType": [string] [USER, KOL, ADMIN, PF]
   "username": [string],
   "photoUrl": [string|Optional],
   "telegramId": [string|Optional],
@@ -87,7 +87,7 @@
 ```
 
 
-## Get Profile <a name="GetProfile"></a>
+## Get Profile <a name="Get-Profile"></a>
 
 * Endpoint: /get-profile
 
