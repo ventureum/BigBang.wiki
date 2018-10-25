@@ -220,9 +220,9 @@
 * Request Example 
 
 ```js
-{
-  "actor" : "234526
-  "publicKey": "1232423"
+{ 
+  "actor" : "0xdavid001",
+  "privateKey": "1232423"
 }
 ```
 
