@@ -4,6 +4,7 @@
 - [Get Profile](#Get-Profile)
 - [Get Actor UUID From Public Key](#get-actor-uuid-from-public-key)
 - [Set Actor Private Key](#set-actor-private-key)
+- [Get Actor Private Key](#get-actor-private-key)
 - [Deactivate Actor](#Deactivate-Actor)
 - [Feed Post](#FeedPost)
 - [Get Feed Post](#GetFeedPost)
@@ -202,8 +203,8 @@
 * Request
 
 ```js
-  {
-    "actor": [string[,
+{
+    "actor": [string],
     "privateKey": [string]
 }
 ```
@@ -233,6 +234,46 @@
   "ok": true
 }
 ```
+
+## Get Actor Private Key <a name="get-actor-private-key"></a>
+
+* Endpoint: /get-actor-private-key
+
+* Request
+
+```js
+{
+    "actor": [string]
+}
+```
+
+* Response
+
+```js
+{
+  "privateKey": [string],
+  "ok": [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{ 
+  "actor" : "0xdavid001"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "privateKey": "1232423",
+  "ok": true
+}
+```
+
 
 ## Deactivate Actor <a name="DeactivateActor"></a>
 
