@@ -387,6 +387,131 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
+## Add Milestone <a name="add-milestone"></a>
+
+* Endpoint: /add-milestone 
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int],
+    "content": [String],
+    "blockTimestamp": [Int],
+}
+```
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+* Request Example 
+
+```js
+
+{
+    "projectId": "0x001", 
+    "milestoneId": 1,
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "blockTimestamp": 123456
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Activate Milestone <a name="activate-milestone"></a>
+
+* Endpoint: /activate-milestone 
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int],
+    "blockTimestamp": [Int],
+    "startTime": [Int]
+}
+```
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+* Request Example 
+
+```js
+{
+    "projectId": "0xProjectId001", 
+    "milestoneId": 5,
+    "blockTimestamp": 123456,
+    "startTime": 213
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Finalize Milestone <a name="finalize-milestone"></a>
+
+* Endpoint: /finalize-milestone 
+
+* Request
+
+```js
+{
+    "projectId": [String],
+    "milestoneId": [Int],
+    "blockTimestamp": [Int],
+    "endTime": [Int]
+}
+```
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+* Request Example 
+
+```js
+{
+    "projectId": "0xProjectId001", 
+    "milestoneId": 5,
+    "blockTimestamp": 123456,
+    "endTime": 213
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+
 ## Get Milestone <a name="get-milestone"></a>
 
 * Endpoint: /get-milestone
