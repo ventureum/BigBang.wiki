@@ -11,7 +11,8 @@
 - [Delete Objective](#delete-objective)
 - [Rating Vote](#rating-vote)
 - [Get Rating Vote List](#get-rating-vote-list)
-- [Update Delegate Votes](#update-delegate-votes)
+- [Update Available Delegate Votes](#update-available-delegate-votes)
+- [Update Received Delegate Votes](#update-received-delegate-votes)
 - [Add Proxy Voting For Principal](#add-proxy-voting-for-principal)
 - [Get Proxy Voting Info](#get-proxy-voting-info)
 - [Add Proxy](#add-proxy)
@@ -777,9 +778,9 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
-## Update Delegate Votes <a name="update-delegate-votes"></a>
+## Update Available Delegate Votes <a name="update-available-delegate-votes"></a>
 
-* Endpoint: /update-delegate-votes
+* Endpoint: /update-available-delegate-votes
 
 * Request
 
@@ -787,8 +788,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
  "actor": [String],
  "projectId": [String],
- "availableDelegateVotes": [Int],
- "receivedDelegateVotes": [Int]
+ "availableDelegateVotes": [Int]
 }
 ```
 
@@ -808,8 +808,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 {
  "actor": "0xActor001",
  "projectId": "0xProjectId001",
- "availableDelegateVotes": 2000,
- "receivedDelegateVotes": 500
+ "availableDelegateVotes": 2000
 }
 ```
 
@@ -820,6 +819,49 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
   "ok": true
 }
 ```
+
+## Update Received Delegate Votes <a name="update-received-delegate-votes"></a>
+
+* Endpoint: /update-received-delegate-votes
+
+* Request
+
+```js
+{
+ "actor": [String],
+ "projectId": [String],
+ "receivedDelegateVotesDelta": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+ "actor": "0xActor001",
+ "projectId": "0xProjectId001",
+ "receivedDelegateVotesDelta": 500
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
 
 ## Add Proxy Voting For Principal <a name="add-proxy-voting-for-principal"></a>
 
