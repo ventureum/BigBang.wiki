@@ -5,6 +5,8 @@
 - [Get Actor UUID From Public Key](#get-actor-uuid-from-public-key)
 - [Set Actor Private Key](#set-actor-private-key)
 - [Get Actor Private Key](#get-actor-private-key)
+- [Add Tracked Wallet Addresses](#add-tracked-wallet-addresses)
+- [Delete Tracked Wallet Addresses](#delete-tracked-wallet-addresses)
 - [Deactivate Actor](#Deactivate-Actor)
 - [Feed Post](#FeedPost)
 - [Get Feed Post](#GetFeedPost)
@@ -274,6 +276,85 @@
 }
 ```
 
+
+
+## Add Tracked Wallet Addresses <a name="add-tracked-wallet-addresses"></a>
+
+* Endpoint: /add-tracked-wallet-addresses
+
+* Request
+
+```js
+{
+  "actor": [string] // address of an actor,
+  "walletAddresses": [ArrayOfString] // list of wallet addresses
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid002"
+  "walletAddresses" : ["0x0001", "0x0021"]
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Delete Tracked Wallet Addresses <a name="delete-tracked-wallet-addresses"></a>
+
+* Endpoint: /delete-tracked-wallet-addresses
+
+* Request
+
+```js
+{
+  "actor": [string] // address of an actor,
+  "walletAddresses": [ArrayOfString] // list of wallet addresses
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid002"
+  "walletAddresses" : ["0x0001", "0x0021"]
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
 
 ## Deactivate Actor <a name="DeactivateActor"></a>
 
