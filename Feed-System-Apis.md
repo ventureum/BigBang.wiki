@@ -8,18 +8,18 @@
 - [Add Tracked Wallet Addresses](#add-tracked-wallet-addresses)
 - [Delete Tracked Wallet Addresses](#delete-tracked-wallet-addresses)
 - [Deactivate Actor](#Deactivate-Actor)
-- [Feed Post](#FeedPost)
-- [Get Feed Post](#GetFeedPost)
-- [Get Recent Posts](#GetRecentPosts)
-- [Get Batch Posts](#GetBatchPosts)
-- [Feed Upvote](#FeedUpvote)
-- [Get Recent Votes](#GetRecentVotes)
-- [Attach Session](#AttachSession)
-- [Get Session](#GetSession)
-- [Dev Refuel](#DevRefuel)
+- [Feed Post](#Feed-Post)
+- [Get Feed Post](#Get-Feed-Post)
+- [Get Recent Posts](#Get-Recent-Posts)
+- [Get Batch Posts](#Get-Batch-Posts)
+- [Feed Upvote](#Feed-Upvote)
+- [Get Recent Votes](#Get-Recent-Votes)
+- [Attach Session](#Attach-Session)
+- [Get Session](#Get-Session)
+- [Dev Refuel](#Dev-Refuel)
 - [Refuel](#Refuel)
-- [Subscribe Board](#SubscribeBoard)
-- [Unsubscribe Board](#UnsubscribeBoard)
+- [Subscribe Board](#Subscribe-Board)
+- [Unsubscribe Board](#Unsubscribe-Board)
 
 ## Feed Authentication <a name="Feed-Authentication"></a>
 
@@ -393,7 +393,7 @@
 }
 ```
 
-## Feed Post <a name="FeedPost"></a>
+## Feed Post <a name="Feed-Post"></a>
 
 * Endpoint: /feed-post
 
@@ -557,7 +557,7 @@
 }
 ```
 
-## Get Recent Posts <a name="GetRecentPosts"></a>
+## Get Recent Posts <a name="Get-Recent-Posts"></a>
 
 * Endpoint: /get-recent-posts
 
@@ -625,7 +625,7 @@
   "ok": true
 }
 ```
-## Get Batch Posts <a name="GetBatchPosts"></a>
+## Get Batch Posts <a name="Get-Batch-Posts"></a>
 
 * Endpoint: /get-batch-posts
 
@@ -750,7 +750,7 @@
   "ok": true
 }
 ```
-### Feed Upvote  <a name="FeedUpvote"></a>
+### Feed Upvote  <a name="Feed-Upvote"></a>
 
 * Endpoint: /feed-upvote
 
@@ -830,7 +830,7 @@
 }
 ```
 
-## Get Recent Votes <a name="GetRecentVotes"></a>
+## Get Recent Votes <a name="Get-Recent-Votes"></a>
 
 * Endpoint: /get-recent-votes
 
@@ -908,7 +908,7 @@
 }
 ```
 
-## Attach Session  <a name="AttachSession"></a>
+## Attach Session  <a name="Attach-Session"></a>
 
 * Endpoint: /attach-session
 
@@ -1030,7 +1030,7 @@
 }
 ```
 
-### Dev Refuel <a name="DevRefuel"></a>
+### Dev Refuel <a name="Dev-Refuel"></a>
 
 * Endpoint: /dev-refuel
 
@@ -1110,7 +1110,7 @@
 }
 ```
 
-### Subscribe Board <a name="SubscribeBoard"></a>
+### Subscribe Board <a name="Subscribe-Board"></a>
 
 * Endpoint: /subscribe-board
 
@@ -1148,7 +1148,7 @@
 }
 ```
 
-### Unsubscribe Board <a name="UnsubscribeBoard"></a>
+### Unsubscribe Board <a name="Unsubscribe-Board"></a>
 
 * Endpoint: /unsubscribe-board
 
