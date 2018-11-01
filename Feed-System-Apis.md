@@ -393,7 +393,7 @@
 }
 ```
 
-## Feed Post <a name="Feed-Post"></a>
+## Feed Post <a name="feed-post"></a>
 
 * Endpoint: /feed-post
 
@@ -456,7 +456,7 @@
 }
 ```
 
-## Get Feed Post <a name="GetFeedPost"></a>
+## Get Feed Post <a name="get-feed-post"></a>
 
 * Endpoint: /get-feed-post
 
@@ -557,7 +557,7 @@
 }
 ```
 
-## Get Recent Posts <a name="Get-Recent-Posts"></a>
+## Get Recent Posts <a name="get-recent-posts"></a>
 
 * Endpoint: /get-recent-posts
 
@@ -625,7 +625,7 @@
   "ok": true
 }
 ```
-## Get Batch Posts <a name="Get-Batch-Posts"></a>
+## Get Batch Posts <a name="get-batch-posts"></a>
 
 * Endpoint: /get-batch-posts
 
@@ -750,7 +750,7 @@
   "ok": true
 }
 ```
-### Feed Upvote  <a name="Feed-Upvote"></a>
+### Feed Upvote  <a name="feed-upvote"></a>
 
 * Endpoint: /feed-upvote
 
@@ -830,7 +830,7 @@
 }
 ```
 
-## Get Recent Votes <a name="Get-Recent-Votes"></a>
+## Get Recent Votes <a name="get-recent-votes"></a>
 
 * Endpoint: /get-recent-votes
 
@@ -908,7 +908,7 @@
 }
 ```
 
-## Attach Session  <a name="Attach-Session"></a>
+## Attach Session  <a name="attach-session"></a>
 
 * Endpoint: /attach-session
 
@@ -966,7 +966,7 @@
 }
 ```
 
-## Get Session  <a name="GetSession"></a>
+## Get Session  <a name="get-session"></a>
 
 * Endpoint: /get-session
 
@@ -1030,7 +1030,7 @@
 }
 ```
 
-### Dev Refuel <a name="Dev-Refuel"></a>
+### Dev Refuel <a name="dev-refuel"></a>
 
 * Endpoint: /dev-refuel
 
@@ -1072,7 +1072,7 @@
 }
 ```
 
-### Refuel <a name="Refuel"></a>
+### Refuel <a name="refuel"></a>
 
 * Endpoint: /refuel
 
@@ -1110,7 +1110,7 @@
 }
 ```
 
-### Subscribe Board <a name="Subscribe-Board"></a>
+### Subscribe Board <a name="subscribe-board"></a>
 
 * Endpoint: /subscribe-board
 
