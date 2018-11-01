@@ -7,19 +7,19 @@
 - [Get Actor Private Key](#get-actor-private-key)
 - [Add Tracked Wallet Addresses](#add-tracked-wallet-addresses)
 - [Delete Tracked Wallet Addresses](#delete-tracked-wallet-addresses)
-- [Deactivate Actor](#Deactivate-Actor)
-- [Feed Post](#Feed-Post)
-- [Get Feed Post](#Get-Feed-Post)
-- [Get Recent Posts](#Get-Recent-Posts)
-- [Get Batch Posts](#Get-Batch-Posts)
-- [Feed Upvote](#Feed-Upvote)
-- [Get Recent Votes](#Get-Recent-Votes)
-- [Attach Session](#Attach-Session)
-- [Get Session](#Get-Session)
-- [Dev Refuel](#Dev-Refuel)
-- [Refuel](#Refuel)
-- [Subscribe Board](#Subscribe-Board)
-- [Unsubscribe Board](#Unsubscribe-Board)
+- [Deactivate Actor](#deactivate-actor)
+- [Feed Post](#feed-post)
+- [Get Feed Post](#get-feed-post)
+- [Get Recent Posts](#get-recent-posts)
+- [Get Batch Posts](#get-batch-posts)
+- [Feed Upvote](#feed-upvote)
+- [Get Recent Votes](#get-recent-votes)
+- [Attach Session](#attach-session)
+- [Get Session](#get-session)
+- [Dev Refuel](#dev-refuel)
+- [Refuel](#refuel)
+- [Subscribe Board](#subscribe-board)
+- [Unsubscribe Board](#unsubscribe-board)
 
 ## Feed Authentication <a name="Feed-Authentication"></a>
 
@@ -1148,7 +1148,7 @@
 }
 ```
 
-### Unsubscribe Board <a name="Unsubscribe-Board"></a>
+### Unsubscribe Board <a name="unsubscribe-board"></a>
 
 * Endpoint: /unsubscribe-board
 
