@@ -7,6 +7,7 @@
 - [Get Actor Private Key](#get-actor-private-key)
 - [Add Tracked Wallet Addresses](#add-tracked-wallet-addresses)
 - [Delete Tracked Wallet Addresses](#delete-tracked-wallet-addresses)
+- [Get Tracked Wallet Addresses](#get-tracked-wallet-addresses)
 - [Deactivate Actor](#deactivate-actor)
 - [Feed Post](#feed-post)
 - [Get Feed Post](#get-feed-post)
