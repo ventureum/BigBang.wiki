@@ -391,7 +391,7 @@
 
 ```js
 {
-  "walletAddresses" : ["0x0001", "0x0021"],
+  "walletAddressList" : ["0x0001", "0x0021"],
   "ok": true
 }
 ```
