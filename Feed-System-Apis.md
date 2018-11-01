@@ -288,7 +288,7 @@
 ```js
 {
   "actor": [string] // address of an actor,
-  "walletAddresses": [ArrayOfString] // list of wallet addresses
+  "walletAddressList": [ArrayOfString] // list of wallet addresses
 }
 ```
 
@@ -306,7 +306,7 @@
 ```js
 {
   "actor": "0xdavid002"
-  "walletAddresses" : ["0x0001", "0x0021"]
+  "walletAddressList" : ["0x0001", "0x0021"]
 }
 ```
 
@@ -327,7 +327,7 @@
 ```js
 {
   "actor": [string] // address of an actor,
-  "walletAddresses": [ArrayOfString] // list of wallet addresses
+  "walletAddressList": [ArrayOfString] // list of wallet addresses
 }
 ```
 
@@ -345,7 +345,7 @@
 ```js
 {
   "actor": "0xdavid002"
-  "walletAddresses" : ["0x0001", "0x0021"]
+  "walletAddressList" : ["0x0001", "0x0021"]
 }
 ```
 
@@ -373,7 +373,7 @@
 
 ```js
 {
-  "walletAddresses": [ArrayOfString], // list of wallet addresses
+  "walletAddressList": [ArrayOfString], // list of wallet addresses
   "ok" [bool],
   "message" [ErrorInfo | Optional]
 }
