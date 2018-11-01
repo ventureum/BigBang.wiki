@@ -1267,7 +1267,7 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 {
   "projectId": "0x001",
   "milestoneId": 1,
-  "validators": ["0x001", ]
+  "validators": ["0x001", "0x002"]
 }
 ```
 * Response Example 
