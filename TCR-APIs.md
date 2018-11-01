@@ -21,7 +21,8 @@
 - [Add Proxy](#add-proxy)
 - [Delete Proxy](#delete-proxy)
 - [Get Proxy List](#get-proxy-list)
-
+- [Finalize Validators](#finalize-validators)
+- [Get Finalized Validators](#get-finalized-validators)
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
@@ -1234,3 +1235,89 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
   "ok": true
 }
 ```
+
+
+## Finalize Validators <a name="finalize-validators"></a>
+
+* Endpoint: /finalize-validators
+
+* Request
+
+```js
+{
+  "projectId": [string],
+  "milestoneId": [string],
+  "validators": [ArrayOfString]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+ }
+}
+```
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001",
+  "milestoneId": 1,
+  "validators": ["0x001", ]
+}
+```
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Get Finalized Validators <a name="get-finalized-validators"></a>
+
+* Endpoint: /get-finalized-validators
+
+* Request
+
+```js
+{
+  "projectId": [string],
+  "milestoneId": [string]
+}
+```
+
+* Response
+
+```js
+{
+  "validators": [ArrayOfString],
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+ }
+}
+```
+
+* Request Example 
+
+```js
+{
+  "projectId": "0x001",
+  "milestoneId": 1
+}
+```
+* Response Example 
+
+```js
+{
+  "validators": ["0x001", "0x002"]
+  "ok": true
+}
+```
+
+
+
