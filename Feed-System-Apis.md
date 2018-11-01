@@ -356,6 +356,45 @@
 }
 ```
 
+## get Tracked Wallet Addresses <a name="get-tracked-wallet-addresses"></a>
+
+* Endpoint: /get-tracked-wallet-addresses
+
+* Request
+
+```js
+{
+  "actor": [string] // address of an actor,
+}
+```
+
+* Response
+
+```js
+{
+  "walletAddresses": [ArrayOfString], // list of wallet addresses
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid002"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "walletAddresses" : ["0x0001", "0x0021"],
+  "ok": true
+}
+```
+
 ## Deactivate Actor <a name="DeactivateActor"></a>
 
 * Endpoint: /deactivate-actor
