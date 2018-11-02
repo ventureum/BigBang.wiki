@@ -1,7 +1,8 @@
 # Feed System Apis
 - [Feed Authentication](#Feed-Authentication)
 - [Profile](#Profile)
-- [Get Profile](#Get-Profile)
+- [Get Profile](#get-profile)
+- [Get Batch Profiles](#get-batch-profiles)
 - [Get Actor UUID From Public Key](#get-actor-uuid-from-public-key)
 - [Set Actor Private Key](#set-actor-private-key)
 - [Get Actor Private Key](#get-actor-private-key)
@@ -92,7 +93,7 @@
 ```
 
 
-## Get Profile <a name="Get-Profile"></a>
+## Get Profile <a name="get-profile"></a>
 
 * Endpoint: /get-profile
 
@@ -155,6 +156,75 @@
       "milestonePoints": 0
     }
   },
+  "ok": true
+}
+```
+
+## Get Batch Profiles <a name="get-batch-profiles"></a>
+
+* Endpoint: /get-batch-profiles
+
+* Request
+
+```js
+{
+  "actors": [ArrayOfString] // address of an actor,
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+  "profiles": [{
+      "actor": [string],
+      "actorType": [string] [USER, KOL, ADMIN],
+      "username": [string],
+      "photoUrl": [string|Optional],
+      "telegramId": [string|Optional],
+      "phoneNumber": [string|Optional],
+      "privateKey": [string|Optional]
+      "level": [Number],
+      "rewardsInfo": {
+          "fuel": [Number],
+          "reputation": [Number],
+          "milestonePoints": [Number]
+      }
+  },
+  ...
+  ]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actors": ["0xdavid002"]
+}
+```
+
+* Response Example 
+
+```js
+{
+  "profile": [{
+    "actor": "0x001",
+    "actorType": "USER",
+    "username": "David",
+    "photoUrl": "DASASDASDSAD",
+    "telegramId": "",
+    "phoneNumber": "519sa314",
+    "privateKey": "1232423"
+    "level": 2,
+    "rewardsInfo": {
+      "fuel": 100,
+      "reputation": 100,
+      "milestonePoints": 0
+    }
+  }],
   "ok": true
 }
 ```
