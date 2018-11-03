@@ -23,6 +23,7 @@
 - [Get Proxy List](#get-proxy-list)
 - [Finalize Validators](#finalize-validators)
 - [Get Finalized Validators](#get-finalized-validators)
+- [Get Batch Finalized Validators](#get-batch-finalized-validators)
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
@@ -1319,5 +1320,57 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 }
 ```
 
+## Get Batch Finalized Validators <a name="get-batch-finalized-validators"></a>
 
+* Endpoint: /get-batch-finalized-validators
+
+* Request
+
+```js
+{
+  MilestoneValidatorsInfoKeyList: [ArrayOfMilestoneValidatorsInfoKey]
+}
+```
+
+* Response
+
+```js
+{
+  "milestoneValidatorsInfoList": [ArrayOfMilestoneValidatorsInfo],
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+ }
+}
+```
+
+* Request Example 
+
+```js
+{
+    "milestoneValidatorsInfoKeyList" : [
+     {
+            "projectId": "0xProjectId001", 
+            "milestoneId": 1
+      }
+     ]
+}
+ 
+```
+* Response Example 
+
+```js
+{
+  "milestoneValidatorsInfoList": [
+    {
+      "projectId": "0xProjectId001",
+      "milestoneId": 1,
+      "validators": [
+        "0xActor001",
+        "0xActor002"
+      ]
+    }
+  ],
+  "ok": true
+}
+```
 
