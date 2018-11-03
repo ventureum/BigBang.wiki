@@ -14,6 +14,7 @@
 - [Delete Objective](#delete-objective)
 - [Rating Vote](#rating-vote)
 - [Get Rating Vote List](#get-rating-vote-list)
+- [Get Batch Proxy Voting Info](#get-batch-proxy-voting-info)
 - [Update Available Delegate Votes](#update-available-delegate-votes)
 - [Update Received Delegate Votes](#update-received-delegate-votes)
 - [Add Proxy Voting For Principal](#add-proxy-voting-for-principal)
