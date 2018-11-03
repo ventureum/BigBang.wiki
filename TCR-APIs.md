@@ -1115,7 +1115,88 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
   "ok": true
 }
 ```
+## Get Batch Proxy Voting Info <a name="get-batch-proxy-voting-info"></a>
 
+* Endpoint: /get-batch-proxy-voting-info
+
+* Request
+
+```js
+{
+  ProxyVotingInfoKeyList: [ArrayOfProxyVotingInfoKey]
+}
+```
+
+* Response
+
+```js
+{
+  "ProxyVotingInfoList": [ArrayOfProxyVotingInfo],
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+ }
+}
+```
+
+* Request Example 
+
+```js
+{
+    "proxyVotingInfoKeyList" : [
+     {
+            "actor": "0xActor001",
+            "projectId": "0xProjectId001" 
+      }
+     ]
+}
+```
+* Response Example 
+
+```js
+{
+  "proxyVotingInfoList": [
+    {
+      "actor": "0xActor001",
+      "projectId": "0xProjectId001",
+      "availableDelegateVotes": 50,
+      "receivedDelegateVotes": 60,
+      "proxyVotingList": [
+        {
+          "proxy": "0xActor007",
+          "block_timestamp": 1539108005,
+          "votesInPercent": 10
+        },
+        {
+          "proxy": "0xActor006",
+          "block_timestamp": 1539108005,
+          "votesInPercent": 10
+        },
+        {
+          "proxy": "0xActor005",
+          "block_timestamp": 1539108004,
+          "votesInPercent": 20
+        },
+        {
+          "proxy": "0xActor004",
+          "block_timestamp": 1539108003,
+          "votesInPercent": 20
+        },
+        {
+          "proxy": "0xActor003",
+          "block_timestamp": 1539108002,
+          "votesInPercent": 20
+        },
+        {
+          "proxy": "0xActor002",
+          "block_timestamp": 1539108001,
+          "votesInPercent": 20
+        }
+      ]
+    }
+  ],
+  "ok": true
+}
+```
 
 # Add Proxy <a name="add-proxy"></a>
 
