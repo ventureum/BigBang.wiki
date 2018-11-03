@@ -65,6 +65,20 @@ type Objective struct {
 }
 ```
 
+## MilestoneValidatorsInfoKey
+
+type MilestoneValidatorsInfoKey struct {
+  ProjectId      string        `json:"projectId,required"`
+  MilestoneId   int64          `json:"milestoneId,required"`
+}
+
+## MilestoneValidatorsInfo
+type MilestoneValidatorsInfo struct {
+  MilestoneValidatorsInfoKey
+  MilestoneId   int64          `json:"milestoneId,required"`
+  Validators    *[]string         `json:"validators,required"`
+}
+
 ## Rating Vote
 
 ```js
