@@ -37,12 +37,14 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - MilestoneState
 - Objective
 - Rating Vote
+- MilestoneValidatorsInfo
+- ObjectiveVotesInfoKey
 - ObjectiveVotesInfo
 - ProxyVoting
 - ProxyVotingInfoKey
 - ProxyVotingInfo
 - MilestoneValidatorsInfoKey
-- MilestoneValidatorsInfo
+
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
 
