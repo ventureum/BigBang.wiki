@@ -913,6 +913,94 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 }
 ```
 
+## Get Batch Rating Vote List <a name="get-batch-rating-vote-list"></a>
+
+* Endpoint: /get-batch-rating-vote-list
+
+* Request
+
+```js
+{
+ "objectiveVotesInfoKeyList" : [ArrayOfObjectiveVotesInfoKey]
+}
+```
+
+* Response
+
+```js
+{
+  "objectiveVotesInfoList ": [ArrayOfObjectiveVotesInfo],
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+ "objectiveVotesInfoKeyList": [{
+    "projectId": "0xProjectId001",
+    "milestoneId": 1,
+    "objectiveId": 1
+  }]
+}
+```
+
+* Response Example 
+
+```js
+{
+  "objectiveVotesInfoList": [
+    {
+      "projectId": "0xProjectId001",
+      "milestoneId": 1,
+      "objectiveId": 1,
+      "ratingVotes": [
+        {
+          "voter": "0xActor006",
+          "block_timestamp": 1539108005,
+          "rating": 20,
+          "weight": 30
+        },
+        {
+          "voter": "0xActor005",
+          "block_timestamp": 1539108005,
+          "rating": 20,
+          "weight": 30
+        },
+        {
+          "voter": "0xActor004",
+          "block_timestamp": 1539108004,
+          "rating": 20,
+          "weight": 30
+        },
+        {
+          "voter": "0xActor003",
+          "block_timestamp": 1539108003,
+          "rating": 20,
+          "weight": 30
+        },
+        {
+          "voter": "0xActor002",
+          "block_timestamp": 1539108002,
+          "rating": 20,
+          "weight": 30
+        },
+        {
+          "voter": "0xActor001",
+          "block_timestamp": 1539108001,
+          "rating": 20,
+          "weight": 30
+        }
+      ]
+    }
+  ],
+  "ok": true
+}
+```
+
 ## Update Available Delegate Votes <a name="update-available-delegate-votes"></a>
 
 * Endpoint: /update-available-delegate-votes
