@@ -112,6 +112,17 @@ type ProxyVoting struct {
 }
 ```
 
+
+## ProxyVotingInfoKey
+
+```
+type ProxyVotingInfoKey struct {
+  Actor                  string         `json:"actor,required"`
+  ProjectId              string         `json:"projectId,required"`
+}
+```
+
+
 ## ProxyVotingInfo
 
 ```
