@@ -38,6 +38,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - Rating Vote
 - ObjectiveVotesInfo
 - ProxyVoting
+- ProxyVotingInfoKey
 - ProxyVotingInfo
 - MilestoneValidatorsInfoKey
 - MilestoneValidatorsInfo
