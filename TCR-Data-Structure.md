@@ -90,6 +90,16 @@ type RatingVote struct {
 }
 ```
 
+## ObjectiveVotesInfoKey
+
+```js
+type ObjectiveVotesInfoKey struct {
+  ProjectId     string         `json:"projectId,required"`
+  MilestoneId   int64          `json:"milestoneId,required"`
+  ObjectiveId   int64          `json:"objectiveId,required"`
+}
+```
+
 ## ObjectiveVotesInfo
 
 ```js
