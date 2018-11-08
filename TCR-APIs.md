@@ -51,7 +51,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 ## Project <a name="project"></a>
 
 * Endpoint: /project
-
+add-proxy-voting-for-principal
 * Request
 
 ```js
@@ -1092,7 +1092,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
 This api is called when a principal (un)delegates votes to a proxy. If votes = 0, then remove the proxy from that principal's proxy list. If votes > 0, add proxy to the principal's proxy list if it has not been added.
 
-* Endpoint: /adjust_proxy_votes
+* Endpoint: /add-proxy-voting-for-principal
 
 * Request
 
