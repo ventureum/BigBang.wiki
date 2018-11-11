@@ -17,6 +17,8 @@
 - [Get Batch Rating Vote List](#get-batch-rating-vote-list)
 - [Update Available Delegate Votes](#update-available-delegate-votes)
 - [Update Received Delegate Votes](#update-received-delegate-votes)
+- [Update Batch Available Delegate Votes](#update-batch-available-delegate-votes)
+- [Update Batch Received Delegate Votes](#update-batch-received-delegate-votes)
 - [Add Proxy Voting For Principal](#add-proxy-voting-for-principal)
 - [Get Proxy Voting Info](#get-proxy-voting-info)
 - [Get Batch Proxy Voting Info](#get-batch-proxy-voting-info)
@@ -1087,6 +1089,95 @@ add-proxy-voting-for-principal
 }
 ```
 
+## Update Batch Available Delegate Votes <a name="update-batch-available-delegate-votes"></a>
+
+* Endpoint: /update-batch-available-delegate-votes
+
+* Request
+
+```js
+[
+  {
+    "actor": [String],
+    "projectId": [String],
+    "availableDelegateVotes": [Int]
+  },
+  ...
+]
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+[{
+ "actor": "0xActor001",
+ "projectId": "0xProjectId001",
+ "availableDelegateVotes": 2000
+}]
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Update Batch Received Delegate Votes <a name="update-batch-received-delegate-votes"></a>
+
+* Endpoint: /update-batch-received-delegate-votes
+
+* Request
+
+```js
+[
+  {
+    "actor": [String],
+    "projectId": [String],
+    "receivedDelegateVotesDelta": [Int]
+   },
+   ...
+]
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+[{
+ "actor": "0xActor001",
+ "projectId": "0xProjectId001",
+ "receivedDelegateVotesDelta": 500
+}]
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
 
 ## Add Proxy Voting For Principal <a name="add-proxy-voting-for-principal"></a>
 
