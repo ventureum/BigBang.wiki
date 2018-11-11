@@ -1,4 +1,14 @@
-# Milestone Points Redeem History
+# RedeemBlock 
+```js
+type RedeemBlock int64
+```
+
+# MilestonePoint 
+```js
+type MilestonePoint int64
+```
+
+# MilestonePointsRedeemHistory
 
 ```js
 type MilestonePointsRedeemHistory struct {
@@ -16,7 +26,7 @@ type MilestonePointsRedeemHistory struct {
 
 ```
 
-# Redeem Block Info
+# RedeemBlockInfo
 
 ```js
 type RedeemBlockInfo struct {
@@ -27,16 +37,6 @@ type RedeemBlockInfo struct {
 }
 ```
 
-# Redeem Block Info
-
-```js
-type RedeemBlockInfo struct {
-  RedeemBlock                  RedeemBlock          `json:"redeemBlock" db:"redeem_block"`
-  TotalEnrolledMilestonePoints MilestonePoint       `json:"totalEnrolledMilestonePoints" db:"total_enrolled_milestone_points"`
-  TokenPool                    int64                `json:"tokenPool" db:"token_pool"`
-  ExecutedAt                   time.Time            `json:"executedAt" db:"executed_at"`
-}
-```
 
 # Milestone Points Redeem Request
 
