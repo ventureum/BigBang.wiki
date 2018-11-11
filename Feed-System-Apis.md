@@ -1485,7 +1485,7 @@
 ```js
 {
   "redeemBlockTimestamp": [Int] // unix for timestamp for one point in any redeemBlock
-  "TokenPool": [Int]
+  "tokenPool": [Int]
 }
 ```
 
@@ -1502,54 +1502,14 @@
 
 ```js
  {
-     "actor": "0xActor001",
-     "cursor": "MjU1NToweEFjdG9yMDAx",
-     "limit": 3
+     "redeemBlockTimestamp": 1542512947,
+     "tokenPool": 1234500
  }
 ```
 * Response Example
 
 ```js
 {
-  "redeems": [
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2555,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
-    },
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2554,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
-    },
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2553,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
-    }
-  ],
-  "nextCursor": "MjU1MjoweEFjdG9yMDAx",
   "ok": true
 }
 ```
