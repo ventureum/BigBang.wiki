@@ -1516,3 +1516,41 @@
 
 ### Get Redeem Block Info <a name="get-redeem-block-info"></a>
 
+* Endpoint: /get-redeem-block-info
+
+```js
+{
+  "redeemBlockTimestamp": [Int] // unix for timestamp for one point in any redeemBlock
+}
+```
+
+* Response
+
+```js
+{
+  "redeemBlockInfo" :[RedeemBlockInfo]
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+"redeemBlockTimestamp": 1542512947
+}
+```
+* Response Example
+
+```js
+{
+  "redeemBlockInfo": {
+    "redeemBlock": 2550,
+    "totalEnrolledMilestonePoints": 400,
+    "tokenPool": 12344355534500,
+    "executedAt": "2018-11-15T00:00:00Z"
+  },
+  "ok": true
+}
+```
