@@ -1303,11 +1303,256 @@
 ```
 ### Set Next Redeem <a name="set-next-redeem"></a>
 
+
+* Endpoint: /set-next-redeem
+
+* Request 
+
+```js
+{
+  "actor": [String],
+  "milestonePoints": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+  "actor": "0xActor001",
+  "milestonePoints": 6000
+}
+```
+* Response Example
+
+```js
+{
+  "ok": true,
+}
+```
+
 ### Get Next Redeem <a name="get-next-redeem"></a>
+
+
+* Endpoint: /get-next-redeem
+
+* Request 
+
+```js
+{
+  "actor": [String]
+}
+```
+
+* Response
+
+```js
+{
+  "nextRedeem": {
+    "actor": "0xActor001",
+    "targetedMilestonePoints": [Int],
+    "actualMilestonePoints": [Int],
+    "estimatedTokens": [Int],
+    "submittedAt": [Timestamp],
+    "redeemBlockInfo": [RedeemBlockInfo]
+  },
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+{
+  "actor": "0xActor001"
+}
+```
+* Response Example
+
+```js
+{
+  "nextRedeem": {
+    "actor": "0xActor001",
+    "targetedMilestonePoints": 6000,
+    "actualMilestonePoints": 0,
+    "estimatedTokens": 0,
+    "submittedAt": "2018-11-11T03:28:03.851714Z",
+    "redeemBlockInfo": {
+      "redeemBlock": 2550,
+      "totalEnrolledMilestonePoints": 400,
+      "tokenPool": 10000,
+      "executedAt": "2018-11-15T00:00:00Z"
+    }
+  },
+  "ok": true
+}
+
+```
 
 ### Get Redeem History <a name="get-redeem-history"></a>
 
+* Endpoint: /get-redeem-history
+
+```js
+{
+  "actor": [String]
+  "limit": [Int]  // number of redeem history record per page
+  "cursor": [String] // the base64 encoded starting index for the next page. If it is the first query, set it empty string
+}
+```
+
+* Response
+
+```js
+{
+  "redeems": [ArrayOfMilestonePointsRedeemHistory]
+  "nextCursor": [String],
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+ {
+     "actor": "0xActor001",
+     "cursor": "MjU1NToweEFjdG9yMDAx",
+     "limit": 3
+ }
+```
+* Response Example
+
+```js
+{
+  "redeems": [
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2555,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    },
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2554,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    },
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2553,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    }
+  ],
+  "nextCursor": "MjU1MjoweEFjdG9yMDAx",
+  "ok": true
+}
+```
+
 ### Set Token Pool <a name="set-token-pool"></a>
+
+* Endpoint: /set-token-pool
+
+```js
+{
+  "redeemBlockTimestamp": [Int] // unix for timestamp for one point in any redeemBlock
+  "TokenPool": [Int]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example
+
+```js
+ {
+     "actor": "0xActor001",
+     "cursor": "MjU1NToweEFjdG9yMDAx",
+     "limit": 3
+ }
+```
+* Response Example
+
+```js
+{
+  "redeems": [
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2555,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    },
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2554,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    },
+    {
+      "actor": "0xActor001",
+      "redeemBlock": 2553,
+      "tokenPool": 10000,
+      "totalEnrolledMilestonePoints": 400,
+      "targetedMilestonePoints": 1000,
+      "actualMilestonePoints": 100,
+      "consumedMilestonePoints": 100,
+      "redeemedTokens": 2500,
+      "submittedAt": "2018-11-11T02:21:51.335292Z",
+      "executedAt": "2018-11-15T00:00:00Z"
+    }
+  ],
+  "nextCursor": "MjU1MjoweEFjdG9yMDAx",
+  "ok": true
+}
+```
 
 ### Get Redeem Block Info <a name="get-redeem-block-info"></a>
 
