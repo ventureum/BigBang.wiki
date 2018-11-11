@@ -1123,7 +1123,7 @@ add-proxy-voting-for-principal
 { "requestList": [{
  "actor": "0xActor001",
  "projectId": "0xProjectId001",
- "receivedDelegateVotesDelta": 500
+ "availableDelegateVotes": 500
 }]
 }
 ```
