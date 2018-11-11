@@ -22,6 +22,12 @@
 - [Refuel](#refuel)
 - [Subscribe Board](#subscribe-board)
 - [Unsubscribe Board](#unsubscribe-board)
+- [Set Next Redeem](#set-next-redeem)
+- [Get Next Redeem](#get-next-redeem)
+- [Get Redeem History](#get-redeem-history)
+- [Set Token Pool](#set-token-pool)
+- [Get Redeem Block Info](#get-redeem-block-info)
+
 
 ## Feed Authentication <a name="Feed-Authentication"></a>
 
@@ -1295,3 +1301,13 @@
   "ok": true,
 }
 ```
+### Set Next Redeem <a name="set-next-redeem"></a>
+
+### Get Next Redeem <a name="get-next-redeem"></a>
+
+### Get Redeem History <a name="get-redeem-history"></a>
+
+### Set Token Pool <a name="set-token-pool"></a>
+
+### Get Redeem Block Info <a name="get-redeem-block-info"></a>
+
