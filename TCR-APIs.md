@@ -1096,14 +1096,15 @@ add-proxy-voting-for-principal
 * Request
 
 ```js
-[
-  {
+{
+  "requestList": [{
     "actor": [String],
     "projectId": [String],
     "availableDelegateVotes": [Int]
   },
   ...
-]
+  ]
+}
 ```
 
 * Response
@@ -1119,11 +1120,12 @@ add-proxy-voting-for-principal
 * Request Example 
 
 ```js
-[{
+{ "requestList": [{
  "actor": "0xActor001",
  "projectId": "0xProjectId001",
- "availableDelegateVotes": 2000
+ "receivedDelegateVotesDelta": 500
 }]
+}
 ```
 
 * Response Example 
@@ -1141,14 +1143,15 @@ add-proxy-voting-for-principal
 * Request
 
 ```js
-[
-  {
+{
+  "requestList": [{
     "actor": [String],
     "projectId": [String],
     "receivedDelegateVotesDelta": [Int]
-   },
-   ...
-]
+  },
+  ...
+  ]
+}
 ```
 
 * Response
@@ -1164,11 +1167,13 @@ add-proxy-voting-for-principal
 * Request Example 
 
 ```js
-[{
- "actor": "0xActor001",
- "projectId": "0xProjectId001",
- "receivedDelegateVotesDelta": 500
-}]
+{
+  "requestList":[{
+    "actor": "0xActor001",
+    "projectId": "0xProjectId001",
+   "receivedDelegateVotesDelta": 500
+ }]
+}
 ```
 
 * Response Example 
