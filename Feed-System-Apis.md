@@ -28,6 +28,13 @@
 - [Set Token Pool](#set-token-pool)
 - [Get Redeem Block Info](#get-redeem-block-info)
 
+## Feed Data Structure
+
+- RedeemBlockInfo
+- MilestonePointsRedeemRequest
+- MilestonePointsRedeemHistory
+
+(See Definitions: https://github.com/ventureum/BigBang/wiki/Feed-Data-Structure)
 
 ## Feed Authentication <a name="Feed-Authentication"></a>
 
