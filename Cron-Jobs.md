@@ -4,7 +4,26 @@ There are three cron jobs running in lambdas: feed_update_post_rewards, feed_red
 
 ## feed_update_post_rewards
 
-Used to hourly update rewards (reputations and milestone points) for posts. 
+Used to hourly update rewards (reputations and milestone points) for posts in database and getstream.
+
+```js
+with updates as (
+    SELECT
+      post_hash,
+      0.01 * count(*) * percentile_cont(0.5) within group (order by signed_reputation) as delta_reputation
+    FROM
+      post_votes_records
+    GROUP BY
+      post_hash)
+
+UPDATE post_rewards_records
+  SET withdrawable_mps = post_rewards_records.withdrawable_mps +  updates.delta_reputation - post_rewards_records.delta_milestone_points,
+    delta_reputation =  updates.delta_reputation,
+    delta_milestone_points =  updates.delta_reputation
+FROM updates
+WHERE  post_rewards_records.post_hash = updates.post_hash
+RETURNING post_rewards_records.object, post_rewards_records.post_time, post_rewards_records.withdrawable_mps;
+```
 
 ## feed_redeem_milestone_points
 
