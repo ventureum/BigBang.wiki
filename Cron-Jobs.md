@@ -58,6 +58,10 @@ FROM updates
 WHERE actor_rewards_info_records.actor = updates.actor;
 ```
 
+Since when we do tests, we should not wait for a redeem block to execute uses' requests to redeem milestone points. A parameter increasedRedeemBlockNum could be passed to the lambda to speed up the execution. For example, 
+the current block is 12345. If we want to execute uses' requests to redeem milestone points in redeem block 12346, we just need to trigger the lambda with increasedRedeemBlockNum = 1
+
+ 
 ## reset_actor_fuel
 
 Used to weekly reset actors' fuel to MaxFuelForFuelUpdateInterval (env variable)
