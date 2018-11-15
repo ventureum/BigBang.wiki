@@ -617,16 +617,16 @@
      "deltaMilestonePoints": [Number],
      "withdrawableMPs": [Number],
      "repliesLength": [Number]
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": [Number],
-    "upvoteCount": [Number],
-    "totalVoteCount": [Number]
-  },
-  "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
-    "downvoteCount": [Number],
-    "upvoteCount": [Number],
-    "totalVoteCount": [Number]
+     "postVoteCountInfo": {
+       "downvoteCount": [Number],
+       "upvoteCount": [Number],
+       "totalVoteCount": [Number]
+     },
+    "requestorVoteCountInfo": { // Optional and available when requestor is in Request 
+       "downvoteCount": [Number],
+       "upvoteCount": [Number],
+       "totalVoteCount": [Number]
+    }
   },
   "ok" [bool],
   "message" [ErrorInfo | Optional]
@@ -665,17 +665,18 @@
     "deltaMilestonePoints": 0,
     "withdrawableMPs": 0,
     "repliesLength": 0
-  },
-  "postVoteCountInfo": {
-    "downvoteCount": 1,
-    "upvoteCount": 1,
-    "totalVoteCount": 2
-  },
-  "requestorVoteCountInfo": {
-    "downvoteCount": 0,
-    "upvoteCount": 0,
-    "totalVoteCount": 0
-  },
+  
+   "postVoteCountInfo": {
+     "downvoteCount": 1,
+     "upvoteCount": 1,
+     "totalVoteCount": 2
+   },
+   "requestorVoteCountInfo": {
+     "downvoteCount": 0,
+     "upvoteCount": 0,
+     "totalVoteCount": 0
+   },
+ },
   "ok": true
 }
 ```
@@ -1422,8 +1423,10 @@
 
 ```js
 {
-  "redeems": [ArrayOfMilestonePointsRedeemHistory]
-  "nextCursor": [String],
+  "responseData": {
+    "redeems": [ArrayOfMilestonePointsRedeemHistory]
+    "nextCursor": [String],
+  },
   "ok": [bool],
   "message": [ErrorInfo | Optional]
 }
@@ -1442,46 +1445,48 @@
 
 ```js
 {
-  "redeems": [
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2555,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
+"responseData": {
+        "redeems": [
+            {
+              "actor": "0xActor001",
+              "redeemBlock": 2555,
+              "tokenPool": 10000,
+              "totalEnrolledMilestonePoints": 400,
+              "targetedMilestonePoints": 1000,
+              "actualMilestonePoints": 100,
+              "consumedMilestonePoints": 100,
+              "redeemedTokens": 2500,
+              "submittedAt": "2018-11-11T02:21:51.335292Z",
+              "executedAt": "2018-11-15T00:00:00Z"
+            },
+            {
+              "actor": "0xActor001",
+              "redeemBlock": 2554,
+              "tokenPool": 10000,
+              "totalEnrolledMilestonePoints": 400,
+              "targetedMilestonePoints": 1000,
+              "actualMilestonePoints": 100,
+              "consumedMilestonePoints": 100,
+              "redeemedTokens": 2500,
+              "submittedAt": "2018-11-11T02:21:51.335292Z",
+              "executedAt": "2018-11-15T00:00:00Z"
+            },
+            {
+              "actor": "0xActor001",
+              "redeemBlock": 2553,
+              "tokenPool": 10000,
+              "totalEnrolledMilestonePoints": 400,
+              "targetedMilestonePoints": 1000,
+              "actualMilestonePoints": 100,
+              "consumedMilestonePoints": 100,
+              "redeemedTokens": 2500,
+              "submittedAt": "2018-11-11T02:21:51.335292Z",
+              "executedAt": "2018-11-15T00:00:00Z"
+            }
+        ],
+        "nextCursor": "MjU1MjoweEFjdG9yMDAx"
     },
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2554,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
-    },
-    {
-      "actor": "0xActor001",
-      "redeemBlock": 2553,
-      "tokenPool": 10000,
-      "totalEnrolledMilestonePoints": 400,
-      "targetedMilestonePoints": 1000,
-      "actualMilestonePoints": 100,
-      "consumedMilestonePoints": 100,
-      "redeemedTokens": 2500,
-      "submittedAt": "2018-11-11T02:21:51.335292Z",
-      "executedAt": "2018-11-15T00:00:00Z"
-    }
-  ],
-  "nextCursor": "MjU1MjoweEFjdG9yMDAx",
-  "ok": true
+    "ok": true
 }
 ```
 
