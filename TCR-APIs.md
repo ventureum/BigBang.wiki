@@ -1266,8 +1266,10 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-  "proxyVotingInfo": [ProxyVotingInfo],
-  "nextCursor": [String],
+  "responseData": {
+    "proxyVotingInfo": [ProxyVotingInfo],
+    "nextCursor": [String],
+  },
   "ok" [bool],
   "message" [ErrorInfo | Optional],
 }
@@ -1289,25 +1291,27 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
-  "proxyVotingInfo": {
-    "actor": "0xActor001",
-    "projectId": "0xProjectId001",
-    "availableDelegateVotes": 50,
-    "receivedDelegateVotes": 60,
-    "proxyVotingList": [
-      {
-        "proxy": "0xActor007",
-        "blockTimestamp": 1539108005,
-        "votesInPercent": 10
-      },
-      {
-        "proxy": "0xActor006",
-        "blockTimestamp": 1539108005,
-        "votesInPercent": 10
-      }
-    ]
+  "responseData": {
+    "proxyVotingInfo": {
+      "actor": "0xActor001",
+      "projectId": "0xProjectId001",
+      "availableDelegateVotes": 50,
+      "receivedDelegateVotes": 60,
+      "proxyVotingList": [
+        {
+          "proxy": "0xActor007",
+          "blockTimestamp": 1539108005,
+          "votesInPercent": 10
+        },
+        {
+          "proxy": "0xActor006",
+          "blockTimestamp": 1539108005,
+          "votesInPercent": 10
+        }
+      ]
+    },
+    "nextCursor": "MTUzOTEwODAwNDoweEFjdG9yMDAxOjB4UHJvamVjdElkMDAxOjB4QWN0b3IwMDU=",
   },
-  "nextCursor": "MTUzOTEwODAwNDoweEFjdG9yMDAxOjB4UHJvamVjdElkMDAxOjB4QWN0b3IwMDU=",
   "ok": true
 }
 ```
@@ -1488,11 +1492,13 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 
 ```js
 {
+  "responseData": {
+    "proxies": [ArrayOfString]
+    "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
+  },
   "ok": [bool],
   "message": [ErrorInfo | Optional],
-  "proxies": [ArrayOfString]
-  ],
-  "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
+
 }
 ```
 
@@ -1508,11 +1514,14 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 * Response Example 
 
 ```js
-{
-  "proxies": [
-    "0xproxy004"
-    "0xproxy003"
-  ],
+{ 
+ "responseData": {
+    "proxies": [
+      "0xproxy004"
+      "0xproxy003"
+    ],
+    "nextCursor": "ADDSFFSD",,
+  },
   "ok": true
 }
 ```
