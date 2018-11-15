@@ -272,8 +272,10 @@ add-proxy-voting-for-principal
 {
   "ok": [bool],
   "message": [ErrorInfo | Optional],
-  "projects": [ArrayOfProject],
-  "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
+  "responseData": {
+    "projects": [ArrayOfProject],
+    "nextCursor": [String] // the base64 encoded starting index for the next page. If it is the last query, it is empty string
+  }
 }
 ```
 
@@ -289,23 +291,25 @@ add-proxy-voting-for-principal
 * Response Example 
 
 ```js
-{
-  "projects": [
-    {
-      "projectId": "0x002",
-      "admin": "0xAdmin001",
-      "content": "[{offset: 0, length: 41, type: 'url'}]",
-      "blockTimestamp": 123456,
-      "avgRating": 0,
-      "milestonesInfo": {
-        "currentMilestone": 1,
-        "numMilestones": 2,
-        "numMilestonesCompleted": 0,
-        "milestones": null
-      }
-    }
-  ],
-  "nextCursor": "MTIzNDU2OjB4MDAx",
+{ 
+  "responseData": {
+    "projects": [
+      {
+        "projectId": "0x002",
+        "admin": "0xAdmin001",
+        "content": "[{offset: 0, length: 41, type: 'url'}]",
+        "blockTimestamp": 123456,
+        "avgRating": 0,
+        "milestonesInfo": {
+          "currentMilestone": 1,
+          "numMilestones": 2,
+          "numMilestonesCompleted": 0,
+          "milestones": null
+        }
+     }
+    ],
+    "nextCursor": "MTIzNDU2OjB4MDAx",
+  },
   "ok": true
 }
 ```
@@ -869,8 +873,10 @@ add-proxy-voting-for-principal
 
 ```js
 {
-  "objectiveVotesInfo": [ObjectiveVotesInfo],
-   "nextCursor": [String],
+  "responseData": {
+    "objectiveVotesInfo": [ObjectiveVotesInfo],
+    "nextCursor": [String],
+  },
   "ok" [bool],
   "message" [ErrorInfo | Optional],
 }
@@ -893,26 +899,28 @@ add-proxy-voting-for-principal
 
 ```js
 {
-  "objectiveVotesInfo": {
-    "projectId": "0xProjectId001",
-    "milestoneId": 1,
-    "objectiveId": 1,
-    "ratingVotes": [
-      {
-        "voter": "0xActor004",
-        "rating": 20,
-        "weight": 30,
-        "blockTimestamp": 1539108004
-      },
-      {
-        "voter": "0xActor003",
-        "rating": 20,
-        "weight": 30,
-        "blockTimestamp": 1539108003
-      }
-    ]
+  "responseData":{
+     "objectiveVotesInfo": {
+       "projectId": "0xProjectId001",
+       "milestoneId": 1,
+       "objectiveId": 1,
+       "ratingVotes": [
+         {
+           "voter": "0xActor004",
+           "rating": 20,
+           "weight": 30,
+           "blockTimestamp": 1539108004
+         },
+         {
+           "voter": "0xActor003",
+           "rating": 20,
+           "weight": 30,
+           "blockTimestamp": 1539108003
+         }
+       ]
+     },
+     "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI="
   },
-  "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI=",
   "ok": true
 }
 ```
