@@ -7,7 +7,7 @@ docker pull  postgres
 # Run Postgres Container 
 
 ```js
-docker run --rm --name feed-sys-postgres  -e POSTGRES_PASSWORD=root1234  -P --publish 127.0.0.1:5432:5432 postgres
+docker run --rm --name feed-sys-postgres  -e POSTGRES_PASSWORD=root1234 -e POSTGRES_USER=root -e POSTGRES_DB=feedsys  -P --publish 127.0.0.1:5432:5432 postgres
 ```
 
 It will show a log console. Leave it open for debugging
