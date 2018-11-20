@@ -2,6 +2,7 @@
 - [Project](#project)
 - [Get Project](#get-project)
 - [Get Project List](#get-project-List)
+- [Get Project Id By Admin](#get-project-id-by-admin)
 - [Delete Project](#delete-project)
 - [Milestone](#milestone)
 - [Add Milestone](#add-milestone)
@@ -310,6 +311,45 @@ add-proxy-voting-for-principal
     ],
     "nextCursor": "MTIzNDU2OjB4MDAx",
   },
+  "ok": true
+}
+```
+
+## Get Project Id By Admin <a name="get-project-id-by-admin"></a>
+
+* Endpoint: /get-project-id-by-admin
+
+* Request
+
+```js
+{
+  "admin": [String]
+}
+```
+
+* Response
+
+```js
+{
+  "ok": [bool],
+  "message": [ErrorInfo | Optional],
+  "projectId": [String]
+}
+```
+
+* Request Example 
+
+```js
+{
+    "admin": "b69a0b3f-ebe9-5554-82b8-0f7cc4057e73"
+}
+```
+
+* Response Example 
+
+```js
+{
+  "projectId": "0x34b0720df51fc665a1a1c2c161c0d5ed75191f138329f83051ad7208fc0a06a2",
   "ok": true
 }
 ```
