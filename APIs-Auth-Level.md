@@ -42,5 +42,5 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | set-next-redeem                 |UserAuth    |      |
 | get-next-redeem                 |UserAuth    |      |
 | get-redeem-history              |UserAuth    |      |
-| set-token-pool                  |            |      |
-| get-redeem-block-info           |            |      |
+| set-token-pool                  |AdminAuth   |      |
+| get-redeem-block-info           |NoAuth      |      |
