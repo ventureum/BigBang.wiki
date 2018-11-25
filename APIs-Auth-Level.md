@@ -4,9 +4,8 @@ Currently, we have four auth level overlaying on lambda operations on database.
 
 | Auth Level                      | Description| 
 |---------------------------------|------------|
-| SuperAuth                       |            |
-| AdminAuth                       |  will allow admin-type actor to pass auth and perform lambda operations|
-| UserAuth                        |  will auth non-admin- actor with actor|
+| AdminAuth                       |  will allow admin-type actor to get authorized to perform lambda operations|
+| UserAuth                        |  will auth all users to get authorized to perform lambda operations|
 | NoAuth                          |  No Auth Checking for lambda operations. Only used in uint tests to skip auth checking|
 
 
