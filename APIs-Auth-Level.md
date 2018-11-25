@@ -16,31 +16,33 @@ Currently, we have four auth level overlaying on lambda operations on database.
 
 | Api                             | Auth Level | Note |
 |---------------------------------|------------|------|
-| feed-authentication             |UserAuth    |      |
+| feed-authentication             |UserAuth    | Not found     |
 | profile                         |UserAuth    |      |
 | get-profile                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
-| get-batch-profiles              |            |      |
-| get-actor-uuid-from-public-key  |UserAuth    |      |
+| get-batch-profiles              |AdminAuth   |Missing in Auth-System-How-to-and-Config|
 | set-actor-private-key           |AdminAuth   |      |
 | get-actor-private-key           |UserAuth    |      |
-| add-tracked-wallet-addresses    |UserAuth    |      |
-| delete-tracked-wallet-addresses |UserAuth    |      |
-| get-tracked-wallet-addresses    |UserAuth    |      |
-| deactivate-actor                |AdminAuth   |      |
+| get-actor-uuid-from-public-key  |UserAuth    |      |
 | feed-post                       |UserAuth    |      |
 | get-feed-post                   |UserAuth    |      |
 | get-recent-posts                |UserAuth    |      |
-| get-batch-posts                 |            |      |
+| get-batch-posts                 |AdminAuth   |Missing in Auth-System-How-to-and-Config|
+| attach-session                  |UserAuth    |Missing in Auth-System-How-to-and-Config|
+| get-session                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
+| refuel                          |UserAuth    |Missing in Auth-System-How-to-and-Config|
+| dev-refuel                      |AdminAuth   |      |
 | feed-upvote                     |UserAuth    |      |
 | get-recent-votes                |UserAuth    |      |
-| attach-session                  |            |      |
-| get-session                     |            |      |
-| dev-refuel                      |AdminAuth   |      |
-| refuel                          |            |Missing in Auth-System-How-to-and-Config|
-| subscribe-board                 |            |      |
-| unsubscribe-board               |            |      |
+| feed_token_generator            |AdminAuth   |      |
+| reset_actor_fuel                |AdminAuth   |      |
+| add-tracked-wallet-addresses    |UserAuth    |      |
+| delete-tracked-wallet-addresses |UserAuth    |      |
+| get-tracked-wallet-addresses    |UserAuth    |      |
 | set-next-redeem                 |UserAuth    |      |
 | get-next-redeem                 |UserAuth    |      |
 | get-redeem-history              |UserAuth    |      |
 | set-token-pool                  |AdminAuth   |      |
 | get-redeem-block-info           |NoAuth      |      |
+| deactivate-actor                |AdminAuth   |      |
+| subscribe-board                 |UserAuth    |Need Update|
+| unsubscribe-board               |UserAuth    |Need Update|
