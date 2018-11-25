@@ -18,29 +18,29 @@ Currently, we have four auth level overlaying on lambda operations on database.
 |---------------------------------|------------|------|
 | feed-authentication             |UserAuth    |      |
 | profile                         |UserAuth    |      |
-| get-profile                     |UserAuth    |      |
+| get-profile                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
 | get-batch-profiles              |            |      |
 | get-actor-uuid-from-public-key  |UserAuth    |      |
-| set-actor-private-key           |UserAuth    |      |
-| get-actor-private-key           |            |      |
-| add-tracked-wallet-addresses    |            |      |
-| delete-tracked-wallet-addresses |            |      |
-| get-tracked-wallet-addresses    |            |      |
-| deactivate-actor                |            |      |
-| feed-post                       |            |      |
-| get-feed-post                   |            |      |
-| get-recent-posts                |            |      |
+| set-actor-private-key           |AdminAuth   |      |
+| get-actor-private-key           |UserAuth    |      |
+| add-tracked-wallet-addresses    |UserAuth    |      |
+| delete-tracked-wallet-addresses |UserAuth    |      |
+| get-tracked-wallet-addresses    |UserAuth    |      |
+| deactivate-actor                |AdminAuth   |      |
+| feed-post                       |UserAuth    |      |
+| get-feed-post                   |UserAuth    |      |
+| get-recent-posts                |UserAuth    |      |
 | get-batch-posts                 |            |      |
-| feed-upvote                     |            |      |
-| get-recent-votes                |            |      |
+| feed-upvote                     |UserAuth    |      |
+| get-recent-votes                |UserAuth    |      |
 | attach-session                  |            |      |
 | get-session                     |            |      |
-| dev-refuel                      |            |      |
-| refuel                          |            |      |
+| dev-refuel                      |AdminAuth   |      |
+| refuel                          |            |Missing in Auth-System-How-to-and-Config|
 | subscribe-board                 |            |      |
 | unsubscribe-board               |            |      |
-| set-next-redeem                 |            |      |
-| get-next-redeem                 |            |      |
-| get-redeem-history              |            |      |
+| set-next-redeem                 |UserAuth    |      |
+| get-next-redeem                 |UserAuth    |      |
+| get-redeem-history              |UserAuth    |      |
 | set-token-pool                  |            |      |
 | get-redeem-block-info           |            |      |
