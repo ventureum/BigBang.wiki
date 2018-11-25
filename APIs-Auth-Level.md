@@ -16,12 +16,12 @@ Currently, we have four auth level overlaying on lambda operations on database.
 
 | Api                             | Auth Level | Note |
 |---------------------------------|------------|------|
-| feed-authentication             |            |      |
-| profile                         |            |      |
-| get-profile                     |            |      |
+| feed-authentication             |UserAuth    |      |
+| profile                         |UserAuth    |      |
+| get-profile                     |UserAuth    |      |
 | get-batch-profiles              |            |      |
-| get-actor-uuid-from-public-key  |            |      |
-| set-actor-private-key           |            |      |
+| get-actor-uuid-from-public-key  |UserAuth    |      |
+| set-actor-private-key           |UserAuth    |      |
 | get-actor-private-key           |            |      |
 | add-tracked-wallet-addresses    |            |      |
 | delete-tracked-wallet-addresses |            |      |
