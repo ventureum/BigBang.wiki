@@ -11,7 +11,7 @@
 - [Get Milestone](#get-milestone)
 - [Delete Milestone](#delete-milestone)
 - [Objective](#objective)
-- [Batch Objective](#batch-objective)
+- [Batch Objective](#batch-objectives)
 - [Get Objective](#get-objective)
 - [Delete Objective](#delete-objective)
 - [Delete Batch Objectives](#delete-batch-objective)
