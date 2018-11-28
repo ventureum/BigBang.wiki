@@ -78,3 +78,5 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | get-proxy-list                  |NoAuth      |      |
 | get-project-id-by-admin         |NoAuth      |      |
 | delete-proxy                   |AdminAuth    |      |
+| delete-batch-objectives                |AdminAuth    |      |
+| batch-objectives                |AdminAuth    |      |
