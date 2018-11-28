@@ -11,8 +11,10 @@
 - [Get Milestone](#get-milestone)
 - [Delete Milestone](#delete-milestone)
 - [Objective](#objective)
+- [Batch Objective](#batch-objective)
 - [Get Objective](#get-objective)
 - [Delete Objective](#delete-objective)
+- [Delete Batch Objectives](#delete-batch-objective)
 - [Rating Vote](#rating-vote)
 - [Get Rating Vote List](#get-rating-vote-list)
 - [Get Batch Rating Vote List](#get-batch-rating-vote-list)
@@ -749,6 +751,57 @@ add-proxy-voting-for-principal
 }
 ```
 
+## Batch Objective <a name="batch-objective"></a>
+
+* Endpoint: /batch-objectives
+
+* Request
+
+```js
+{
+   "requestList": [ {
+    "projectId": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int],
+    "content": [String],
+    "blockTimestamp": [Int]
+   },
+   ....
+  ]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "requestList": [{
+    "projectId": "0x001", 
+    "milestoneId": 1,
+    "objectiveId": 1,
+    "content": "[{offset: 0, length: 41, type: 'url'}]",
+    "blockTimestamp": 123456
+  }]
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
 
 ## Get Objective <a name="get-objective"></a>
 
@@ -832,6 +885,54 @@ add-proxy-voting-for-principal
   "projectId": "0x001", 
   "milestoneId": 1,
   "objectiveId": 1
+}
+```
+
+* Response Example 
+
+```js
+{
+  "ok": true
+}
+```
+
+## Batch Objective <a name="delete-batch-objective"></a>
+
+* Endpoint: /delete-batch-objectives
+
+* Request
+
+```js
+{
+   "requestList": [ {
+    "projectId": [String],
+    "milestoneId": [Int],
+    "objectiveId": [Int]
+   },
+   ....
+  ]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional],
+}
+```
+
+
+* Request Example 
+
+```js
+{
+  "requestList": [{
+    "projectId": "0x001", 
+    "milestoneId": 1,
+    "objectiveId": 1
+  }]
 }
 ```
 
