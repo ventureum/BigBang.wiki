@@ -2,8 +2,11 @@
 # Integration Test
 
 ```
+bazel clean
+bazel run //:gazelle
+
 bazel test \
-    --test_output=errors  \
+    --test_output=all  \
     --sandbox_debug  \
     --action_env="AUTH_LEVEL" \
     --action_env="DEV_ENV" \
@@ -22,5 +25,5 @@ bazel test \
     --action_env="REFUEL_INTERVAL" \
     --action_env="FUEL_REPLENISHMENT_HOURLY" \
     --action_env="MAX_FUEL_FOR_FUEL_UPDATE_INTERVAL" \
-    //test/integration:go_default_test
+    //test/integration/...
 ```
