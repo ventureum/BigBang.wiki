@@ -15,8 +15,8 @@ Currently, we have four auth level overlaying on lambda operations on database.
 |---------------------------------|------------|------|
 | feed-authentication             |UserAuth    | Not found     |
 | profile                         |AdminAuth    |      |
-| get-profile                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
-| get-batch-profiles              |UserAuth   |Missing in Auth-System-How-to-and-Config|
+| get-profile                     | NoAuth/UserAuth*   |Missing in Auth-System-How-to-and-Config|
+| get-batch-profiles              | NoAuth/UserAuth*   |Missing in Auth-System-How-to-and-Config|
 | set-actor-private-key           |UserAuth   |      |
 | get-actor-private-key           |UserAuth    |      |
 | get-actor-uuid-from-public-key  |UserAuth    |      |
@@ -43,6 +43,28 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | deactivate-actor                |AdminAuth   |      |
 | subscribe-board                 |UserAuth    |      |
 | unsubscribe-board               |UserAuth    |      |
+
+* NoAuth/UserAuth for get-(batch)-profile returns the following data
+
+```js
+{
+  "profile": {
+      "actor": [string], // NoAuth/UserAuth
+      "actorType": [string] [USER, KOL, ADMIN], // NoAuth/UserAuth
+      "username": [string], // NoAuth/UserAuth
+      "photoUrl": [string|Optional], // NoAuth/UserAuth
+      "telegramId": [string|Optional], // UserAuth
+      "phoneNumber": [string|Optional], // UserAuth
+      "privateKey": [string|Optional], // UserAuth
+      "level": [Number], // NoAuth/UserAuth
+      "rewardsInfo": { // NoAuth/UserAuth
+          "fuel": [Number],
+          "reputation": [Number],
+          "milestonePoints": [Number]
+      }
+  }
+}
+```
 
 
 # TCR APIs Auth Level
