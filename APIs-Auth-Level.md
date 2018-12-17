@@ -8,15 +8,14 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | UserAuth                        |  will auth all users to get authorized to perform lambda operations|
 | NoAuth                          |  No Auth Checking for lambda operations. Only used in uint tests to skip auth checking|
 
-[^1]
 # Feed APIs Auth Level
 
 | Api                             | Auth Level | Note |
 |---------------------------------|------------|------|
 | feed-authentication             |UserAuth    | Not found     |
 | profile                         |AdminAuth    |      |
-| get-profile                     | NoAuth/UserAuth [²]   |Missing in Auth-System-How-to-and-Config|
-| get-batch-profiles              | NoAuth/UserAuth [²]   |Missing in Auth-System-How-to-and-Config|
+| get-profile                     | NoAuth/UserAuth [1]   |Missing in Auth-System-How-to-and-Config|
+| get-batch-profiles              | NoAuth/UserAuth [1]   |Missing in Auth-System-How-to-and-Config|
 | set-actor-private-key           |UserAuth   |      |
 | get-actor-private-key           |UserAuth    |      |
 | get-actor-uuid-from-public-key  |UserAuth    |      |
@@ -44,7 +43,7 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | subscribe-board                 |UserAuth    |      |
 | unsubscribe-board               |UserAuth    |      |
 
-[²]: #-NoAuth/UserAuth for get-(batch)-profile returns the following data
+[1]: #-NoAuth/UserAuth for get-(batch)-profile returns the following data
 
 ```js
 {
