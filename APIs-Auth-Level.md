@@ -43,7 +43,7 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | subscribe-board                 |UserAuth    |      |
 | unsubscribe-board               |UserAuth    |      |
 
-[1]: #-NoAuth/UserAuth for get-(batch)-profile returns the following data
+[1]: NoAuth/UserAuth for get-(batch)-profile returns the following data
 
 ```js
 {
