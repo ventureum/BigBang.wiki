@@ -16,7 +16,7 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | feed-authentication             |UserAuth    | Not found     |
 | profile                         |AdminAuth    |      |
 | get-profile                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
-| get-batch-profiles              |AdminAuth   |Missing in Auth-System-How-to-and-Config|
+| get-batch-profiles              |UserAuth   |Missing in Auth-System-How-to-and-Config|
 | set-actor-private-key           |AdminAuth   |      |
 | get-actor-private-key           |UserAuth    |      |
 | get-actor-uuid-from-public-key  |UserAuth    |      |
