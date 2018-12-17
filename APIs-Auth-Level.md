@@ -14,7 +14,7 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | Api                             | Auth Level | Note |
 |---------------------------------|------------|------|
 | feed-authentication             |UserAuth    | Not found     |
-| profile                         |UserAuth    |      |
+| profile                         |AdminAuth    |      |
 | get-profile                     |UserAuth    |Missing in Auth-System-How-to-and-Config|
 | get-batch-profiles              |AdminAuth   |Missing in Auth-System-How-to-and-Config|
 | set-actor-private-key           |AdminAuth   |      |
@@ -41,8 +41,8 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | set-token-pool                  |AdminAuth   |      |
 | get-redeem-block-info           |NoAuth      |      |
 | deactivate-actor                |AdminAuth   |      |
-| subscribe-board                 |UserAuth    |Need Update|
-| unsubscribe-board               |UserAuth    |Need Update|
+| subscribe-board                 |UserAuth    |      |
+| unsubscribe-board               |UserAuth    |      |
 
 
 # TCR APIs Auth Level
@@ -51,7 +51,7 @@ Currently, we have four auth level overlaying on lambda operations on database.
 |---------------------------------|------------|------|
 | project                         |AdminAuth   |      |
 | add-milestone                   |AdminAuth   |      |
-| activate-milestone              |UserAuth    |      |
+| activate-milestone              |AdminAuth    |      |
 | finalize-milestone              |AdminAuth   |      |
 | objective                       |AdminAuth   |      |
 | get-project                     |NoAuth      |      |
@@ -65,10 +65,10 @@ Currently, we have four auth level overlaying on lambda operations on database.
 | update-batch_available-delegate-votes |AdminAuth    |      |
 | update-batch_received-delegate-votes  |AdminAuth    |      |
 | add-proxy-voting-for-principal        |AdminAuth    |      |
-| get-rating-vote-list                  |AdminAuth    |      |
-| get-batch-rating-vote-list            |AdminAuth    |      |
-| get-proxy-voting-info                 |UserAuth     |      |
-| get-batch-proxy-voting-info           |UserAuth     |      |
+| get-rating-vote-list                  |NoAuth    |      |
+| get-batch-rating-vote-list            |NoAuth    |      |
+| get-proxy-voting-info                 |NoAuth     |      |
+| get-batch-proxy-voting-info           |NoAuth     |      |
 | finalize-validators                   |AdminAuth    |      |
 | get-finalized-validators        |NoAuth    |      |
 | get-batch-finalized-validators  |NoAuth    |      |
