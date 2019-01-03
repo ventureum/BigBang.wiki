@@ -3,6 +3,7 @@
 - [Profile](#Profile)
 - [Get Profile](#get-profile)
 - [Get Batch Profiles](#get-batch-profiles)
+- [Delete Batch Actors](#delete-batch-actors)
 - [Get Actor UUID From Public Key](#get-actor-uuid-from-public-key)
 - [Set Actor Private Key](#set-actor-private-key)
 - [Get Actor Private Key](#get-actor-private-key)
@@ -169,6 +170,43 @@
       "milestonePoints": 0
     }
   },
+  "ok": true
+}
+```
+
+## Delete Batch Actors <a name="delete-batch-actors"></a>
+
+* lambada: delete_batch_actors
+
+* Request
+
+```js
+{
+  "actorList": [ArrayOfString]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+{
+  "actorList": ["0xdavid002", "0xvencent002"]
+}
+```
+
+* Response Example 
+
+```js
+{
   "ok": true
 }
 ```
