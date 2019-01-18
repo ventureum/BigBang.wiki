@@ -31,6 +31,8 @@
 - [Finalize Validators](#finalize-validators)
 - [Get Finalized Validators](#get-finalized-validators)
 - [Get Batch Finalized Validators](#get-batch-finalized-validators)
+- [Get Validator Recent Activities](#get-validator-recent-activities)
+
 ## Invoke URL
 https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 
@@ -49,6 +51,7 @@ https://mfmybdhoea.execute-api.ca-central-1.amazonaws.com
 - ProxyVotingInfoKey
 - ProxyVotingInfo
 - MilestoneValidatorsInfoKey
+- RatingVoteActivity
 
 
 (See Definitions: https://github.com/ventureum/BigBang/wiki/TCR-Data-Structure)
@@ -1804,3 +1807,75 @@ This api is called when a principal (un)delegates votes to a proxy. If votes = 0
 }
 ```
 
+## Get Validator Recent Activities <a name="get-validator-recent-activities"></a>
+
+* Endpoint: /get-validator-recent-activities
+
+* Request
+
+```js
+{
+  "actor": [String]
+  "limit": [Int]  // number of validator recent activities per page
+  "cursor": [String] // the base64 encoded starting index for the next page. If it is the first query, set it empty string
+}
+```
+
+* Response
+
+```js
+{
+  "responseData": {
+    "ratingVoteActivities": [ArrayOfRatingVoteActivity]
+    "nextCursor": [String],
+  },
+  "ok": [bool],
+  "message": [ErrorInfo | Optional]
+}
+```
+
+* Request Example 
+
+```js
+ {
+     "actor": "0xActor001",
+     "cursor": "MjU1NToweEFjdG9yMDAx",
+     "limit": 3
+ }
+```
+* Response Example 
+
+```js
+{
+  "responseData":{
+     "ratingVoteActivities": [
+         {
+           "projectId": "0xProjectId001",
+           "milestoneId": 1,
+           "objectiveId": 3,
+           "blockTimestamp": 1539108004
+           "rating": 20,
+           "weight": 30
+         },
+         {
+           "projectId": "0xProjectId001",
+           "milestoneId": 1,
+           "objectiveId": 2,
+           "blockTimestamp": 1539108003
+           "rating": 20,
+           "weight": 30
+         },
+         {
+           "projectId": "0xProjectId001",
+           "milestoneId": 1,
+           "objectiveId": 1,
+           "blockTimestamp": 1539108002
+           "rating": 20,
+           "weight": 30
+         },
+     ],
+     "nextCursor": "MTUzOTEwODAwMjoweFByb2plY3RJZDAwMTowMDAwMDAwMDE6MDAwMDAwMDAxOjB4QWN0b3IwMDI="
+  },
+  "ok": true
+}
+```
